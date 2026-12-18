@@ -1,0 +1,3 @@
+# Queue A (slow reasoning runs), started after run_queue_think.sh finishes.
+uv run python -m llmvote.experiments.q4_strategic --model qwen3-4b --think on --persona none --n 15
+uv run python -m llmvote.experiments.q5_anes --model qwen3-4b --think on --persona full --n 100

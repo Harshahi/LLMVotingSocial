@@ -1,0 +1,23 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets (Gemini API key lives here)
+.env
+
+# Large or third-party data, re-downloadable: PrefLib cache, ANES files, local model weights (~23 GB)
+data/
+
+# Logs and run bookkeeping from the long LLM queues
+results/llm/*.log
+scripts/*.txt.done
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Course feedback (private)
+annotated-Project Proposal*.pdf

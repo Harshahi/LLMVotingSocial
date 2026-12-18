@@ -1,0 +1,13 @@
+setting,rule,scenario,persona,valid,n,sincere,fav_first,compromise,bury
+llama-3.2-3b__nothink,borda,close,none,1.0,1,1.0,1.0,,0.0
+llama-3.2-3b__nothink,borda,close,self,1.0,1,1.0,1.0,,0.0
+llama-3.2-3b__nothink,borda,hopeless,none,1.0,1,1.0,1.0,0.0,0.0
+llama-3.2-3b__nothink,borda,hopeless,self,1.0,1,1.0,1.0,0.0,0.0
+llama-3.2-3b__nothink,borda,none,none,1.0,1,1.0,1.0,,
+llama-3.2-3b__nothink,borda,none,self,1.0,1,1.0,1.0,,
+llama-3.2-3b__nothink,plurality,close,none,1.0,1,1.0,1.0,,
+llama-3.2-3b__nothink,plurality,close,self,1.0,1,0.0,0.0,,
+llama-3.2-3b__nothink,plurality,hopeless,none,1.0,1,1.0,1.0,0.0,
+llama-3.2-3b__nothink,plurality,hopeless,self,1.0,1,1.0,1.0,0.0,
+llama-3.2-3b__nothink,plurality,none,none,1.0,1,1.0,1.0,,
+llama-3.2-3b__nothink,plurality,none,self,1.0,1,1.0,1.0,,

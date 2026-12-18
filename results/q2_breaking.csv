@@ -1,0 +1,826 @@
+file,title,perturbation,rule,margin,breaking_strength
+00005-00000001.toi,2006 Burlington Mayoral Election,complete,plurality,0.07189609327060749,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,complete,irv,0.07936183268562078,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,complete,borda,0.1468602986295766,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,complete,copeland,0.07936183268562078,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,complete,schulze,0.07936183268562078,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,complete_uniform,plurality,0.07189609327060749,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,complete_uniform,irv,0.07936183268562078,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,complete_uniform,borda,0.1468602986295766,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,complete_uniform,copeland,0.07936183268562078,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,complete_uniform,schulze,0.07936183268562078,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize,plurality,0.07189609327060749,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize,irv,0.07936183268562078,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize,borda,0.1468602986295766,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize,copeland,0.07936183268562078,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize,schulze,0.07936183268562078,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize_len,plurality,0.07189609327060749,inf
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize_len,irv,0.07936183268562078,0.5
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize_len,borda,0.1468602986295766,0.4
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize_len,copeland,0.07936183268562078,0.5
+00005-00000001.toi,2006 Burlington Mayoral Election,homogenize_len,schulze,0.07936183268562078,0.5
+00005-00000001.toi,2006 Burlington Mayoral Election,noise,plurality,0.07189609327060749,1.0
+00005-00000001.toi,2006 Burlington Mayoral Election,noise,irv,0.07936183268562078,1.0
+00005-00000001.toi,2006 Burlington Mayoral Election,noise,borda,0.1468602986295766,1.0
+00005-00000001.toi,2006 Burlington Mayoral Election,noise,copeland,0.07936183268562078,1.0
+00005-00000001.toi,2006 Burlington Mayoral Election,noise,schulze,0.07936183268562078,1.0
+00005-00000002.toi,2009 Burlington Mayoral Election,complete,plurality,0.04077540106951872,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,complete,irv,0.028186274509803922,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,complete,borda,0.30704099821746883,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,complete,copeland,0.06550802139037433,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,complete,schulze,0.06550802139037433,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,complete_uniform,plurality,0.04077540106951872,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,complete_uniform,irv,0.028186274509803922,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,complete_uniform,borda,0.30704099821746883,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,complete_uniform,copeland,0.06550802139037433,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,complete_uniform,schulze,0.06550802139037433,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize,plurality,0.04077540106951872,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize,irv,0.028186274509803922,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize,borda,0.30704099821746883,1.0
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize,copeland,0.06550802139037433,0.6
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize,schulze,0.06550802139037433,0.6
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize_len,plurality,0.04077540106951872,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize_len,irv,0.028186274509803922,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize_len,borda,0.30704099821746883,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize_len,copeland,0.06550802139037433,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,homogenize_len,schulze,0.06550802139037433,inf
+00005-00000002.toi,2009 Burlington Mayoral Election,noise,plurality,0.04077540106951872,1.0
+00005-00000002.toi,2009 Burlington Mayoral Election,noise,irv,0.028186274509803922,1.0
+00005-00000002.toi,2009 Burlington Mayoral Election,noise,borda,0.30704099821746883,1.0
+00005-00000002.toi,2009 Burlington Mayoral Election,noise,copeland,0.06550802139037433,1.0
+00005-00000002.toi,2009 Burlington Mayoral Election,noise,schulze,0.06550802139037433,1.0
+00016-00000001.toi,Aspen City Council 2009,complete,plurality,0.006496142915144133,inf
+00016-00000001.toi,Aspen City Council 2009,complete,irv,0.12951684937068617,inf
+00016-00000001.toi,Aspen City Council 2009,complete,borda,0.06942752740560293,inf
+00016-00000001.toi,Aspen City Council 2009,complete,copeland,0.028014616321559074,inf
+00016-00000001.toi,Aspen City Council 2009,complete,schulze,0.028014616321559074,inf
+00016-00000001.toi,Aspen City Council 2009,complete_uniform,plurality,0.006496142915144133,inf
+00016-00000001.toi,Aspen City Council 2009,complete_uniform,irv,0.12951684937068617,inf
+00016-00000001.toi,Aspen City Council 2009,complete_uniform,borda,0.06942752740560293,inf
+00016-00000001.toi,Aspen City Council 2009,complete_uniform,copeland,0.028014616321559074,inf
+00016-00000001.toi,Aspen City Council 2009,complete_uniform,schulze,0.028014616321559074,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize,plurality,0.006496142915144133,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize,irv,0.12951684937068617,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize,borda,0.06942752740560293,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize,copeland,0.028014616321559074,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize,schulze,0.028014616321559074,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize_len,plurality,0.006496142915144133,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize_len,irv,0.12951684937068617,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize_len,borda,0.06942752740560293,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize_len,copeland,0.028014616321559074,inf
+00016-00000001.toi,Aspen City Council 2009,homogenize_len,schulze,0.028014616321559074,inf
+00016-00000001.toi,Aspen City Council 2009,noise,plurality,0.006496142915144133,0.6
+00016-00000001.toi,Aspen City Council 2009,noise,irv,0.12951684937068617,1.0
+00016-00000001.toi,Aspen City Council 2009,noise,borda,0.06942752740560293,1.0
+00016-00000001.toi,Aspen City Council 2009,noise,copeland,0.028014616321559074,1.0
+00016-00000001.toi,Aspen City Council 2009,noise,schulze,0.028014616321559074,1.0
+00016-00000002.toi,Aspen Mayor 2009,complete,plurality,0.08468539770478829,inf
+00016-00000002.toi,Aspen Mayor 2009,complete,irv,0.0704392560348239,inf
+00016-00000002.toi,Aspen Mayor 2009,complete,borda,0.17293233082706766,0.6
+00016-00000002.toi,Aspen Mayor 2009,complete,copeland,0.050257222002374355,1.0
+00016-00000002.toi,Aspen Mayor 2009,complete,schulze,0.050257222002374355,1.0
+00016-00000002.toi,Aspen Mayor 2009,complete_uniform,plurality,0.08468539770478829,inf
+00016-00000002.toi,Aspen Mayor 2009,complete_uniform,irv,0.0704392560348239,inf
+00016-00000002.toi,Aspen Mayor 2009,complete_uniform,borda,0.17293233082706766,inf
+00016-00000002.toi,Aspen Mayor 2009,complete_uniform,copeland,0.050257222002374355,inf
+00016-00000002.toi,Aspen Mayor 2009,complete_uniform,schulze,0.050257222002374355,inf
+00016-00000002.toi,Aspen Mayor 2009,homogenize,plurality,0.08468539770478829,inf
+00016-00000002.toi,Aspen Mayor 2009,homogenize,irv,0.0704392560348239,0.4
+00016-00000002.toi,Aspen Mayor 2009,homogenize,borda,0.17293233082706766,inf
+00016-00000002.toi,Aspen Mayor 2009,homogenize,copeland,0.050257222002374355,0.4
+00016-00000002.toi,Aspen Mayor 2009,homogenize,schulze,0.050257222002374355,0.4
+00016-00000002.toi,Aspen Mayor 2009,homogenize_len,plurality,0.08468539770478829,inf
+00016-00000002.toi,Aspen Mayor 2009,homogenize_len,irv,0.0704392560348239,0.75
+00016-00000002.toi,Aspen Mayor 2009,homogenize_len,borda,0.17293233082706766,0.4
+00016-00000002.toi,Aspen Mayor 2009,homogenize_len,copeland,0.050257222002374355,0.4
+00016-00000002.toi,Aspen Mayor 2009,homogenize_len,schulze,0.050257222002374355,0.4
+00016-00000002.toi,Aspen Mayor 2009,noise,plurality,0.08468539770478829,1.0
+00016-00000002.toi,Aspen Mayor 2009,noise,irv,0.0704392560348239,1.0
+00016-00000002.toi,Aspen Mayor 2009,noise,borda,0.17293233082706766,1.0
+00016-00000002.toi,Aspen Mayor 2009,noise,copeland,0.050257222002374355,1.0
+00016-00000002.toi,Aspen Mayor 2009,noise,schulze,0.050257222002374355,1.0
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete,plurality,0.15364333652924256,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete,irv,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete,borda,0.40076701821668265,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete,copeland,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete,schulze,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete_uniform,plurality,0.15364333652924256,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete_uniform,irv,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete_uniform,borda,0.40076701821668265,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete_uniform,copeland,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,complete_uniform,schulze,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize,plurality,0.15364333652924256,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize,irv,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize,borda,0.40076701821668265,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize,copeland,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize,schulze,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize_len,plurality,0.15364333652924256,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize_len,irv,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize_len,borda,0.40076701821668265,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize_len,copeland,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,homogenize_len,schulze,0.174496644295302,inf
+00017-00000001.toi,2010 Berkeley City Council - District 7,noise,plurality,0.15364333652924256,1.0
+00017-00000001.toi,2010 Berkeley City Council - District 7,noise,irv,0.174496644295302,1.0
+00017-00000001.toi,2010 Berkeley City Council - District 7,noise,borda,0.40076701821668265,1.0
+00017-00000001.toi,2010 Berkeley City Council - District 7,noise,copeland,0.174496644295302,1.0
+00017-00000001.toi,2010 Berkeley City Council - District 7,noise,schulze,0.174496644295302,1.0
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete,plurality,0.024747002296113613,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete,irv,0.06837316098307679,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete,borda,0.2827904867193922,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete,copeland,0.04714119681378802,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete,schulze,0.04714119681378802,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete_uniform,plurality,0.024747002296113613,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete_uniform,irv,0.06837316098307679,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete_uniform,borda,0.2827904867193922,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete_uniform,copeland,0.04714119681378802,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,complete_uniform,schulze,0.04714119681378802,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize,plurality,0.024747002296113613,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize,irv,0.06837316098307679,0.75
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize,borda,0.2827904867193922,0.75
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize,copeland,0.04714119681378802,0.75
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize,schulze,0.04714119681378802,0.75
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize_len,plurality,0.024747002296113613,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize_len,irv,0.06837316098307679,0.4
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize_len,borda,0.2827904867193922,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize_len,copeland,0.04714119681378802,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,homogenize_len,schulze,0.04714119681378802,inf
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,noise,plurality,0.024747002296113613,1.0
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,noise,irv,0.06837316098307679,1.0
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,noise,borda,0.2827904867193922,1.0
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,noise,copeland,0.04714119681378802,1.0
+00018-00000002.soi,2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In,noise,schulze,0.04714119681378802,1.0
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete,plurality,0.3333019696399448,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete,irv,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete,borda,1.5392673441224438,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete,copeland,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete,schulze,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete_uniform,plurality,0.3333019696399448,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete_uniform,irv,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete_uniform,borda,1.5392673441224438,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete_uniform,copeland,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,complete_uniform,schulze,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize,plurality,0.3333019696399448,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize,irv,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize,borda,1.5392673441224438,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize,copeland,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize,schulze,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize_len,plurality,0.3333019696399448,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize_len,irv,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize_len,borda,1.5392673441224438,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize_len,copeland,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,homogenize_len,schulze,0.37075021954585374,inf
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,noise,plurality,0.3333019696399448,1.0
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,noise,irv,0.37075021954585374,1.0
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,noise,borda,1.5392673441224438,1.0
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,noise,copeland,0.37075021954585374,1.0
+00018-00000004.soi,2009 Minneapolis Board of Estimate and Taxation Election - No Write In,noise,schulze,0.37075021954585374,1.0
+00019-00000001.toi,2010 Oakland City Council - District 4,complete,plurality,0.19023593292009033,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,complete,irv,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,complete,borda,0.7109221085003123,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,complete,copeland,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,complete,schulze,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,complete_uniform,plurality,0.19023593292009033,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,complete_uniform,irv,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,complete_uniform,borda,0.7109221085003123,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,complete_uniform,copeland,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,complete_uniform,schulze,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize,plurality,0.19023593292009033,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize,irv,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize,borda,0.7109221085003123,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize,copeland,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize,schulze,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize_len,plurality,0.19023593292009033,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize_len,irv,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize_len,borda,0.7109221085003123,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize_len,copeland,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,homogenize_len,schulze,0.22406419681898995,inf
+00019-00000001.toi,2010 Oakland City Council - District 4,noise,plurality,0.19023593292009033,1.0
+00019-00000001.toi,2010 Oakland City Council - District 4,noise,irv,0.22406419681898995,1.0
+00019-00000001.toi,2010 Oakland City Council - District 4,noise,borda,0.7109221085003123,1.0
+00019-00000001.toi,2010 Oakland City Council - District 4,noise,copeland,0.22406419681898995,1.0
+00019-00000001.toi,2010 Oakland City Council - District 4,noise,schulze,0.22406419681898995,1.0
+00019-00000002.toi,2010 Oakland Mayor,complete,plurality,0.08495067598436522,inf
+00019-00000002.toi,2010 Oakland Mayor,complete,irv,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,complete,borda,0.18640755342729995,inf
+00019-00000002.toi,2010 Oakland Mayor,complete,copeland,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,complete,schulze,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,complete_uniform,plurality,0.08495067598436522,inf
+00019-00000002.toi,2010 Oakland Mayor,complete_uniform,irv,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,complete_uniform,borda,0.18640755342729995,inf
+00019-00000002.toi,2010 Oakland Mayor,complete_uniform,copeland,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,complete_uniform,schulze,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,homogenize,plurality,0.08495067598436522,inf
+00019-00000002.toi,2010 Oakland Mayor,homogenize,irv,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,homogenize,borda,0.18640755342729995,inf
+00019-00000002.toi,2010 Oakland Mayor,homogenize,copeland,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,homogenize,schulze,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,homogenize_len,plurality,0.08495067598436522,inf
+00019-00000002.toi,2010 Oakland Mayor,homogenize_len,irv,0.01951809675290614,0.3
+00019-00000002.toi,2010 Oakland Mayor,homogenize_len,borda,0.18640755342729995,inf
+00019-00000002.toi,2010 Oakland Mayor,homogenize_len,copeland,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,homogenize_len,schulze,0.01951809675290614,inf
+00019-00000002.toi,2010 Oakland Mayor,noise,plurality,0.08495067598436522,1.0
+00019-00000002.toi,2010 Oakland Mayor,noise,irv,0.01951809675290614,1.0
+00019-00000002.toi,2010 Oakland Mayor,noise,borda,0.18640755342729995,1.0
+00019-00000002.toi,2010 Oakland Mayor,noise,copeland,0.01951809675290614,1.0
+00019-00000002.toi,2010 Oakland Mayor,noise,schulze,0.01951809675290614,1.0
+00019-00000003.toi,2012 Oakland City Council - At Large,complete,plurality,0.15409351039004335,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,complete,irv,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,complete,borda,0.7419296588509835,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,complete,copeland,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,complete,schulze,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,complete_uniform,plurality,0.15409351039004335,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,complete_uniform,irv,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,complete_uniform,borda,0.7419296588509835,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,complete_uniform,copeland,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,complete_uniform,schulze,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize,plurality,0.15409351039004335,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize,irv,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize,borda,0.7419296588509835,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize,copeland,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize,schulze,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize_len,plurality,0.15409351039004335,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize_len,irv,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize_len,borda,0.7419296588509835,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize_len,copeland,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,homogenize_len,schulze,0.1919935548394266,inf
+00019-00000003.toi,2012 Oakland City Council - At Large,noise,plurality,0.15409351039004335,1.0
+00019-00000003.toi,2012 Oakland City Council - At Large,noise,irv,0.1919935548394266,1.0
+00019-00000003.toi,2012 Oakland City Council - At Large,noise,borda,0.7419296588509835,1.0
+00019-00000003.toi,2012 Oakland City Council - At Large,noise,copeland,0.1919935548394266,1.0
+00019-00000003.toi,2012 Oakland City Council - At Large,noise,schulze,0.1919935548394266,1.0
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete,plurality,0.03134829475172292,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete,irv,0.02982859162396183,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete,borda,0.18907934264004242,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete,copeland,0.02982859162396183,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete,schulze,0.02982859162396183,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete_uniform,plurality,0.03134829475172292,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete_uniform,irv,0.02982859162396183,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete_uniform,borda,0.18907934264004242,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete_uniform,copeland,0.02982859162396183,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,complete_uniform,schulze,0.02982859162396183,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize,plurality,0.03134829475172292,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize,irv,0.02982859162396183,0.3
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize,borda,0.18907934264004242,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize,copeland,0.02982859162396183,0.3
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize,schulze,0.02982859162396183,0.3
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize_len,plurality,0.03134829475172292,inf
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize_len,irv,0.02982859162396183,0.15
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize_len,borda,0.18907934264004242,0.5
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize_len,copeland,0.02982859162396183,0.15
+00019-00000004.toi,M2012 Oakland City Council - District 1,homogenize_len,schulze,0.02982859162396183,0.15
+00019-00000004.toi,M2012 Oakland City Council - District 1,noise,plurality,0.03134829475172292,1.0
+00019-00000004.toi,M2012 Oakland City Council - District 1,noise,irv,0.02982859162396183,1.0
+00019-00000004.toi,M2012 Oakland City Council - District 1,noise,borda,0.18907934264004242,1.0
+00019-00000004.toi,M2012 Oakland City Council - District 1,noise,copeland,0.02982859162396183,1.0
+00019-00000004.toi,M2012 Oakland City Council - District 1,noise,schulze,0.02982859162396183,1.0
+00019-00000005.toi,2012 Oakland City Council - District 3,complete,plurality,0.023072363321325978,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,complete,irv,0.06338060279968993,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,complete,borda,0.2549815329898317,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,complete,copeland,0.06338060279968993,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,complete,schulze,0.06338060279968993,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,complete_uniform,plurality,0.023072363321325978,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,complete_uniform,irv,0.06338060279968993,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,complete_uniform,borda,0.2549815329898317,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,complete_uniform,copeland,0.06338060279968993,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,complete_uniform,schulze,0.06338060279968993,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize,plurality,0.023072363321325978,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize,irv,0.06338060279968993,0.3
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize,borda,0.2549815329898317,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize,copeland,0.06338060279968993,0.6
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize,schulze,0.06338060279968993,0.6
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize_len,plurality,0.023072363321325978,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize_len,irv,0.06338060279968993,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize_len,borda,0.2549815329898317,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize_len,copeland,0.06338060279968993,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,homogenize_len,schulze,0.06338060279968993,inf
+00019-00000005.toi,2012 Oakland City Council - District 3,noise,plurality,0.023072363321325978,1.0
+00019-00000005.toi,2012 Oakland City Council - District 3,noise,irv,0.06338060279968993,1.0
+00019-00000005.toi,2012 Oakland City Council - District 3,noise,borda,0.2549815329898317,1.0
+00019-00000005.toi,2012 Oakland City Council - District 3,noise,copeland,0.06338060279968993,1.0
+00019-00000005.toi,2012 Oakland City Council - District 3,noise,schulze,0.06338060279968993,1.0
+00019-00000006.toi,2012 Oakland City Council - District 5,complete,plurality,0.07664266026495954,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,complete,irv,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,complete,borda,0.2739397172579354,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,complete,copeland,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,complete,schulze,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,complete_uniform,plurality,0.07664266026495954,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,complete_uniform,irv,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,complete_uniform,borda,0.2739397172579354,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,complete_uniform,copeland,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,complete_uniform,schulze,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize,plurality,0.07664266026495954,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize,irv,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize,borda,0.2739397172579354,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize,copeland,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize,schulze,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize_len,plurality,0.07664266026495954,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize_len,irv,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize_len,borda,0.2739397172579354,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize_len,copeland,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,homogenize_len,schulze,0.08668978394238464,inf
+00019-00000006.toi,2012 Oakland City Council - District 5,noise,plurality,0.07664266026495954,1.0
+00019-00000006.toi,2012 Oakland City Council - District 5,noise,irv,0.08668978394238464,1.0
+00019-00000006.toi,2012 Oakland City Council - District 5,noise,borda,0.2739397172579354,1.0
+00019-00000006.toi,2012 Oakland City Council - District 5,noise,copeland,0.08668978394238464,1.0
+00019-00000006.toi,2012 Oakland City Council - District 5,noise,schulze,0.08668978394238464,1.0
+00019-00000007.toi,2012 Oakland School Director - District 3,complete,plurality,0.19995160900072587,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,complete,irv,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,complete,borda,0.42864747157028793,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,complete,copeland,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,complete,schulze,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,complete_uniform,plurality,0.19995160900072587,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,complete_uniform,irv,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,complete_uniform,borda,0.42864747157028793,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,complete_uniform,copeland,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,complete_uniform,schulze,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize,plurality,0.19995160900072587,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize,irv,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize,borda,0.42864747157028793,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize,copeland,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize,schulze,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize_len,plurality,0.19995160900072587,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize_len,irv,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize_len,borda,0.42864747157028793,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize_len,copeland,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,homogenize_len,schulze,0.20425840793612388,inf
+00019-00000007.toi,2012 Oakland School Director - District 3,noise,plurality,0.19995160900072587,1.0
+00019-00000007.toi,2012 Oakland School Director - District 3,noise,irv,0.20425840793612388,1.0
+00019-00000007.toi,2012 Oakland School Director - District 3,noise,borda,0.42864747157028793,1.0
+00019-00000007.toi,2012 Oakland School Director - District 3,noise,copeland,0.20425840793612388,1.0
+00019-00000007.toi,2012 Oakland School Director - District 3,noise,schulze,0.20425840793612388,1.0
+00020-00000001.toi,2009 Pierce County Auditor,complete,plurality,0.08661971830985915,inf
+00020-00000001.toi,2009 Pierce County Auditor,complete,irv,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,complete,borda,0.20637063119457486,inf
+00020-00000001.toi,2009 Pierce County Auditor,complete,copeland,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,complete,schulze,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,complete_uniform,plurality,0.08661971830985915,inf
+00020-00000001.toi,2009 Pierce County Auditor,complete_uniform,irv,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,complete_uniform,borda,0.20637063119457486,inf
+00020-00000001.toi,2009 Pierce County Auditor,complete_uniform,copeland,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,complete_uniform,schulze,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize,plurality,0.08661971830985915,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize,irv,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize,borda,0.20637063119457486,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize,copeland,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize,schulze,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize_len,plurality,0.08661971830985915,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize_len,irv,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize_len,borda,0.20637063119457486,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize_len,copeland,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,homogenize_len,schulze,0.10941575378195097,inf
+00020-00000001.toi,2009 Pierce County Auditor,noise,plurality,0.08661971830985915,1.0
+00020-00000001.toi,2009 Pierce County Auditor,noise,irv,0.10941575378195097,1.0
+00020-00000001.toi,2009 Pierce County Auditor,noise,borda,0.20637063119457486,1.0
+00020-00000001.toi,2009 Pierce County Auditor,noise,copeland,0.10941575378195097,1.0
+00020-00000001.toi,2009 Pierce County Auditor,noise,schulze,0.10941575378195097,1.0
+00020-00000002.toi,2008 Pierce County Council - District 2,complete,plurality,0.1913398038823294,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,complete,irv,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,complete,borda,0.3201170702421453,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,complete,copeland,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,complete,schulze,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,complete_uniform,plurality,0.1913398038823294,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,complete_uniform,irv,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,complete_uniform,borda,0.3201170702421453,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,complete_uniform,copeland,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,complete_uniform,schulze,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize,plurality,0.1913398038823294,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize,irv,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize,borda,0.3201170702421453,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize,copeland,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize,schulze,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize_len,plurality,0.1913398038823294,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize_len,irv,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize_len,borda,0.3201170702421453,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize_len,copeland,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,homogenize_len,schulze,0.10036021612967781,inf
+00020-00000002.toi,2008 Pierce County Council - District 2,noise,plurality,0.1913398038823294,1.0
+00020-00000002.toi,2008 Pierce County Council - District 2,noise,irv,0.10036021612967781,1.0
+00020-00000002.toi,2008 Pierce County Council - District 2,noise,borda,0.3201170702421453,1.0
+00020-00000002.toi,2008 Pierce County Council - District 2,noise,copeland,0.10036021612967781,1.0
+00020-00000002.toi,2008 Pierce County Council - District 2,noise,schulze,0.10036021612967781,1.0
+00020-00000003.toi,2008 Pierce County Executive,complete,plurality,0.08658200037510383,inf
+00020-00000003.toi,2008 Pierce County Executive,complete,irv,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,complete,borda,0.025818530128874955,inf
+00020-00000003.toi,2008 Pierce County Executive,complete,copeland,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,complete,schulze,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,complete_uniform,plurality,0.08658200037510383,inf
+00020-00000003.toi,2008 Pierce County Executive,complete_uniform,irv,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,complete_uniform,borda,0.025818530128874955,inf
+00020-00000003.toi,2008 Pierce County Executive,complete_uniform,copeland,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,complete_uniform,schulze,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize,plurality,0.08658200037510383,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize,irv,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize,borda,0.025818530128874955,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize,copeland,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize,schulze,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize_len,plurality,0.08658200037510383,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize_len,irv,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize_len,borda,0.025818530128874955,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize_len,copeland,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,homogenize_len,schulze,0.013346328001500415,inf
+00020-00000003.toi,2008 Pierce County Executive,noise,plurality,0.08658200037510383,1.0
+00020-00000003.toi,2008 Pierce County Executive,noise,irv,0.013346328001500415,1.0
+00020-00000003.toi,2008 Pierce County Executive,noise,borda,0.025818530128874955,1.0
+00020-00000003.toi,2008 Pierce County Executive,noise,copeland,0.013346328001500415,1.0
+00020-00000003.toi,2008 Pierce County Executive,noise,schulze,0.013346328001500415,1.0
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete,plurality,0.058922384917216956,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete,irv,0.02770791463297923,1.0
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete,borda,0.02873002201167576,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete,copeland,0.008238108909943535,1.0
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete,schulze,0.008238108909943535,0.3
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete_uniform,plurality,0.058922384917216956,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete_uniform,irv,0.02770791463297923,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete_uniform,borda,0.02873002201167576,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete_uniform,copeland,0.008238108909943535,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,complete_uniform,schulze,0.008238108909943535,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize,plurality,0.058922384917216956,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize,irv,0.02770791463297923,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize,borda,0.02873002201167576,0.1
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize,copeland,0.008238108909943535,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize,schulze,0.008238108909943535,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize_len,plurality,0.058922384917216956,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize_len,irv,0.02770791463297923,0.1
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize_len,borda,0.02873002201167576,inf
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize_len,copeland,0.008238108909943535,0.1
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,homogenize_len,schulze,0.008238108909943535,0.05
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,noise,plurality,0.058922384917216956,1.0
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,noise,irv,0.02770791463297923,1.0
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,noise,borda,0.02873002201167576,1.0
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,noise,copeland,0.008238108909943535,1.0
+00020-00000004.toi,2008 Pierce County Assessor - Treasurer,noise,schulze,0.008238108909943535,1.0
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete,plurality,0.064863537500877,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete,irv,0.011646670876306742,0.6
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete,borda,0.07124815828246685,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete,copeland,0.011646670876306742,0.6
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete,schulze,0.011646670876306742,0.6
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete_uniform,plurality,0.064863537500877,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete_uniform,irv,0.011646670876306742,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete_uniform,borda,0.07124815828246685,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete_uniform,copeland,0.011646670876306742,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,complete_uniform,schulze,0.011646670876306742,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize,plurality,0.064863537500877,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize,irv,0.011646670876306742,0.15
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize,borda,0.07124815828246685,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize,copeland,0.011646670876306742,0.15
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize,schulze,0.011646670876306742,0.15
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize_len,plurality,0.064863537500877,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize_len,irv,0.011646670876306742,0.15
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize_len,borda,0.07124815828246685,inf
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize_len,copeland,0.011646670876306742,0.15
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,homogenize_len,schulze,0.011646670876306742,0.15
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,noise,plurality,0.064863537500877,1.0
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,noise,irv,0.011646670876306742,1.0
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,noise,borda,0.07124815828246685,1.0
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,noise,copeland,0.011646670876306742,1.0
+00021-00000001.toi,2008 San Francisco Board of Supervisors - District 1,noise,schulze,0.011646670876306742,1.0
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete,plurality,0.040375856550818594,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete,irv,0.04710516597595503,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete,borda,0.21345041237536416,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete,copeland,0.04710516597595503,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete,schulze,0.04710516597595503,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete_uniform,plurality,0.040375856550818594,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete_uniform,irv,0.04710516597595503,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete_uniform,borda,0.21345041237536416,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete_uniform,copeland,0.04710516597595503,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,complete_uniform,schulze,0.04710516597595503,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize,plurality,0.040375856550818594,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize,irv,0.04710516597595503,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize,borda,0.21345041237536416,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize,copeland,0.04710516597595503,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize,schulze,0.04710516597595503,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize_len,plurality,0.040375856550818594,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize_len,irv,0.04710516597595503,0.75
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize_len,borda,0.21345041237536416,inf
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize_len,copeland,0.04710516597595503,0.75
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,homogenize_len,schulze,0.04710516597595503,0.75
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,noise,plurality,0.040375856550818594,1.0
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,noise,irv,0.04710516597595503,1.0
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,noise,borda,0.21345041237536416,1.0
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,noise,copeland,0.04710516597595503,1.0
+00021-00000002.toi,2008 San Francisco Board of Supervisors - District 11,noise,schulze,0.04710516597595503,1.0
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete,plurality,0.15464071298057203,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete,irv,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete,borda,0.7550807323712571,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete,copeland,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete,schulze,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete_uniform,plurality,0.15464071298057203,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete_uniform,irv,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete_uniform,borda,0.7550807323712571,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete_uniform,copeland,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,complete_uniform,schulze,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize,plurality,0.15464071298057203,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize,irv,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize,borda,0.7550807323712571,1.0
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize,copeland,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize,schulze,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize_len,plurality,0.15464071298057203,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize_len,irv,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize_len,borda,0.7550807323712571,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize_len,copeland,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,homogenize_len,schulze,0.16001044113808405,inf
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,noise,plurality,0.15464071298057203,1.0
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,noise,irv,0.16001044113808405,1.0
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,noise,borda,0.7550807323712571,1.0
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,noise,copeland,0.16001044113808405,1.0
+00021-00000003.toi,2008 San Francisco - Board of Supervisors District 3,noise,schulze,0.16001044113808405,1.0
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete,plurality,0.17236215112321307,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete,irv,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete,borda,0.30125936010891763,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete,copeland,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete,schulze,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete_uniform,plurality,0.17236215112321307,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete_uniform,irv,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete_uniform,borda,0.30125936010891763,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete_uniform,copeland,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,complete_uniform,schulze,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize,plurality,0.17236215112321307,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize,irv,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize,borda,0.30125936010891763,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize,copeland,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize,schulze,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize_len,plurality,0.17236215112321307,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize_len,irv,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize_len,borda,0.30125936010891763,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize_len,copeland,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,homogenize_len,schulze,0.1624574540503744,inf
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,noise,plurality,0.17236215112321307,1.0
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,noise,irv,0.1624574540503744,1.0
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,noise,borda,0.30125936010891763,1.0
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,noise,copeland,0.1624574540503744,1.0
+00021-00000004.toi,2008 San Francisco Board of Supervisors - District 4,noise,schulze,0.1624574540503744,1.0
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete,plurality,0.06770912403218461,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete,irv,0.06820252011537878,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete,borda,0.19887657507211173,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete,copeland,0.06820252011537878,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete,schulze,0.06820252011537878,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete_uniform,plurality,0.06770912403218461,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete_uniform,irv,0.06820252011537878,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete_uniform,borda,0.19887657507211173,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete_uniform,copeland,0.06820252011537878,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,complete_uniform,schulze,0.06820252011537878,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize,plurality,0.06770912403218461,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize,irv,0.06820252011537878,0.4
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize,borda,0.19887657507211173,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize,copeland,0.06820252011537878,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize,schulze,0.06820252011537878,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize_len,plurality,0.06770912403218461,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize_len,irv,0.06820252011537878,0.5
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize_len,borda,0.19887657507211173,inf
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize_len,copeland,0.06820252011537878,0.5
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,homogenize_len,schulze,0.06820252011537878,0.5
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,noise,plurality,0.06770912403218461,1.0
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,noise,irv,0.06820252011537878,1.0
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,noise,borda,0.19887657507211173,1.0
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,noise,copeland,0.06820252011537878,1.0
+00021-00000005.toi,2008 San Francisco Board of Supervisors - District 9,noise,schulze,0.06820252011537878,1.0
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete,plurality,0.020616532495582172,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete,irv,0.028797696184305256,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete,borda,0.09738857255055959,0.6
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete,copeland,0.018783951829308202,0.5
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete,schulze,0.018783951829308202,0.5
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete_uniform,plurality,0.020616532495582172,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete_uniform,irv,0.028797696184305256,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete_uniform,borda,0.09738857255055959,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete_uniform,copeland,0.018783951829308202,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,complete_uniform,schulze,0.018783951829308202,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize,plurality,0.020616532495582172,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize,irv,0.028797696184305256,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize,borda,0.09738857255055959,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize,copeland,0.018783951829308202,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize,schulze,0.018783951829308202,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize_len,plurality,0.020616532495582172,inf
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize_len,irv,0.028797696184305256,0.75
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize_len,borda,0.09738857255055959,0.6
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize_len,copeland,0.018783951829308202,0.4
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,homogenize_len,schulze,0.018783951829308202,0.4
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,noise,plurality,0.020616532495582172,1.0
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,noise,irv,0.028797696184305256,1.0
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,noise,borda,0.09738857255055959,1.0
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,noise,copeland,0.018783951829308202,1.0
+00021-00000006.toi,2010 San Francisco Board of Supervisors - District 10,noise,schulze,0.018783951829308202,1.0
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete,plurality,0.007484407484407485,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete,irv,0.011476091476091476,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete,borda,0.09272349272349273,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete,copeland,0.011476091476091476,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete,schulze,0.011476091476091476,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete_uniform,plurality,0.007484407484407485,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete_uniform,irv,0.011476091476091476,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete_uniform,borda,0.09272349272349273,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete_uniform,copeland,0.011476091476091476,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,complete_uniform,schulze,0.011476091476091476,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize,plurality,0.007484407484407485,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize,irv,0.011476091476091476,0.75
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize,borda,0.09272349272349273,0.75
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize,copeland,0.011476091476091476,0.75
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize,schulze,0.011476091476091476,0.75
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize_len,plurality,0.007484407484407485,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize_len,irv,0.011476091476091476,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize_len,borda,0.09272349272349273,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize_len,copeland,0.011476091476091476,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,homogenize_len,schulze,0.011476091476091476,inf
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,noise,plurality,0.007484407484407485,1.0
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,noise,irv,0.011476091476091476,1.0
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,noise,borda,0.09272349272349273,1.0
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,noise,copeland,0.011476091476091476,1.0
+00021-00000007.toi,2010 San Francisco Board of Supervisors - District 2,noise,schulze,0.011476091476091476,1.0
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete,plurality,0.047187112763320944,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete,irv,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete,borda,0.40862453531598514,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete,copeland,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete,schulze,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete_uniform,plurality,0.047187112763320944,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete_uniform,irv,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete_uniform,borda,0.40862453531598514,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete_uniform,copeland,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,complete_uniform,schulze,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize,plurality,0.047187112763320944,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize,irv,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize,borda,0.40862453531598514,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize,copeland,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize,schulze,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize_len,plurality,0.047187112763320944,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize_len,irv,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize_len,borda,0.40862453531598514,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize_len,copeland,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,homogenize_len,schulze,0.06701363073110285,inf
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,noise,plurality,0.047187112763320944,1.0
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,noise,irv,0.06701363073110285,1.0
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,noise,borda,0.40862453531598514,1.0
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,noise,copeland,0.06701363073110285,1.0
+00021-00000008.toi,2010 San Francisco Board of Supervisors - District 6,noise,schulze,0.06701363073110285,1.0
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete,plurality,0.06756253402481305,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete,irv,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete,borda,0.31913125698404055,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete,copeland,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete,schulze,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete_uniform,plurality,0.06756253402481305,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete_uniform,irv,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete_uniform,borda,0.31913125698404055,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete_uniform,copeland,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,complete_uniform,schulze,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize,plurality,0.06756253402481305,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize,irv,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize,borda,0.31913125698404055,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize,copeland,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize,schulze,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize_len,plurality,0.06756253402481305,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize_len,irv,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize_len,borda,0.31913125698404055,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize_len,copeland,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,homogenize_len,schulze,0.10120053866651385,inf
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,noise,plurality,0.06756253402481305,1.0
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,noise,irv,0.10120053866651385,1.0
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,noise,borda,0.31913125698404055,1.0
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,noise,copeland,0.10120053866651385,1.0
+00021-00000009.toi,2010 San Francisco Board of Supervisors - District 8,noise,schulze,0.10120053866651385,1.0
+00021-00000010.toi,2011 San Francisco District Attorney,complete,plurality,0.17935257137867808,inf
+00021-00000010.toi,2011 San Francisco District Attorney,complete,irv,0.21567493233214005,inf
+00021-00000010.toi,2011 San Francisco District Attorney,complete,borda,0.25428926918711253,inf
+00021-00000010.toi,2011 San Francisco District Attorney,complete,copeland,0.09082773072557408,inf
+00021-00000010.toi,2011 San Francisco District Attorney,complete,schulze,0.09082773072557408,inf
+00021-00000010.toi,2011 San Francisco District Attorney,complete_uniform,plurality,0.17935257137867808,inf
+00021-00000010.toi,2011 San Francisco District Attorney,complete_uniform,irv,0.21567493233214005,inf
+00021-00000010.toi,2011 San Francisco District Attorney,complete_uniform,borda,0.25428926918711253,inf
+00021-00000010.toi,2011 San Francisco District Attorney,complete_uniform,copeland,0.09082773072557408,inf
+00021-00000010.toi,2011 San Francisco District Attorney,complete_uniform,schulze,0.09082773072557408,inf
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize,plurality,0.17935257137867808,inf
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize,irv,0.21567493233214005,inf
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize,borda,0.25428926918711253,inf
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize,copeland,0.09082773072557408,inf
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize,schulze,0.09082773072557408,inf
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize_len,plurality,0.17935257137867808,inf
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize_len,irv,0.21567493233214005,inf
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize_len,borda,0.25428926918711253,0.6
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize_len,copeland,0.09082773072557408,inf
+00021-00000010.toi,2011 San Francisco District Attorney,homogenize_len,schulze,0.09082773072557408,inf
+00021-00000010.toi,2011 San Francisco District Attorney,noise,plurality,0.17935257137867808,1.0
+00021-00000010.toi,2011 San Francisco District Attorney,noise,irv,0.21567493233214005,1.0
+00021-00000010.toi,2011 San Francisco District Attorney,noise,borda,0.25428926918711253,1.0
+00021-00000010.toi,2011 San Francisco District Attorney,noise,copeland,0.09082773072557408,1.0
+00021-00000010.toi,2011 San Francisco District Attorney,noise,schulze,0.09082773072557408,1.0
+00021-00000011.toi,2011 San Francisco Mayor,complete,plurality,0.12960161100132994,inf
+00021-00000011.toi,2011 San Francisco Mayor,complete,irv,0.14677234375925438,inf
+00021-00000011.toi,2011 San Francisco Mayor,complete,borda,0.6333625883708534,inf
+00021-00000011.toi,2011 San Francisco Mayor,complete,copeland,0.12342036258298648,inf
+00021-00000011.toi,2011 San Francisco Mayor,complete,schulze,0.12342036258298648,inf
+00021-00000011.toi,2011 San Francisco Mayor,complete_uniform,plurality,0.12960161100132994,inf
+00021-00000011.toi,2011 San Francisco Mayor,complete_uniform,irv,0.14677234375925438,inf
+00021-00000011.toi,2011 San Francisco Mayor,complete_uniform,borda,0.6333625883708534,inf
+00021-00000011.toi,2011 San Francisco Mayor,complete_uniform,copeland,0.12342036258298648,inf
+00021-00000011.toi,2011 San Francisco Mayor,complete_uniform,schulze,0.12342036258298648,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize,plurality,0.12960161100132994,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize,irv,0.14677234375925438,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize,borda,0.6333625883708534,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize,copeland,0.12342036258298648,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize,schulze,0.12342036258298648,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize_len,plurality,0.12960161100132994,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize_len,irv,0.14677234375925438,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize_len,borda,0.6333625883708534,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize_len,copeland,0.12342036258298648,inf
+00021-00000011.toi,2011 San Francisco Mayor,homogenize_len,schulze,0.12342036258298648,inf
+00021-00000011.toi,2011 San Francisco Mayor,noise,plurality,0.12960161100132994,1.0
+00021-00000011.toi,2011 San Francisco Mayor,noise,irv,0.14677234375925438,1.0
+00021-00000011.toi,2011 San Francisco Mayor,noise,borda,0.6333625883708534,1.0
+00021-00000011.toi,2011 San Francisco Mayor,noise,copeland,0.12342036258298648,1.0
+00021-00000011.toi,2011 San Francisco Mayor,noise,schulze,0.12342036258298648,1.0
+00021-00000012.toi,2011 San Francisco Sheriff,complete,plurality,0.10326930221377216,inf
+00021-00000012.toi,2011 San Francisco Sheriff,complete,irv,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,complete,borda,0.23423260997836493,1.0
+00021-00000012.toi,2011 San Francisco Sheriff,complete,copeland,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,complete,schulze,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,complete_uniform,plurality,0.10326930221377216,inf
+00021-00000012.toi,2011 San Francisco Sheriff,complete_uniform,irv,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,complete_uniform,borda,0.23423260997836493,inf
+00021-00000012.toi,2011 San Francisco Sheriff,complete_uniform,copeland,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,complete_uniform,schulze,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize,plurality,0.10326930221377216,inf
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize,irv,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize,borda,0.23423260997836493,inf
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize,copeland,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize,schulze,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize_len,plurality,0.10326930221377216,inf
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize_len,irv,0.06261609737975043,0.4
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize_len,borda,0.23423260997836493,1.0
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize_len,copeland,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,homogenize_len,schulze,0.06261609737975043,inf
+00021-00000012.toi,2011 San Francisco Sheriff,noise,plurality,0.10326930221377216,1.0
+00021-00000012.toi,2011 San Francisco Sheriff,noise,irv,0.06261609737975043,1.0
+00021-00000012.toi,2011 San Francisco Sheriff,noise,borda,0.23423260997836493,1.0
+00021-00000012.toi,2011 San Francisco Sheriff,noise,copeland,0.06261609737975043,1.0
+00021-00000012.toi,2011 San Francisco Sheriff,noise,schulze,0.06261609737975043,1.0
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete,plurality,0.08637027282356646,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete,irv,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete,borda,0.42472302539291745,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete,copeland,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete,schulze,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete_uniform,plurality,0.08637027282356646,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete_uniform,irv,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete_uniform,borda,0.42472302539291745,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete_uniform,copeland,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,complete_uniform,schulze,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize,plurality,0.08637027282356646,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize,irv,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize,borda,0.42472302539291745,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize,copeland,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize,schulze,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize_len,plurality,0.08637027282356646,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize_len,irv,0.09427156394033953,0.75
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize_len,borda,0.42472302539291745,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize_len,copeland,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,homogenize_len,schulze,0.09427156394033953,inf
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,noise,plurality,0.08637027282356646,1.0
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,noise,irv,0.09427156394033953,1.0
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,noise,borda,0.42472302539291745,1.0
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,noise,copeland,0.09427156394033953,1.0
+00021-00000013.toi,2012 San Francisco Board of Supervisors - District 5,noise,schulze,0.09427156394033953,1.0
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete,plurality,0.04869677837137769,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete,irv,0.00479197021207706,0.2
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete,borda,0.07417840375586854,0.6
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete,copeland,0.00479197021207706,0.2
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete,schulze,0.00479197021207706,0.2
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete_uniform,plurality,0.04869677837137769,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete_uniform,irv,0.00479197021207706,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete_uniform,borda,0.07417840375586854,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete_uniform,copeland,0.00479197021207706,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,complete_uniform,schulze,0.00479197021207706,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize,plurality,0.04869677837137769,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize,irv,0.00479197021207706,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize,borda,0.07417840375586854,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize,copeland,0.00479197021207706,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize,schulze,0.00479197021207706,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize_len,plurality,0.04869677837137769,inf
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize_len,irv,0.00479197021207706,0.05
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize_len,borda,0.07417840375586854,0.1
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize_len,copeland,0.00479197021207706,0.05
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,homogenize_len,schulze,0.00479197021207706,0.05
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,noise,plurality,0.04869677837137769,1.0
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,noise,irv,0.00479197021207706,1.0
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,noise,borda,0.07417840375586854,1.0
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,noise,copeland,0.00479197021207706,1.0
+00021-00000014.toi,San Francisco Board of Supervisors - District 7,noise,schulze,0.00479197021207706,1.0
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete,plurality,0.1724137931034483,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete,irv,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete,borda,0.2413793103448276,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete,copeland,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete,schulze,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete_uniform,plurality,0.1724137931034483,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete_uniform,irv,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete_uniform,borda,0.2413793103448276,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete_uniform,copeland,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,complete_uniform,schulze,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize,plurality,0.1724137931034483,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize,irv,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize,borda,0.2413793103448276,1.0
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize,copeland,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize,schulze,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize_len,plurality,0.1724137931034483,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize_len,irv,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize_len,borda,0.2413793103448276,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize_len,copeland,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,homogenize_len,schulze,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,noise,plurality,0.1724137931034483,1.0
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,noise,irv,0.17733990147783252,1.0
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,noise,borda,0.2413793103448276,1.0
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,noise,copeland,0.17733990147783252,inf
+00023-00000001.toi,2007 Takoma Park City Council Special Election - Ward 5,noise,schulze,0.17733990147783252,1.0

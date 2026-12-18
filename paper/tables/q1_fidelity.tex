@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+& & & \multicolumn{2}{c}{Bullet votes (\%)} & \multicolumn{2}{c}{Rank SD} & \multicolumn{2}{c}{Single-peaked (\%)} & \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Electorate & Races & $n$ & Real & LLM & Real & LLM & Real & LLM & FC match (\%) \\
+\midrule
+Llama 3.2 3B, self persona & 21 & 72 & 27 & 2 & 2.10 & 1.83 & 52 & 49 & 65 \\
+Llama 3.2 3B, no persona & 3 & 50 & 21 & 2 & 2.20 & 1.90 & 49 & 39 & 64 \\
+Llama 3.2 3B, made-up names, self persona & 21 & 48 & 27 & 1 & 2.10 & 2.00 & 52 & 43 & 63 \\
+Qwen3 4B, self persona & 21 & 50 & 27 & 0 & 2.10 & 1.47 & 52 & 64 & 49 \\
+Claude Opus 5.5, detailed persona & 3 & 50 & 21 & 19 & 2.20 & 2.15 & 49 & 82 & 92 \\
+\bottomrule
+\end{tabular}

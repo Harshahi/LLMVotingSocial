@@ -1,0 +1,36 @@
+model               claude-opus-5-5 gemma-2-2b llama-3.2-3b           llama-3.2-3b-anon qwen3-4b
+mode                         agents    nothink      nothink                     nothink  nothink
+persona                    detailed       self         none      self              self     self
+elections                         3          1            3        21                21       21
+n_llm                          50.0       50.0         50.0    71.714            47.524   49.952
+fc_tv                         0.082      0.261        0.359     0.346             0.366    0.511
+human_mean_len                 2.53      2.023         2.53     2.278             2.279    2.278
+llm_mean_len                  2.187       2.98         3.42     3.036             3.082    3.217
+human_bullet                  0.208      0.282        0.208     0.275             0.274    0.274
+llm_bullet                    0.193        0.0         0.02     0.019             0.015      0.0
+human_distinct                0.658      0.617        0.658     0.543              0.58    0.568
+llm_distinct                   0.46       0.76         0.68     0.549             0.667    0.326
+human_modal_share             0.298      0.361        0.298     0.352              0.36    0.357
+llm_modal_share               0.407       0.18         0.24     0.285             0.258    0.432
+human_kendall                 0.205      0.164        0.205     0.207             0.207    0.207
+llm_kendall                   0.184      0.264        0.275     0.255             0.308     0.22
+human_rules_agree             0.547       0.86        0.547      0.68             0.669    0.667
+llm_rules_agree               0.667        1.0        0.667     0.905              0.81    0.667
+human_has_cw                   0.85       0.87         0.85     0.884             0.875    0.877
+llm_has_cw                    0.667        1.0          1.0     0.952             0.952    0.905
+human_single_peaked           0.617      0.647        0.617     0.665             0.667    0.665
+llm_single_peaked             0.807       0.36        0.433     0.517             0.452    0.645
+human_sp_long                 0.486      0.473        0.486     0.517             0.523    0.518
+llm_sp_long                   0.817      0.347        0.385     0.492             0.432    0.642
+human_rank_sd                 2.197      2.504        2.197     2.101             2.101    2.101
+llm_rank_sd                   2.149      2.288        1.899     1.827             1.998    1.474
+rank_mean_err                 0.334      1.109         0.83     0.939             1.009    1.282
+first_listed_top                NaN        0.0        0.267     0.356             0.405    0.186
+last_listed_top                 NaN       0.24        0.167     0.115               0.1      0.2
+chance_top                      NaN      0.167        0.178     0.194             0.194    0.194
+think_tokens                    NaN        NaN          NaN       NaN               NaN      NaN
+flip_plurality                  0.0        1.0        0.667     0.524             0.762    0.667
+flip_irv                      0.667        1.0        0.667     0.286             0.762    0.524
+flip_borda                    0.333        1.0          1.0     0.476             0.762    0.667
+flip_copeland                 0.333        1.0          1.0     0.333              0.81    0.524
+knows_winner                    1.0        NaN     0.333333  0.333333               NaN      0.0
