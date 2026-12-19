@@ -257,8 +257,14 @@ those answers.
 
 \paragraph{Controls.} I use two controls. First, I ask each model directly who won each election, to see whether it has the result memorized.
 Second, I repeat the ballots with every candidate's name replaced by a made-up name and then map the
-ballots back. If the model's accuracy depends on knowing the real candidates, it should fall to
-chance.
+ballots back. The prompt then contains only the election title and names the model has never seen,
+so nothing in it favors one candidate over another. Hence, if the model's accuracy depends on knowing
+the real candidates, it should fall to chance. The made-up names also show how the models vote when
+memory cannot play any role. If they still rank too many candidates and vary too little, these
+problems come from how the models simulate voters and not from what they know about the race. One
+limit of this control is that it removes all knowledge of the candidates at once. It cannot tell
+apart useful knowledge, such as a candidate's party or platform, from knowing which candidate became
+well known or won.
 
 \paragraph{Measures.} For Q1, I compare the LLM and real electorates on their first choices (the
 share of voters whose first choice would have to change to match), the share of single-candidate
