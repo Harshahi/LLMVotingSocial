@@ -1,0 +1,1217 @@
+{
+ "kind": "district",
+ "key": "ak-2022-governor.cvr",
+ "model": "sonnet",
+ "election": "2022 Alaska gubernatorial general election",
+ "candidates": [
+  "Bill Walker",
+  "Charlie Pierce",
+  "Les Gara",
+  "Mike Dunleavy"
+ ],
+ "max_ranks": 4,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/district__sonnet__ak-2022-governor.cvr__more0.jsonl",
+ "voters": [
+  {
+   "id": "1-100",
+   "who": "You are a Asian American voter with no college degree who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "1-101",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "1-102",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "1-103",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "1-104",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "1-105",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "1-106",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "1-107",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "1-108",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "1-109",
+   "who": "You are a Asian American voter with no college degree who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "1-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "1-111",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in Alaska State House District 1.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "2-100",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "2-101",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "2-102",
+   "who": "You are a Asian American voter with no college degree who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "2-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "2-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "2-105",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "2-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "2-107",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "2-108",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "2-109",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "2-110",
+   "who": "You are a Asian American voter with no college degree who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "2-111",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 2.",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "3-100",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "3-101",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "3-102",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "3-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "3-104",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "3-105",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "3-106",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "3-107",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "3-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "3-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "3-110",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "3-111",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 3.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "4-100",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "4-101",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "4-102",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "4-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "4-104",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "4-105",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "4-106",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "4-107",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "4-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "4-109",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "4-110",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "4-111",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 4.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "5-100",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "5-101",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "5-102",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "5-103",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "5-104",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "5-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "5-106",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "5-107",
+   "who": "You are a Asian American voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "5-108",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "5-109",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "5-110",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "5-111",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 5.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "6-100",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "6-101",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "6-102",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "6-103",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "6-104",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "6-105",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "6-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "6-107",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "6-108",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "6-109",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "6-110",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "6-111",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 6.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "7-100",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "7-101",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "7-102",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "7-103",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "7-104",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "7-105",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "7-106",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "7-107",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "7-108",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "7-109",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "7-110",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "7-111",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 7.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "8-100",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "8-101",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "8-102",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "8-103",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "8-104",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "8-105",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "8-106",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "8-107",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "8-108",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "8-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "8-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "8-111",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 8.",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "9-100",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "9-101",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "9-102",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "9-103",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "9-104",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "9-105",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "9-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "9-107",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "9-108",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "9-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "9-110",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "9-111",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in Alaska State House District 9.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "10-100",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "10-101",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "10-102",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "10-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "10-104",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "10-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "10-106",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": "10-107",
+   "who": "You are a white voter with no college degree who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "10-108",
+   "who": "You are a multiracial voter with no college degree who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": "10-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": "10-110",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": "10-111",
+   "who": "You are a Black voter with no college degree who lives in Alaska State House District 10.",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  }
+ ]
+}

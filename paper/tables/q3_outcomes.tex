@@ -4,10 +4,20 @@
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
 Electorate & Real & LLM & Plurality & IRV & LLM & Chance & tokens \\
 \midrule
-Llama 3.2 3B, self persona & 68 & 90 & 48 & 71 & 36 & 19 & -- \\
-Llama 3.2 3B, no persona & 55 & 67 & 33 & 33 & 27 & 18 & -- \\
-Llama 3.2 3B, made-up names, self persona & 67 & 81 & 24 & 24 & 40 & 19 & -- \\
-Qwen3 4B, self persona & 67 & 67 & 33 & 48 & 19 & 19 & -- \\
+Llama 3.2 3B, self persona & 70 & 93 & 48 & 66 & 37 & 20 & -- \\
+Llama 3.2 3B, no persona & 67 & 67 & 62 & 62 & 32 & 19 & -- \\
+Llama 3.2 3B, $T{=}0.5$, self persona & 70 & 75 & 50 & 50 & 48 & 19 & -- \\
+Llama 3.2 3B, made-up names, self persona & 69 & 83 & 21 & 21 & 39 & 20 & -- \\
+Qwen3 4B, self persona & 69 & 76 & 41 & 52 & 18 & 20 & -- \\
+Qwen3 4B, reasoning, self persona & 67 & 92 & 32 & 44 & 31 & 19 & 768 \\
+Qwen3 4B, detailed persona & 66 & 76 & 24 & 43 & 17 & 19 & -- \\
+Qwen 2.5 3B, self persona & 68 & 80 & 24 & 24 & 20 & 19 & -- \\
+Gemma 2 2B, self persona & 73 & 100 & 20 & 20 & 2 & 18 & -- \\
 Claude Opus 5.5, detailed persona & 55 & 67 & 100 & 33 & -- & -- & -- \\
+claude-fable-5-2, self persona & 70 & 50 & 75 & 88 & 28 & 23 & -- \\
+Claude Opus 5.5, self persona & 70 & 62 & 88 & 88 & 31 & 23 & -- \\
+claude-opus-5-5-anon, self persona & 74 & 75 & 50 & 25 & 64 & 19 & -- \\
+claude-opus-5-5-anon-alpha, self persona & 74 & 25 & 0 & 25 & 48 & 19 & -- \\
+qwen3-4b-anon, self persona & 68 & 84 & 12 & 8 & 8 & 19 & -- \\
 \bottomrule
 \end{tabular}

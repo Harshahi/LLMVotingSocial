@@ -4,10 +4,20 @@
 \cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
 Electorate & Races & $n$ & Real & LLM & Real & LLM & Real & LLM & FC match (\%) \\
 \midrule
-Llama 3.2 3B, self persona & 21 & 72 & 27 & 2 & 2.10 & 1.83 & 52 & 49 & 65 \\
-Llama 3.2 3B, no persona & 3 & 50 & 21 & 2 & 2.20 & 1.90 & 49 & 39 & 64 \\
-Llama 3.2 3B, made-up names, self persona & 21 & 48 & 27 & 1 & 2.10 & 2.00 & 52 & 43 & 63 \\
-Qwen3 4B, self persona & 21 & 50 & 27 & 0 & 2.10 & 1.47 & 52 & 64 & 49 \\
+Llama 3.2 3B, self persona & 29 & 71 & 30 & 2 & 2.03 & 1.67 & 53 & 51 & 65 \\
+Llama 3.2 3B, no persona & 21 & 48 & 27 & 4 & 2.10 & 1.86 & 52 & 48 & 67 \\
+Llama 3.2 3B, $T{=}0.5$, self persona & 4 & 50 & 33 & 0 & 2.19 & 1.18 & 47 & 48 & 55 \\
+Llama 3.2 3B, made-up names, self persona & 29 & 54 & 30 & 1 & 2.03 & 1.83 & 54 & 44 & 62 \\
+Qwen3 4B, self persona & 29 & 57 & 30 & 0 & 2.03 & 1.34 & 53 & 64 & 50 \\
+Qwen3 4B, reasoning, self persona & 25 & 30 & 29 & 0 & 2.12 & 1.38 & 55 & 66 & 50 \\
+Qwen3 4B, detailed persona & 21 & 30 & 28 & 0 & 2.10 & 1.38 & 56 & 67 & 46 \\
+Qwen 2.5 3B, self persona & 25 & 58 & 28 & 0 & 2.12 & 1.80 & 51 & 44 & 62 \\
+Gemma 2 2B, self persona & 5 & 49 & 32 & 1 & 2.25 & 1.75 & 47 & 40 & 59 \\
 Claude Opus 5.5, detailed persona & 3 & 50 & 21 & 19 & 2.20 & 2.15 & 49 & 82 & 92 \\
+claude-fable-5-2, self persona & 8 & 238 & 37 & 21 & 1.86 & 1.84 & 53 & 71 & 93 \\
+Claude Opus 5.5, self persona & 8 & 238 & 37 & 23 & 1.86 & 1.85 & 53 & 73 & 94 \\
+claude-opus-5-5-anon, self persona & 4 & 100 & 32 & 8 & 2.19 & 2.27 & 44 & 37 & 71 \\
+claude-opus-5-5-anon-alpha, self persona & 4 & 100 & 32 & 9 & 2.19 & 2.26 & 44 & 38 & 69 \\
+qwen3-4b-anon, self persona & 25 & 58 & 28 & 0 & 2.12 & 1.56 & 51 & 58 & 44 \\
 \bottomrule
 \end{tabular}

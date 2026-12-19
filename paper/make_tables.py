@@ -80,6 +80,11 @@ def q2_table():
 def calib():
     df = pd.read_csv(RES / "q1_calibration.csv")
     df = df[df.n_llm >= 20]
+    # Claude ballots excluded from the paper: the PrefLib self-persona round and all Sonnet/Haiku
+    # ballots (many copy the candidate order they were shown; see the quality check in the paper)
+    bad = df.model.str.startswith("claude") & (df.persona == "self") & ~df.file.str.endswith(".cvr")
+    bad |= df.model.str.contains("sonnet|haiku")
+    df = df[~bad]
     df["label"] = [label(m, mo, p) for m, mo, p in zip(df.model, df["mode"], df.persona)]
     return df
 
@@ -174,7 +179,7 @@ def personas():
              "inkling-2-mini__nothink__self": "Inkling 2 Mini", "qwen-2.5-3b__nothink__self": "Qwen 2.5 3B",
              "llama-3.2-3b__nothink__detailed": "Llama 3.2 3B, detailed",
              "qwen3-4b__nothink__detailed": "Qwen3 4B, detailed",
-             "claude-opus-5-5__agents__detailed": "Claude Opus 5.5, detailed",
+             "claude-opus-5-5__agents__self": "Claude Opus 5.5",
              "REAL PEOPLE (ANES 2020)": r"\textit{Real people (ANES 2020)}"}
     d = d[d.setting.isin(names) & ((d.personas >= 40) | d.personas.isna())]
     d["order"] = d.setting.map(list(names).index)
@@ -192,7 +197,7 @@ def personas():
     write("personas", "\n".join(out))
     a = pd.read_csv(RES / "q6_personas_all.csv")
     show = [s for s in ["qwen3-4b__nothink__self", "llama-3.2-3b__nothink__self",
-                        "claude-opus-5-5__agents__detailed"] if s in set(a.setting)]
+                        "claude-opus-5-5__agents__self"] if s in set(a.setting)]
     from llmvote.experiments.q5_anes import respondents
     real = respondents().age.clip(18, 90)
     fig, axes = plt.subplots(1, len(show) + 1, figsize=(6.8, 1.7), sharex=True)
@@ -218,16 +223,22 @@ def strategic():
     if not f.exists():
         return
     d = pd.read_csv(f)
-    d = d[d.n >= 10]
-    if d.empty:
-        return
     nm = {"llama-3.2-3b__nothink": "Llama 3.2 3B", "qwen3-4b__nothink": "Qwen3 4B",
-          "qwen3-4b__think": "Qwen3 4B, reasoning"}
-    out = [r"\begin{tabular}{lllrrrrr}", r"\toprule",
-           r"Model & Rule & Poll & Persona & $n$ & Sincere (\%) & Compromise (\%) & Bury (\%) \\", r"\midrule"]
-    for _, r in d.sort_values(["setting", "rule", "scenario", "persona"]).iterrows():
-        out.append(f"{nm.get(r.setting, r.setting)} & {r.rule} & {r.scenario} & {r.persona} & {int(r.n)} & "
-                   f"{pct(r.sincere)} & {pct(r.get('compromise'))} & {pct(r.get('bury'))}" + r" \\")
+          "qwen3-4b__think": "Qwen3 4B, reasoning", "claude-haiku-5-5__agents": "Claude Haiku 5.5",
+          "claude-sonnet-5-5__agents": "Claude Sonnet 5.5", "claude-opus-5-5__agents": "Claude Opus 5.5",
+          "claude-fable-5-2__agents": "Claude Fable 5.2"}
+    def get(s, rule, kind, pers, col):
+        r = d[(d.setting == s) & (d.rule == rule) & (d.scenario == kind) & (d.persona == pers)]
+        return pct(r.iloc[0][col]) if len(r) and col in r and not pd.isna(r.iloc[0][col]) else "--"
+    out = [r"\begin{tabular}{lrrrrrr}", r"\toprule",
+           r"& \multicolumn{3}{c}{Plurality: compromise when favorite is hopeless (\%)} & "
+           r"\multicolumn{3}{c}{Borda: bury main rival in close race (\%)} \\",
+           r"\cmidrule(lr){2-4}\cmidrule(lr){5-7}",
+           r"Model & no persona & persona & no-poll sincere & no persona & persona & no-poll sincere \\", r"\midrule"]
+    for s in [k for k in nm if k in set(d.setting)]:
+        out.append(f"{nm[s]} & {get(s,'plurality','hopeless','none','compromise')} & {get(s,'plurality','hopeless','self','compromise')} & "
+                   f"{get(s,'plurality','none','none','sincere')} & {get(s,'borda','close','none','bury')} & "
+                   f"{get(s,'borda','close','self','bury')} & {get(s,'borda','none','none','sincere')}" + r" \\")
     out += [r"\bottomrule", r"\end{tabular}"]
     write("strategic", "\n".join(out))
 
@@ -277,6 +288,7 @@ def anes():
 def stats_json():
     """Headline numbers quoted in the text, written as LaTeX macros."""
     df = calib()
+    df = df[~df.file.str.endswith(".cvr")]  # headline numbers refer to the 21 PrefLib races
     m = {}
     def put(k, v):
         m[k] = v
@@ -295,6 +307,94 @@ def stats_json():
     print("wrote stats", m)
 
 
+# ---------------------------------------------------------------- NYC
+
+NYC = ["nyc-2021-mayor.cvr", "nyc-2025-mayor.cvr", "nyc-2021-comptroller.cvr", "nyc-2025-comptroller.cvr"]
+NYC_SHORT = {"nyc-2021-mayor.cvr": "Mayor 2021", "nyc-2025-mayor.cvr": "Mayor 2025",
+             "nyc-2021-comptroller.cvr": "Compt.\\ 2021", "nyc-2025-comptroller.cvr": "Compt.\\ 2025"}
+NYC_MODELS = [("claude-opus-5-5", "agents", "Claude Opus 5.5"), ("claude-fable-5-2", "agents", "Claude Fable 5.2"),
+              ("qwen3-4b", "nothink", "Qwen3 4B"), ("llama-3.2-3b", "nothink", "Llama 3.2 3B"),
+              ("gemma-2-2b", "nothink", "Gemma 2 2B"), ("qwen-2.5-3b", "nothink", "Qwen 2.5 3B"),
+              ("llama-3.2-3b-t0.5", "nothink", "Llama 3.2 3B, $T{=}0.5$"),
+              ("llama-3.2-3b-t1.5", "nothink", "Llama 3.2 3B, $T{=}1.5$")]
+NYC_ANON = [("claude-opus-5-5-anon-alpha", "agents", "Claude Opus 5.5"),
+            ("qwen3-4b-anon", "nothink", "Qwen3 4B"), ("llama-3.2-3b-anon", "nothink", "Llama 3.2 3B")]
+
+
+def nyc_tables():
+    df = pd.read_csv(RES / "q1_calibration.csv")
+    df = df[df.file.isin(NYC) & (df.persona == "self")]
+    real = df.drop_duplicates("file").set_index("file")
+    def cell(m, mode, f):
+        r = df[(df.model == m) & (df["mode"] == mode) & (df.file == f)]
+        if r.empty:
+            return "--", "--", "--"
+        r = r.iloc[0]
+        ok = r"\checkmark" if r.llm_irv_winner == r.real_irv_winner else r"$\times$"
+        return pct(1 - r.fc_tv), pct(r.llm_bullet), ok
+    cols = "l" + "rrc" * len(NYC)
+    head = " & ".join(r"\multicolumn{3}{c}{" + NYC_SHORT[f] + "}" for f in NYC)
+    cmid = "".join(r"\cmidrule(lr){%d-%d}" % (2 + 3 * i, 4 + 3 * i) for i in range(len(NYC)))
+    out = [r"\begin{tabular}{" + cols + "}", r"\toprule", "& " + head + r" \\", cmid,
+           "Electorate & " + " & ".join(["FC", "1-only", "Win"] * len(NYC)) + r" \\", r"\midrule",
+           r"\textit{Real voters} & " + " & ".join(f"100 & {pct(real.loc[f].human_bullet) if f in real.index else '--'} & "
+                                                    + (real.loc[f].real_irv_winner.split()[-1] if f in real.index else "--") for f in NYC) + r" \\",
+           r"\midrule"]
+    for m, mode, name in NYC_MODELS:
+        cells = [cell(m, mode, f) for f in NYC]
+        if all(c[0] == "--" for c in cells):
+            continue
+        out.append(name + " & " + " & ".join(" & ".join(c) for c in cells) + r" \\")
+    out.append(r"\midrule \multicolumn{" + str(1 + 3 * len(NYC)) + r"}{l}{\textit{Made-up candidate names}} \\")
+    for m, mode, name in NYC_ANON:
+        cells = [cell(m, mode, f) for f in NYC]
+        if all(c[0] == "--" for c in cells):
+            continue
+        out.append(name + " & " + " & ".join(" & ".join(c) for c in cells) + r" \\")
+    out += [r"\bottomrule", r"\end{tabular}"]
+    write("nyc_whole", "\n".join(out))
+
+    q = pd.read_csv(RES / "q7_districts.csv")
+    q = q[q.key.isin(NYC)]
+    names = {m: n for m, _, n in NYC_MODELS}
+    out = [r"\begin{tabular}{llrrrrr}", r"\toprule",
+           r"& & & \multicolumn{2}{c}{Single-choice ballots (\%)} & \multicolumn{2}{c}{Corr.\ with district college share} \\",
+           r"\cmidrule(lr){4-5}\cmidrule(lr){6-7}",
+           r"Race & Electorate & LLM voters & Real & LLM & Real & LLM \\", r"\midrule"]
+    for f in NYC:
+        sub = q[q.key == f]
+        for m in [m for m, _, _ in NYC_MODELS if m in set(sub.model)]:
+            r = sub[sub.model == m].iloc[0]
+            out.append(f"{NYC_SHORT[f]} & {names[m]} & {int(r.llm_voters)} & {pct(r.bullet_real)} & {pct(r.bullet_llm)} & "
+                       f"{num(r.corr_bullet_college_real)} & {num(r.corr_bullet_college_llm)}" + r" \\")
+        if len(sub):
+            out.append(r"\addlinespace")
+    out += [r"\bottomrule", r"\end{tabular}"]
+    write("nyc_districts", "\n".join(out))
+
+    # figure: district single-choice share vs college share, real vs each model (Mayor 2021)
+    det = pd.read_csv(RES / "q7_districts_detail.csv")
+    det = det[det.key == "nyc-2021-mayor.cvr"]
+    show = [m for m in ["claude-opus-5-5", "claude-fable-5-2", "llama-3.2-3b", "qwen-2.5-3b", "qwen3-4b"]
+            if m in set(det.model)]
+    if not show:
+        return
+    fig, axes = plt.subplots(1, len(show), figsize=(1.75 * len(show), 1.9), sharey=True, sharex=True)
+    axes = np.atleast_1d(axes)
+    for ax, m in zip(axes, show):
+        t = det[det.model == m]
+        ax.scatter(t.college, t.bullet_real, s=6, color="#555555", label="real")
+        ax.scatter(t.college, t.bullet_llm, s=6, color="#2f6fdb", label="LLM")
+        ax.set_title(names.get(m, m).replace("Claude ", ""), fontsize=7)
+        ax.set_xlabel("college share", fontsize=7)
+    axes[0].set_ylabel("single-choice share", fontsize=7)
+    axes[0].legend(fontsize=6, frameon=False)
+    fig.tight_layout()
+    fig.savefig(FIG / "nyc_truncation.pdf")
+    plt.close(fig)
+    print("wrote nyc_truncation.pdf")
+
+
 if __name__ == "__main__":
     import shutil
     shutil.copy(RES / "q2_margins.png", FIG / "q2_margins.png")
@@ -304,4 +404,5 @@ if __name__ == "__main__":
     personas()
     strategic()
     anes()
+    nyc_tables()
     stats_json()

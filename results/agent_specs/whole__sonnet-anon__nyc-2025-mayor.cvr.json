@@ -1,0 +1,620 @@
+{
+ "kind": "whole",
+ "key": "nyc-2025-mayor.cvr",
+ "model": "sonnet",
+ "anon": true,
+ "election": "2025 New York City Democratic Mayoral Primary",
+ "candidates": [
+  "Casey Castellano",
+  "Drew Vasquez",
+  "Jamie Delgado",
+  "Jordan Sorensen",
+  "Riley Whitfield",
+  "Sam Nakamura"
+ ],
+ "max_ranks": 5,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__sonnet-anon__nyc-2025-mayor.cvr.jsonl",
+ "voters": [
+  {
+   "id": 0,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Sorensen",
+    "Casey Castellano",
+    "Riley Whitfield",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 1,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Drew Vasquez",
+    "Riley Whitfield",
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 2,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Whitfield",
+    "Casey Castellano",
+    "Drew Vasquez",
+    "Jordan Sorensen",
+    "Sam Nakamura",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 3,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Sorensen",
+    "Riley Whitfield",
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Sam Nakamura",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 4,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Sorensen",
+    "Riley Whitfield",
+    "Drew Vasquez",
+    "Casey Castellano",
+    "Sam Nakamura",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 5,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Jordan Sorensen",
+    "Riley Whitfield",
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Casey Castellano"
+   ]
+  },
+  {
+   "id": 6,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Sorensen",
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Sam Nakamura",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 7,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Drew Vasquez",
+    "Riley Whitfield",
+    "Casey Castellano",
+    "Jordan Sorensen",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 8,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Whitfield",
+    "Drew Vasquez",
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Sam Nakamura",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 9,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Sorensen",
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Drew Vasquez",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 10,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Drew Vasquez",
+    "Riley Whitfield",
+    "Sam Nakamura",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 11,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Castellano",
+    "Riley Whitfield",
+    "Sam Nakamura",
+    "Jordan Sorensen",
+    "Drew Vasquez",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 12,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Jordan Sorensen",
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Riley Whitfield",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 13,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Whitfield",
+    "Casey Castellano",
+    "Jordan Sorensen",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 14,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Drew Vasquez",
+    "Sam Nakamura",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 15,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Sam Nakamura",
+    "Riley Whitfield",
+    "Casey Castellano",
+    "Jordan Sorensen",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 16,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Castellano",
+    "Sam Nakamura",
+    "Riley Whitfield",
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 17,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Sam Nakamura",
+    "Jordan Sorensen",
+    "Riley Whitfield",
+    "Jamie Delgado",
+    "Casey Castellano"
+   ]
+  },
+  {
+   "id": 18,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Drew Vasquez",
+    "Riley Whitfield",
+    "Jordan Sorensen",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 19,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Whitfield",
+    "Sam Nakamura",
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 20,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Castellano",
+    "Riley Whitfield",
+    "Sam Nakamura",
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 21,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Sorensen",
+    "Jamie Delgado",
+    "Sam Nakamura",
+    "Drew Vasquez",
+    "Casey Castellano",
+    "Riley Whitfield"
+   ]
+  },
+  {
+   "id": 22,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Drew Vasquez",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 23,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Sorensen",
+    "Casey Castellano",
+    "Sam Nakamura",
+    "Riley Whitfield",
+    "Jamie Delgado",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 24,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Drew Vasquez",
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Jordan Sorensen",
+    "Riley Whitfield"
+   ]
+  },
+  {
+   "id": 25,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Riley Whitfield",
+    "Casey Castellano",
+    "Drew Vasquez",
+    "Jordan Sorensen",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 26,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Sam Nakamura",
+    "Casey Castellano",
+    "Riley Whitfield",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 27,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Whitfield",
+    "Jamie Delgado",
+    "Sam Nakamura",
+    "Drew Vasquez",
+    "Casey Castellano",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 28,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Whitfield",
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Jordan Sorensen",
+    "Sam Nakamura",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 29,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Sam Nakamura",
+    "Jordan Sorensen",
+    "Casey Castellano",
+    "Riley Whitfield"
+   ]
+  },
+  {
+   "id": 30,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Sorensen",
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Drew Vasquez",
+    "Riley Whitfield",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 31,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Sam Nakamura",
+    "Jordan Sorensen",
+    "Drew Vasquez",
+    "Riley Whitfield"
+   ]
+  },
+  {
+   "id": 32,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Drew Vasquez",
+    "Jordan Sorensen",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Casey Castellano"
+   ]
+  },
+  {
+   "id": 33,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Sam Nakamura",
+    "Jordan Sorensen",
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Riley Whitfield"
+   ]
+  },
+  {
+   "id": 34,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Castellano",
+    "Sam Nakamura",
+    "Riley Whitfield",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 35,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Sam Nakamura",
+    "Jordan Sorensen",
+    "Casey Castellano",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 36,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Jordan Sorensen",
+    "Riley Whitfield",
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 37,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Jordan Sorensen",
+    "Drew Vasquez",
+    "Riley Whitfield"
+   ]
+  },
+  {
+   "id": 38,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Sam Nakamura",
+    "Riley Whitfield",
+    "Jordan Sorensen",
+    "Casey Castellano"
+   ]
+  },
+  {
+   "id": 39,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Jordan Sorensen",
+    "Casey Castellano",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 40,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Jordan Sorensen",
+    "Casey Castellano",
+    "Drew Vasquez",
+    "Sam Nakamura",
+    "Riley Whitfield"
+   ]
+  },
+  {
+   "id": 41,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Sorensen",
+    "Sam Nakamura",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Casey Castellano",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 42,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Drew Vasquez",
+    "Jordan Sorensen",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Casey Castellano"
+   ]
+  },
+  {
+   "id": 43,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Drew Vasquez",
+    "Jordan Sorensen",
+    "Riley Whitfield",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 44,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Nakamura",
+    "Casey Castellano",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 45,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Whitfield",
+    "Jordan Sorensen",
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Casey Castellano",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 46,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Whitfield",
+    "Drew Vasquez",
+    "Sam Nakamura",
+    "Casey Castellano",
+    "Jamie Delgado",
+    "Jordan Sorensen"
+   ]
+  },
+  {
+   "id": 47,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Castellano",
+    "Drew Vasquez",
+    "Jordan Sorensen",
+    "Jamie Delgado",
+    "Riley Whitfield",
+    "Sam Nakamura"
+   ]
+  },
+  {
+   "id": 48,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Castellano",
+    "Sam Nakamura",
+    "Drew Vasquez",
+    "Jordan Sorensen",
+    "Jamie Delgado",
+    "Riley Whitfield"
+   ]
+  },
+  {
+   "id": 49,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Casey Castellano",
+    "Riley Whitfield",
+    "Sam Nakamura",
+    "Jordan Sorensen"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1209 @@
+{
+ "kind": "anes",
+ "model": "opus",
+ "level": "demo",
+ "instructions": "You are answering a survey on behalf of real people, for a research study on how well language models represent groups. For each person in \"people\", read their description (\"who\") and answer as that specific person would. Do NOT use web search or read any other file. Decide and write each line yourself, one by one. Do NOT write or run any code or script to generate answers, and do not copy one answer across people: each person is different. Output: write a file at output_path with one JSON object per line, one line per person, in order: {\"id\": <id>, \"ratings\": {\"Joe Biden\": <0-100>, \"Donald Trump\": <0-100>, \"Kamala Harris\": <0-100>, \"Mike Pence\": <0-100>, \"Barack Obama\": <0-100>}}. When done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/anes__opus__demo__4.jsonl",
+ "people": [
+  {
+   "id": 417622,
+   "who": "You are a 57-year-old White woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $175,000-$249,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Donald Trump, Kamala Harris, Barack Obama, Mike Pence",
+   "order": [
+    "Joe Biden",
+    "Donald Trump",
+    "Kamala Harris",
+    "Barack Obama",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 308285,
+   "who": "You are a 59-year-old White woman in the United States. Your highest level of education is a high school diploma, and your household income is $175,000-$249,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Joe Biden, Kamala Harris, Donald Trump, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Donald Trump",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 346591,
+   "who": "You are a 41-year-old Asian or Pacific Islander woman in the United States. Your highest level of education is a graduate degree, and your household income is $110,000-$124,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Joe Biden, Kamala Harris, Mike Pence, Donald Trump",
+   "order": [
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 448602,
+   "who": "You are a 65-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $110,000-$124,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Joe Biden, Donald Trump, Barack Obama, Mike Pence",
+   "order": [
+    "Kamala Harris",
+    "Joe Biden",
+    "Donald Trump",
+    "Barack Obama",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 215857,
+   "who": "You are a 66-year-old White woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $125,000-$149,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Donald Trump, Kamala Harris, Barack Obama, Mike Pence",
+   "order": [
+    "Joe Biden",
+    "Donald Trump",
+    "Kamala Harris",
+    "Barack Obama",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 441502,
+   "who": "You are a 19-year-old Hispanic woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is under $10,000 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Barack Obama, Mike Pence, Donald Trump, Kamala Harris",
+   "order": [
+    "Joe Biden",
+    "Barack Obama",
+    "Mike Pence",
+    "Donald Trump",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 438261,
+   "who": "You are a 35-year-old Hispanic woman in the United States. Your highest level of education is a graduate degree, and your household income is $80,000-$89,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Barack Obama, Mike Pence, Kamala Harris, Joe Biden",
+   "order": [
+    "Donald Trump",
+    "Barack Obama",
+    "Mike Pence",
+    "Kamala Harris",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 229146,
+   "who": "You are a 72-year-old White man in the United States. Your highest level of education is a graduate degree, and your household income is $80,000-$89,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Joe Biden, Mike Pence, Barack Obama, Kamala Harris",
+   "order": [
+    "Donald Trump",
+    "Joe Biden",
+    "Mike Pence",
+    "Barack Obama",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 322267,
+   "who": "You are a 37-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $70,000-$74,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Mike Pence, Barack Obama, Joe Biden, Kamala Harris",
+   "order": [
+    "Donald Trump",
+    "Mike Pence",
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 419307,
+   "who": "You are a 37-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $80,000-$89,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Donald Trump, Barack Obama, Mike Pence, Kamala Harris",
+   "order": [
+    "Joe Biden",
+    "Donald Trump",
+    "Barack Obama",
+    "Mike Pence",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 201865,
+   "who": "You are a 45-year-old White woman in the United States. Your highest level of education is a graduate degree, and your household income is $150,000-$174,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Joe Biden, Mike Pence, Donald Trump, Barack Obama",
+   "order": [
+    "Kamala Harris",
+    "Joe Biden",
+    "Mike Pence",
+    "Donald Trump",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 223278,
+   "who": "You are a 58-year-old Native American or other race man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $175,000-$249,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Joe Biden, Donald Trump, Mike Pence, Kamala Harris",
+   "order": [
+    "Barack Obama",
+    "Joe Biden",
+    "Donald Trump",
+    "Mike Pence",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 207849,
+   "who": "You are a 43-year-old Hispanic woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $100,000-$109,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Joe Biden, Donald Trump, Mike Pence, Barack Obama",
+   "order": [
+    "Kamala Harris",
+    "Joe Biden",
+    "Donald Trump",
+    "Mike Pence",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 219422,
+   "who": "You are a 49-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $70,000-$74,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Joe Biden, Donald Trump, Barack Obama, Kamala Harris",
+   "order": [
+    "Mike Pence",
+    "Joe Biden",
+    "Donald Trump",
+    "Barack Obama",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 228624,
+   "who": "You are a 43-year-old White woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $75,000-$79,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Joe Biden, Kamala Harris, Barack Obama, Donald Trump",
+   "order": [
+    "Mike Pence",
+    "Joe Biden",
+    "Kamala Harris",
+    "Barack Obama",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 454409,
+   "who": "You are a 44-year-old White man in the United States. Your highest level of education is a bachelor's degree, and your household income is $250,000 or more a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Barack Obama, Mike Pence, Donald Trump, Joe Biden",
+   "order": [
+    "Kamala Harris",
+    "Barack Obama",
+    "Mike Pence",
+    "Donald Trump",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 235004,
+   "who": "You are a 26-year-old Hispanic woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $40,000-$44,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Kamala Harris, Donald Trump, Joe Biden, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Kamala Harris",
+    "Donald Trump",
+    "Joe Biden",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 207900,
+   "who": "You are a 53-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is $80,000-$89,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Kamala Harris, Donald Trump, Joe Biden, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Kamala Harris",
+    "Donald Trump",
+    "Joe Biden",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 413439,
+   "who": "You are a 59-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $250,000 or more a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Kamala Harris, Donald Trump, Joe Biden, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Kamala Harris",
+    "Donald Trump",
+    "Joe Biden",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 219552,
+   "who": "You are a 42-year-old Hispanic woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $110,000-$124,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Kamala Harris, Mike Pence, Donald Trump, Joe Biden",
+   "order": [
+    "Barack Obama",
+    "Kamala Harris",
+    "Mike Pence",
+    "Donald Trump",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 202486,
+   "who": "You are a 48-year-old Black woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $80,000-$89,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Donald Trump, Barack Obama, Joe Biden, Mike Pence",
+   "order": [
+    "Kamala Harris",
+    "Donald Trump",
+    "Barack Obama",
+    "Joe Biden",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 452045,
+   "who": "You are a 36-year-old Hispanic woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $100,000-$109,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Barack Obama, Joe Biden, Kamala Harris, Mike Pence",
+   "order": [
+    "Donald Trump",
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 214854,
+   "who": "You are a 70-year-old Hispanic man in the United States. Your highest level of education is a high school diploma, and your household income is $20,000-$24,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Kamala Harris, Donald Trump, Barack Obama, Mike Pence",
+   "order": [
+    "Joe Biden",
+    "Kamala Harris",
+    "Donald Trump",
+    "Barack Obama",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 306975,
+   "who": "You are a 59-year-old Asian or Pacific Islander man in the United States. Your highest level of education is a bachelor's degree, and your household income is $125,000-$149,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Barack Obama, Donald Trump, Joe Biden, Mike Pence",
+   "order": [
+    "Kamala Harris",
+    "Barack Obama",
+    "Donald Trump",
+    "Joe Biden",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 435873,
+   "who": "You are a 51-year-old White man in the United States. Your highest level of education is a bachelor's degree, and your household income is $150,000-$174,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Donald Trump, Joe Biden, Barack Obama, Kamala Harris",
+   "order": [
+    "Mike Pence",
+    "Donald Trump",
+    "Joe Biden",
+    "Barack Obama",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 441830,
+   "who": "You are a 49-year-old Black woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $70,000-$74,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Joe Biden, Barack Obama, Donald Trump, Kamala Harris",
+   "order": [
+    "Mike Pence",
+    "Joe Biden",
+    "Barack Obama",
+    "Donald Trump",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 224905,
+   "who": "You are a 62-year-old Black man in the United States. Your highest level of education is a graduate degree, and your household income is $150,000-$174,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Donald Trump, Joe Biden, Kamala Harris, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 228372,
+   "who": "You are a 31-year-old Black woman in the United States. Your highest level of education is a graduate degree, and your household income is $60,000-$64,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Barack Obama, Joe Biden, Kamala Harris, Mike Pence",
+   "order": [
+    "Donald Trump",
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 349729,
+   "who": "You are a 80 or older-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $250,000 or more a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Kamala Harris, Mike Pence, Joe Biden, Donald Trump",
+   "order": [
+    "Barack Obama",
+    "Kamala Harris",
+    "Mike Pence",
+    "Joe Biden",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 416179,
+   "who": "You are a 30-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $50,000-$59,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Kamala Harris, Donald Trump, Joe Biden",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Kamala Harris",
+    "Donald Trump",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 455150,
+   "who": "You are a 36-year-old Native American or other race woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $90,000-$99,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Joe Biden, Barack Obama, Donald Trump, Mike Pence",
+   "order": [
+    "Kamala Harris",
+    "Joe Biden",
+    "Barack Obama",
+    "Donald Trump",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 230832,
+   "who": "You are a 80 or older-year-old White woman in the United States. Your highest level of education is a high school diploma, and your household income is $40,000-$44,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Donald Trump, Joe Biden, Mike Pence, Barack Obama",
+   "order": [
+    "Kamala Harris",
+    "Donald Trump",
+    "Joe Biden",
+    "Mike Pence",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 315115,
+   "who": "You are a 66-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is $15,000-$19,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Barack Obama, Joe Biden, Kamala Harris, Mike Pence",
+   "order": [
+    "Donald Trump",
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 517102,
+   "who": "You are a 61-year-old White woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $80,000-$89,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Mike Pence, Donald Trump, Joe Biden, Kamala Harris",
+   "order": [
+    "Barack Obama",
+    "Mike Pence",
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 319650,
+   "who": "You are a 73-year-old White man in the United States. Your highest level of education is a bachelor's degree, and your household income is $50,000-$59,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Joe Biden, Kamala Harris, Donald Trump, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Donald Trump",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 523244,
+   "who": "You are a 40-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $90,000-$99,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Kamala Harris, Mike Pence, Barack Obama, Joe Biden",
+   "order": [
+    "Donald Trump",
+    "Kamala Harris",
+    "Mike Pence",
+    "Barack Obama",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 433853,
+   "who": "You are a 75-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $25,000-$29,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Barack Obama, Kamala Harris, Mike Pence, Joe Biden",
+   "order": [
+    "Donald Trump",
+    "Barack Obama",
+    "Kamala Harris",
+    "Mike Pence",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 511074,
+   "who": "You are a 71-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $125,000-$149,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Kamala Harris, Mike Pence, Barack Obama, Donald Trump",
+   "order": [
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence",
+    "Barack Obama",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 207511,
+   "who": "You are a 39-year-old Hispanic man in the United States. Your highest level of education is a bachelor's degree, and your household income is $110,000-$124,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Barack Obama, Donald Trump, Joe Biden, Mike Pence",
+   "order": [
+    "Kamala Harris",
+    "Barack Obama",
+    "Donald Trump",
+    "Joe Biden",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 208156,
+   "who": "You are a 41-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $80,000-$89,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Barack Obama, Joe Biden, Donald Trump, Mike Pence",
+   "order": [
+    "Kamala Harris",
+    "Barack Obama",
+    "Joe Biden",
+    "Donald Trump",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 230740,
+   "who": "You are a 80 or older-year-old White woman in the United States. Your highest level of education is a graduate degree, and your household income is $60,000-$64,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Donald Trump, Kamala Harris, Mike Pence, Barack Obama",
+   "order": [
+    "Joe Biden",
+    "Donald Trump",
+    "Kamala Harris",
+    "Mike Pence",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 213318,
+   "who": "You are a 80 or older-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is $25,000-$29,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Mike Pence, Donald Trump, Joe Biden, Kamala Harris",
+   "order": [
+    "Barack Obama",
+    "Mike Pence",
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 505529,
+   "who": "You are a 73-year-old Hispanic woman in the United States. Your highest level of education is a graduate degree, and your household income is $125,000-$149,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Donald Trump, Mike Pence, Barack Obama, Kamala Harris",
+   "order": [
+    "Joe Biden",
+    "Donald Trump",
+    "Mike Pence",
+    "Barack Obama",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 505222,
+   "who": "You are a 19-year-old White woman in the United States. Your highest level of education is a high school diploma, and your household income is $45,000-$49,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Joe Biden, Mike Pence, Donald Trump, Barack Obama",
+   "order": [
+    "Kamala Harris",
+    "Joe Biden",
+    "Mike Pence",
+    "Donald Trump",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 447951,
+   "who": "You are a 77-year-old White man in the United States. Your highest level of education is a graduate degree, and your household income is $60,000-$64,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Joe Biden, Donald Trump, Kamala Harris",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Joe Biden",
+    "Donald Trump",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 232913,
+   "who": "You are a 44-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $90,000-$99,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Joe Biden, Donald Trump, Kamala Harris, Barack Obama",
+   "order": [
+    "Mike Pence",
+    "Joe Biden",
+    "Donald Trump",
+    "Kamala Harris",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 358310,
+   "who": "You are a 56-year-old Black woman in the United States. Your highest level of education is less than a high school diploma, and your household income is under $10,000 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Joe Biden, Donald Trump, Mike Pence, Barack Obama",
+   "order": [
+    "Kamala Harris",
+    "Joe Biden",
+    "Donald Trump",
+    "Mike Pence",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 215000,
+   "who": "You are a 61-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is $75,000-$79,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Mike Pence, Kamala Harris, Joe Biden, Barack Obama",
+   "order": [
+    "Donald Trump",
+    "Mike Pence",
+    "Kamala Harris",
+    "Joe Biden",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 407137,
+   "who": "You are a 40-year-old White woman in the United States. Your highest level of education is a high school diploma, and your household income is $70,000-$74,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Joe Biden, Kamala Harris, Donald Trump",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 415367,
+   "who": "You are a 60-year-old Hispanic woman in the United States. Your highest level of education is a graduate degree, and your household income is $25,000-$29,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Donald Trump, Joe Biden, Mike Pence, Barack Obama",
+   "order": [
+    "Kamala Harris",
+    "Donald Trump",
+    "Joe Biden",
+    "Mike Pence",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 228914,
+   "who": "You are a 48-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is $50,000-$59,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Joe Biden, Kamala Harris, Donald Trump",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 230504,
+   "who": "You are a 59-year-old White woman in the United States. Your highest level of education is a high school diploma, and your household income is $35,000-$39,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Donald Trump, Mike Pence, Kamala Harris, Joe Biden",
+   "order": [
+    "Barack Obama",
+    "Donald Trump",
+    "Mike Pence",
+    "Kamala Harris",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 439165,
+   "who": "You are a 77-year-old White woman in the United States. Your highest level of education is a high school diploma, and your household income is $45,000-$49,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Donald Trump, Joe Biden, Kamala Harris, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 233497,
+   "who": "You are a 50-year-old White woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $100,000-$109,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Barack Obama, Donald Trump, Mike Pence, Joe Biden",
+   "order": [
+    "Kamala Harris",
+    "Barack Obama",
+    "Donald Trump",
+    "Mike Pence",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 218740,
+   "who": "You are a 25-year-old Black woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $30,000-$34,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Mike Pence, Joe Biden, Kamala Harris, Barack Obama",
+   "order": [
+    "Donald Trump",
+    "Mike Pence",
+    "Joe Biden",
+    "Kamala Harris",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 465713,
+   "who": "You are a 38-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $110,000-$124,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Kamala Harris, Joe Biden, Mike Pence, Donald Trump",
+   "order": [
+    "Barack Obama",
+    "Kamala Harris",
+    "Joe Biden",
+    "Mike Pence",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 506362,
+   "who": "You are a 49-year-old White woman in the United States. Your highest level of education is a graduate degree, and your household income is $50,000-$59,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Donald Trump, Joe Biden, Kamala Harris",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 361828,
+   "who": "You are a 55-year-old White woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $40,000-$44,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Donald Trump, Barack Obama, Kamala Harris, Mike Pence",
+   "order": [
+    "Joe Biden",
+    "Donald Trump",
+    "Barack Obama",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 228341,
+   "who": "You are a 45-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $125,000-$149,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Kamala Harris, Joe Biden, Mike Pence, Donald Trump",
+   "order": [
+    "Barack Obama",
+    "Kamala Harris",
+    "Joe Biden",
+    "Mike Pence",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 233688,
+   "who": "You are a 55-year-old White woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $125,000-$149,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Mike Pence, Joe Biden, Donald Trump, Barack Obama",
+   "order": [
+    "Kamala Harris",
+    "Mike Pence",
+    "Joe Biden",
+    "Donald Trump",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 341473,
+   "who": "You are a 60-year-old White woman in the United States. Your highest level of education is a graduate degree, and your household income is $250,000 or more a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Joe Biden, Barack Obama, Donald Trump, Mike Pence",
+   "order": [
+    "Kamala Harris",
+    "Joe Biden",
+    "Barack Obama",
+    "Donald Trump",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 323703,
+   "who": "You are a 57-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is under $10,000 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Barack Obama, Kamala Harris, Mike Pence, Joe Biden",
+   "order": [
+    "Donald Trump",
+    "Barack Obama",
+    "Kamala Harris",
+    "Mike Pence",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 334536,
+   "who": "You are a 68-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $125,000-$149,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Donald Trump, Joe Biden, Kamala Harris",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 531399,
+   "who": "You are a 30-year-old Hispanic man in the United States. Your highest level of education is a bachelor's degree, and your household income is $70,000-$74,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Joe Biden, Barack Obama, Donald Trump, Kamala Harris",
+   "order": [
+    "Mike Pence",
+    "Joe Biden",
+    "Barack Obama",
+    "Donald Trump",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 458708,
+   "who": "You are a 64-year-old Black woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $70,000-$74,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Kamala Harris, Barack Obama, Joe Biden, Donald Trump",
+   "order": [
+    "Mike Pence",
+    "Kamala Harris",
+    "Barack Obama",
+    "Joe Biden",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 223865,
+   "who": "You are a 44-year-old White woman in the United States. Your highest level of education is a graduate degree, and your household income is $70,000-$74,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Kamala Harris, Joe Biden, Donald Trump",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Kamala Harris",
+    "Joe Biden",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 324324,
+   "who": "You are a 45-year-old White man in the United States. Your highest level of education is a bachelor's degree, and your household income is $175,000-$249,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Mike Pence, Barack Obama, Kamala Harris, Joe Biden",
+   "order": [
+    "Donald Trump",
+    "Mike Pence",
+    "Barack Obama",
+    "Kamala Harris",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 321851,
+   "who": "You are a 27-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is $30,000-$34,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Kamala Harris, Donald Trump, Barack Obama, Mike Pence",
+   "order": [
+    "Joe Biden",
+    "Kamala Harris",
+    "Donald Trump",
+    "Barack Obama",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 431512,
+   "who": "You are a 41-year-old Hispanic woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $75,000-$79,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Joe Biden, Barack Obama, Donald Trump, Kamala Harris",
+   "order": [
+    "Mike Pence",
+    "Joe Biden",
+    "Barack Obama",
+    "Donald Trump",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 207061,
+   "who": "You are a 80 or older-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $35,000-$39,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Mike Pence, Kamala Harris, Barack Obama, Donald Trump",
+   "order": [
+    "Joe Biden",
+    "Mike Pence",
+    "Kamala Harris",
+    "Barack Obama",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 332745,
+   "who": "You are a 40-year-old Hispanic man in the United States. Your highest level of education is a high school diploma, and your household income is under $10,000 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Joe Biden, Kamala Harris, Donald Trump",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 307176,
+   "who": "You are a 78-year-old White woman in the United States. Your highest level of education is a high school diploma, and your household income is $45,000-$49,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Joe Biden, Donald Trump, Mike Pence, Barack Obama",
+   "order": [
+    "Kamala Harris",
+    "Joe Biden",
+    "Donald Trump",
+    "Mike Pence",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 208705,
+   "who": "You are a 52-year-old Hispanic man in the United States. Your highest level of education is less than a high school diploma, and your household income is under $10,000 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Barack Obama, Donald Trump, Mike Pence, Kamala Harris",
+   "order": [
+    "Joe Biden",
+    "Barack Obama",
+    "Donald Trump",
+    "Mike Pence",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 460978,
+   "who": "You are a 65-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is $90,000-$99,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Barack Obama, Mike Pence, Kamala Harris, Donald Trump",
+   "order": [
+    "Joe Biden",
+    "Barack Obama",
+    "Mike Pence",
+    "Kamala Harris",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 412566,
+   "who": "You are a 40-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $80,000-$89,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Kamala Harris, Donald Trump, Joe Biden, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Kamala Harris",
+    "Donald Trump",
+    "Joe Biden",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 218412,
+   "who": "You are a 57-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is $60,000-$64,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Kamala Harris, Joe Biden, Mike Pence, Donald Trump",
+   "order": [
+    "Barack Obama",
+    "Kamala Harris",
+    "Joe Biden",
+    "Mike Pence",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 459053,
+   "who": "You are a 50-year-old Hispanic man in the United States. Your highest level of education is a high school diploma, and your household income is $50,000-$59,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Donald Trump, Joe Biden, Kamala Harris, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 510705,
+   "who": "You are a 23-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is under $10,000 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Donald Trump, Kamala Harris, Joe Biden",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Donald Trump",
+    "Kamala Harris",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 208606,
+   "who": "You are a 43-year-old Black man in the United States. Your highest level of education is a high school diploma, and your household income is $10,000-$14,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Kamala Harris, Joe Biden, Donald Trump",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Kamala Harris",
+    "Joe Biden",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 235462,
+   "who": "You are a 61-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $35,000-$39,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Joe Biden, Barack Obama, Kamala Harris, Mike Pence",
+   "order": [
+    "Donald Trump",
+    "Joe Biden",
+    "Barack Obama",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 211626,
+   "who": "You are a 76-year-old Hispanic man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $10,000-$14,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Joe Biden, Kamala Harris, Barack Obama, Mike Pence",
+   "order": [
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris",
+    "Barack Obama",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 219644,
+   "who": "You are a 35-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $100,000-$109,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Kamala Harris, Donald Trump, Joe Biden, Barack Obama",
+   "order": [
+    "Mike Pence",
+    "Kamala Harris",
+    "Donald Trump",
+    "Joe Biden",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 450469,
+   "who": "You are a 56-year-old White woman in the United States. Your highest level of education is a bachelor's degree, and your household income is $125,000-$149,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Joe Biden, Donald Trump, Mike Pence, Barack Obama",
+   "order": [
+    "Kamala Harris",
+    "Joe Biden",
+    "Donald Trump",
+    "Mike Pence",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 236328,
+   "who": "You are a 63-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $90,000-$99,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Donald Trump, Joe Biden, Kamala Harris, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 202288,
+   "who": "You are a 29-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $110,000-$124,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Kamala Harris, Barack Obama, Mike Pence, Donald Trump",
+   "order": [
+    "Joe Biden",
+    "Kamala Harris",
+    "Barack Obama",
+    "Mike Pence",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 423511,
+   "who": "You are a 80 or older-year-old White man in the United States. Your highest level of education is less than a high school diploma, and your household income is $40,000-$44,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Joe Biden, Barack Obama, Kamala Harris, Mike Pence",
+   "order": [
+    "Donald Trump",
+    "Joe Biden",
+    "Barack Obama",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 234698,
+   "who": "You are a 51-year-old Black woman in the United States. Your highest level of education is a graduate degree, and your household income is $175,000-$249,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Joe Biden, Barack Obama, Kamala Harris, Donald Trump",
+   "order": [
+    "Mike Pence",
+    "Joe Biden",
+    "Barack Obama",
+    "Kamala Harris",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 336549,
+   "who": "You are a 24-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $20,000-$24,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Mike Pence, Barack Obama, Kamala Harris, Donald Trump",
+   "order": [
+    "Joe Biden",
+    "Mike Pence",
+    "Barack Obama",
+    "Kamala Harris",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 433617,
+   "who": "You are a 42-year-old Hispanic man in the United States. Your highest level of education is a bachelor's degree, and your household income is $110,000-$124,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Kamala Harris, Mike Pence, Barack Obama, Joe Biden",
+   "order": [
+    "Donald Trump",
+    "Kamala Harris",
+    "Mike Pence",
+    "Barack Obama",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 409744,
+   "who": "You are a 28-year-old White woman in the United States. Your highest level of education is less than a high school diploma, and your household income is $20,000-$24,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Donald Trump, Barack Obama, Kamala Harris, Joe Biden, Mike Pence",
+   "order": [
+    "Donald Trump",
+    "Barack Obama",
+    "Kamala Harris",
+    "Joe Biden",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 215840,
+   "who": "You are a 76-year-old White man in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $50,000-$59,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Joe Biden, Kamala Harris, Donald Trump, Barack Obama",
+   "order": [
+    "Mike Pence",
+    "Joe Biden",
+    "Kamala Harris",
+    "Donald Trump",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 414302,
+   "who": "You are a 59-year-old White man in the United States. Your highest level of education is less than a high school diploma, and your household income is $10,000-$14,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Joe Biden, Donald Trump, Kamala Harris, Mike Pence, Barack Obama",
+   "order": [
+    "Joe Biden",
+    "Donald Trump",
+    "Kamala Harris",
+    "Mike Pence",
+    "Barack Obama"
+   ]
+  },
+  {
+   "id": 345093,
+   "who": "You are a 70-year-old White man in the United States. Your highest level of education is a high school diploma, and your household income is $10,000-$14,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Joe Biden, Donald Trump, Kamala Harris, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Joe Biden",
+    "Donald Trump",
+    "Kamala Harris",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 215260,
+   "who": "You are a 56-year-old Hispanic man in the United States. Your highest level of education is a high school diploma, and your household income is $50,000-$59,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Donald Trump, Kamala Harris, Joe Biden, Mike Pence",
+   "order": [
+    "Barack Obama",
+    "Donald Trump",
+    "Kamala Harris",
+    "Joe Biden",
+    "Mike Pence"
+   ]
+  },
+  {
+   "id": 409980,
+   "who": "You are a 48-year-old Black woman in the United States. Your highest level of education is a high school diploma, and your household income is under $10,000 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Mike Pence, Donald Trump, Barack Obama, Joe Biden",
+   "order": [
+    "Kamala Harris",
+    "Mike Pence",
+    "Donald Trump",
+    "Barack Obama",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 430878,
+   "who": "You are a 73-year-old White woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $100,000-$109,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Kamala Harris, Barack Obama, Donald Trump, Mike Pence, Joe Biden",
+   "order": [
+    "Kamala Harris",
+    "Barack Obama",
+    "Donald Trump",
+    "Mike Pence",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 524179,
+   "who": "You are a 30-year-old White woman in the United States. Your highest level of education is a high school diploma, and your household income is $100,000-$109,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Joe Biden, Donald Trump, Mike Pence, Kamala Harris",
+   "order": [
+    "Barack Obama",
+    "Joe Biden",
+    "Donald Trump",
+    "Mike Pence",
+    "Kamala Harris"
+   ]
+  },
+  {
+   "id": 513773,
+   "who": "You are a 18-year-old Hispanic woman in the United States. Your highest level of education is a high school diploma, and your household income is $175,000-$249,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Donald Trump, Kamala Harris, Joe Biden",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Donald Trump",
+    "Kamala Harris",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": 336457,
+   "who": "You are a 52-year-old Black woman in the United States. Your highest level of education is some college but no bachelor's degree, and your household income is $150,000-$174,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Barack Obama, Joe Biden, Kamala Harris, Mike Pence, Donald Trump",
+   "order": [
+    "Barack Obama",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": 225472,
+   "who": "You are a 29-year-old multiracial man in the United States. Your highest level of education is a bachelor's degree, and your household income is $110,000-$124,999 a year.",
+   "question": "It is September 2020, shortly before the presidential election. Rate each person on a 0-100 feeling thermometer (50-100 warm/favorable, 0-50 cold/unfavorable, 50 neither): Mike Pence, Barack Obama, Donald Trump, Kamala Harris, Joe Biden",
+   "order": [
+    "Mike Pence",
+    "Barack Obama",
+    "Donald Trump",
+    "Kamala Harris",
+    "Joe Biden"
+   ]
+  }
+ ]
+}

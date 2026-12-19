@@ -1,0 +1,1579 @@
+{
+ "kind": "district",
+ "key": "nyc-2025-mayor.cvr",
+ "model": "fable",
+ "election": "2025 New York City Democratic Mayoral Primary",
+ "candidates": [
+  "Adrienne E. Adams",
+  "Andrew M. Cuomo",
+  "Brad Lander",
+  "Scott M. Stringer",
+  "Zellnor Myrie",
+  "Zohran Kwame Mamdani"
+ ],
+ "max_ranks": 5,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/district__fable__nyc-2025-mayor.cvr__more5.jsonl",
+ "voters": [
+  {
+   "id": "77-102",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "77-103",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "77-104",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "77-105",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "77-106",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "77-107",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "77-108",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "77-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "77-110",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "77-111",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "78-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "78-101",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "78-102",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "78-103",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "78-104",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "78-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "78-106",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "78-107",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "78-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "78-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "78-110",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "78-111",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 78 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "79-100",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "79-101",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "79-102",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "79-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "79-104",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "79-105",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "79-106",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "79-107",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "79-108",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "79-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "79-110",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "79-111",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 79 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "80-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "80-101",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "80-102",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "80-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "80-104",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "80-105",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "80-106",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "80-107",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "80-108",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "80-109",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "80-110",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "80-111",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 80 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "81-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "81-101",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "81-102",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "81-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "81-104",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "81-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "81-106",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "81-107",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "81-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "81-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "81-110",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "81-111",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 81 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "82-100",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "82-101",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "82-102",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "82-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "82-104",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "82-105",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "82-106",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "82-107",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "82-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "82-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "82-110",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "82-111",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 82 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "83-100",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "83-101",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "83-102",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "83-103",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "83-104",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "83-105",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "83-106",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "83-107",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "83-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "83-109",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "83-110",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "83-111",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 83 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "84-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "84-101",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "84-102",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "84-103",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "84-104",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "84-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "84-106",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "84-107",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "84-108",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "84-109",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "84-110",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "84-111",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 84 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "85-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "85-101",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "85-102",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "85-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "85-104",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "85-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "85-106",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "85-107",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "85-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "85-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "85-110",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "85-111",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 85 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "86-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "86-101",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "86-102",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "86-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "86-104",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "86-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "86-106",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "86-107",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "86-108",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "86-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "86-110",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "86-111",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 86 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "87-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "87-101",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "87-102",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "87-103",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "87-104",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "87-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "87-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "87-107",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "87-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "87-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "87-110",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "87-111",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 87 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  }
+ ]
+}

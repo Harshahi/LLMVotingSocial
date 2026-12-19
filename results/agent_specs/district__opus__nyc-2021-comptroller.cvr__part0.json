@@ -1,0 +1,1579 @@
+{
+ "kind": "district",
+ "key": "nyc-2021-comptroller.cvr",
+ "model": "opus",
+ "election": "2021 New York City Democratic Primary for Comptroller",
+ "candidates": [
+  "Brad Lander",
+  "Brian A. Benjamin",
+  "Corey D. Johnson",
+  "David I. Weprin",
+  "Kevin S. Parker",
+  "Michelle Caruso-Cabrera"
+ ],
+ "max_ranks": 5,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/district__opus__nyc-2021-comptroller.cvr__part0.jsonl",
+ "voters": [
+  {
+   "id": "23-0",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 23 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "23-1",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 23 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "23-2",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 23 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "23-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 23 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "23-4",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 23 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "23-5",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 23 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "24-0",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 24 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "24-1",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 24 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "24-2",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 24 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "24-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 24 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "24-4",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 24 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "24-5",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 24 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "25-0",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 25 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "25-1",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 25 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "25-2",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 25 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "25-3",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 25 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "25-4",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 25 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "25-5",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 25 in Queens.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "26-0",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 26 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "26-1",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 26 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "26-2",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 26 in Queens.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Brad Lander",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "26-3",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 26 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "26-4",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 26 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "26-5",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 26 in Queens.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "27-0",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 27 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "27-1",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 27 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "27-2",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 27 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "27-3",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 27 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "27-4",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 27 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "27-5",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 27 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "28-0",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 28 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "28-1",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 28 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "28-2",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 28 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "28-3",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 28 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "28-4",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 28 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "28-5",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 28 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "29-0",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 29 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "29-1",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 29 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "29-2",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 29 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "29-3",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 29 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "29-4",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 29 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Brad Lander",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "29-5",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 29 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Brad Lander",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "30-0",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 30 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "30-1",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 30 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brad Lander",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "30-2",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 30 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "30-3",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 30 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brad Lander",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "30-4",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 30 in Queens.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "30-5",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 30 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "31-0",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 31 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "31-1",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 31 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "31-2",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 31 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "31-3",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 31 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "31-4",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 31 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "31-5",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 31 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "32-0",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 32 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "32-1",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 32 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "32-2",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 32 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "32-3",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 32 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "32-4",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 32 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "32-5",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 32 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "33-0",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 33 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "33-1",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 33 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "33-2",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 33 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "33-3",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 33 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "33-4",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 33 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "33-5",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 33 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brad Lander",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "34-0",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 34 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "34-1",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 34 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "34-2",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 34 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "34-3",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 34 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "34-4",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 34 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "34-5",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 34 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "35-0",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 35 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "35-1",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 35 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "35-2",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 35 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "35-3",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 35 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "35-4",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 35 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "35-5",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 35 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brad Lander",
+    "David I. Weprin",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "36-0",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 36 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "36-1",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 36 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Brad Lander",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "36-2",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 36 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "36-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 36 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "36-4",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 36 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "36-5",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 36 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "37-0",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 37 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Brad Lander",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "37-1",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 37 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "37-2",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 37 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "37-3",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 37 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "37-4",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 37 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "37-5",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 37 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "38-0",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 38 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brad Lander",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "38-1",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 38 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "Brad Lander",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "38-2",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 38 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "38-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 38 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "38-4",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 38 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "38-5",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 38 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "39-0",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 39 in Queens.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Brad Lander",
+    "David I. Weprin",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "39-1",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 39 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "39-2",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 39 in Queens.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brad Lander",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "39-3",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 39 in Queens.",
+   "candidate_order": [
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "39-4",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 39 in Queens.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "39-5",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 39 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "40-0",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 40 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "40-1",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 40 in Queens.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "40-2",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 40 in Queens.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "40-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 40 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "40-4",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 40 in Queens.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "40-5",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 40 in Queens.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "41-0",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 41 in Brooklyn.",
+   "candidate_order": [
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "41-1",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 41 in Brooklyn.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "41-2",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 41 in Brooklyn.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "41-3",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 41 in Brooklyn.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "41-4",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 41 in Brooklyn.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "41-5",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 41 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "David I. Weprin",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "42-0",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 42 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Brad Lander",
+    "David I. Weprin",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "42-1",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 42 in Brooklyn.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "42-2",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 42 in Brooklyn.",
+   "candidate_order": [
+    "Brian A. Benjamin",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera"
+   ]
+  },
+  {
+   "id": "42-3",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 42 in Brooklyn.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "42-4",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 42 in Brooklyn.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Brad Lander",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "42-5",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 42 in Brooklyn.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "43-0",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 43 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "43-1",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 43 in Brooklyn.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "43-2",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 43 in Brooklyn.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "43-3",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 43 in Brooklyn.",
+   "candidate_order": [
+    "Corey D. Johnson",
+    "Brad Lander",
+    "David I. Weprin",
+    "Kevin S. Parker",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "43-4",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 43 in Brooklyn.",
+   "candidate_order": [
+    "Brad Lander",
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "David I. Weprin"
+   ]
+  },
+  {
+   "id": "43-5",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 43 in Brooklyn.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "David I. Weprin",
+    "Brian A. Benjamin"
+   ]
+  },
+  {
+   "id": "44-0",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "Brad Lander",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "David I. Weprin",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "44-1",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Michelle Caruso-Cabrera",
+    "David I. Weprin",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "44-2",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "David I. Weprin",
+    "Michelle Caruso-Cabrera",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "Brad Lander",
+    "Corey D. Johnson"
+   ]
+  },
+  {
+   "id": "44-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "Michelle Caruso-Cabrera",
+    "Corey D. Johnson",
+    "Brian A. Benjamin",
+    "Kevin S. Parker",
+    "David I. Weprin",
+    "Brad Lander"
+   ]
+  }
+ ]
+}

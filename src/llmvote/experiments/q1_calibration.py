@@ -141,7 +141,9 @@ def main():
     ap.add_argument("--min-ballots", type=int, default=20,
                     help="skip LLM electorates with fewer valid ballots than this")
     a = ap.parse_args()
-    humans = {p.meta["file"]: llm.named_human_profile(p) for p in preflib.load_all_us_rcv()}
+    from llmvote import cvr
+    humans = {p.meta["file"]: llm.named_human_profile(p)
+              for p in list(preflib.load_all_us_rcv()) + cvr.load_all()}
     mem = llm.read_jsonl(llm.OUT / "memorization.jsonl")
     rows = []
     for d in sorted(llm.OUT.glob("*__*__*")):

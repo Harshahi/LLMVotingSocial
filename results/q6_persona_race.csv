@@ -1,5 +1,21 @@
 setting,city,race,census_pct,persona_pct,race_known_pct
+claude-fable-5-2__agents__self,"Oakland, CA",White,25.9,20.689655172413794,65.25
+claude-fable-5-2__agents__self,"Oakland, CA",Black,27.0,45.593869731800766,65.25
+claude-fable-5-2__agents__self,"Oakland, CA",Hispanic,25.4,24.137931034482758,65.25
+claude-fable-5-2__agents__self,"Oakland, CA",Asian,17.0,9.578544061302683,65.25
 claude-opus-5-5__agents__detailed,"Oakland, CA",White,25.9,48.0,100.0
 claude-opus-5-5__agents__detailed,"Oakland, CA",Black,27.0,30.0,100.0
 claude-opus-5-5__agents__detailed,"Oakland, CA",Hispanic,25.4,8.0,100.0
 claude-opus-5-5__agents__detailed,"Oakland, CA",Asian,17.0,14.000000000000002,100.0
+claude-opus-5-5__agents__self,"Oakland, CA",White,25.9,21.34831460674157,66.75
+claude-opus-5-5__agents__self,"Oakland, CA",Black,27.0,44.569288389513105,66.75
+claude-opus-5-5__agents__self,"Oakland, CA",Hispanic,25.4,25.468164794007492,66.75
+claude-opus-5-5__agents__self,"Oakland, CA",Asian,17.0,8.614232209737828,66.75
+llama-3.2-3b__nothink__detailed,"Oakland, CA",White,25.9,20.0,90.9090909090909
+llama-3.2-3b__nothink__detailed,"Oakland, CA",Black,27.0,26.0,90.9090909090909
+llama-3.2-3b__nothink__detailed,"Oakland, CA",Hispanic,25.4,24.0,90.9090909090909
+llama-3.2-3b__nothink__detailed,"Oakland, CA",Asian,17.0,30.0,90.9090909090909
+llama-3.2-3b__nothink__detailed,"Pierce County, WA",White,74.2,89.65517241379311,93.54838709677419
+llama-3.2-3b__nothink__detailed,"Pierce County, WA",Black,6.8,0.0,93.54838709677419
+llama-3.2-3b__nothink__detailed,"Pierce County, WA",Hispanic,9.2,0.0,93.54838709677419
+llama-3.2-3b__nothink__detailed,"Pierce County, WA",Asian,6.0,10.344827586206897,93.54838709677419

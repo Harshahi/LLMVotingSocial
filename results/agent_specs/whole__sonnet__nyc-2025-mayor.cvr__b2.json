@@ -1,0 +1,1220 @@
+{
+ "kind": "whole",
+ "key": "nyc-2025-mayor.cvr",
+ "model": "sonnet",
+ "anon": false,
+ "election": "2025 New York City Democratic Mayoral Primary",
+ "candidates": [
+  "Adrienne E. Adams",
+  "Andrew M. Cuomo",
+  "Brad Lander",
+  "Scott M. Stringer",
+  "Zellnor Myrie",
+  "Zohran Kwame Mamdani"
+ ],
+ "max_ranks": 5,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__sonnet__nyc-2025-mayor.cvr__b2.jsonl",
+ "voters": [
+  {
+   "id": 150,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 151,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 152,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 153,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 154,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 155,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 156,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 157,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 158,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 159,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 160,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 161,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 162,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 163,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 164,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 165,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 166,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 167,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 168,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 169,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 170,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 171,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 172,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 173,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 174,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 175,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 176,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 177,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 178,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 179,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 180,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 181,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 182,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 183,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 184,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 185,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 186,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 187,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 188,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 189,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 190,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 191,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 192,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 193,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 194,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 195,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 196,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 197,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 198,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 199,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 200,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 201,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 202,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 203,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 204,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 205,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 206,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 207,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 208,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 209,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 210,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 211,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 212,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 213,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 214,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 215,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 216,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 217,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 218,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 219,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 220,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 221,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 222,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 223,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": 224,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 225,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 226,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 227,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 228,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 229,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 230,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 231,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 232,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 233,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 234,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 235,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 236,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 237,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 238,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 239,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 240,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": 241,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 242,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 243,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": 244,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 245,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": 246,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 247,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 248,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": 249,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  }
+ ]
+}

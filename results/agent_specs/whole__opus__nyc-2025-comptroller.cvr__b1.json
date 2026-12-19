@@ -1,0 +1,1018 @@
+{
+ "kind": "whole",
+ "key": "nyc-2025-comptroller.cvr",
+ "model": "opus",
+ "anon": false,
+ "election": "2025 New York City Democratic Primary for Comptroller",
+ "candidates": [
+  "Ismael Malave Perez",
+  "Justin Brannan",
+  "Kevin S. Parker",
+  "Mark D. Levine"
+ ],
+ "max_ranks": 4,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__opus__nyc-2025-comptroller.cvr__b1.jsonl",
+ "voters": [
+  {
+   "id": 100,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 101,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 102,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 103,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 104,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 105,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 106,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 107,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 108,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 109,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 110,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 111,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 112,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 113,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 114,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 115,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 116,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 117,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 118,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 119,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 120,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 121,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 122,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 123,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 124,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 125,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 126,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 127,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 128,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 129,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 130,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 131,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 132,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 133,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 134,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 135,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 136,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 137,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 138,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 139,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 140,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 141,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 142,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 143,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 144,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 145,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 146,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 147,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 148,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 149,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 150,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 151,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 152,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 153,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 154,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 155,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 156,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 157,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 158,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 159,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 160,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 161,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 162,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 163,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 164,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 165,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 166,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 167,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 168,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 169,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 170,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 171,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 172,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 173,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 174,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 175,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 176,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 177,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 178,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 179,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 180,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 181,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 182,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 183,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 184,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 185,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 186,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 187,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 188,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 189,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 190,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 191,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 192,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 193,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": 194,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 195,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 196,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": 197,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": 198,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": 199,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  }
+ ]
+}

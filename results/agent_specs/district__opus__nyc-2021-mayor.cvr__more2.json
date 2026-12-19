@@ -1,0 +1,1579 @@
+{
+ "kind": "district",
+ "key": "nyc-2021-mayor.cvr",
+ "model": "opus",
+ "election": "2021 New York City Democratic Mayoral Primary",
+ "candidates": [
+  "Andrew Yang",
+  "Dianne Morales",
+  "Eric L. Adams",
+  "Kathryn A. Garcia",
+  "Maya D. Wiley",
+  "Scott M. Stringer"
+ ],
+ "max_ranks": 5,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/district__opus__nyc-2021-mayor.cvr__more2.jsonl",
+ "voters": [
+  {
+   "id": "44-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "44-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "44-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "44-111",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "45-100",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "45-101",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "45-102",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "45-103",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "45-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "45-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "45-106",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "45-107",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "45-108",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "45-109",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "45-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "45-111",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "46-100",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "46-101",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "46-102",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "46-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "46-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "46-105",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "46-106",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "46-107",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "46-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "46-109",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "46-110",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "46-111",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "47-100",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "47-101",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "47-102",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "47-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "47-104",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "47-105",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "47-106",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "47-107",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "47-108",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "47-109",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "47-110",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "47-111",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "48-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "48-101",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "48-102",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "48-103",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "48-104",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "48-105",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "48-106",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "48-107",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "48-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "48-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "48-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "48-111",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "49-100",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "49-101",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "49-102",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "49-103",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "49-104",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "49-105",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "49-106",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "49-107",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "49-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "49-109",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "49-110",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "49-111",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "50-100",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "50-101",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "50-102",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "50-103",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "50-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "50-105",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "50-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "50-107",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "50-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "50-109",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "50-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "50-111",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "51-100",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "51-101",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "51-102",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "51-103",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "51-104",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "51-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "51-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "51-107",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "51-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "51-109",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "51-110",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "51-111",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "52-100",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "52-101",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "52-102",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "52-103",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "52-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "52-105",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "52-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "52-107",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "52-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "52-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "52-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "52-111",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "53-100",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "53-101",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "53-102",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "53-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "53-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "53-105",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "53-106",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "53-107",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "53-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "53-109",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "53-110",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "53-111",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "54-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "54-101",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "54-102",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "54-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "54-104",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "54-105",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "54-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "54-107",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "54-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": "54-109",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": "54-110",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "54-111",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "55-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "55-101",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": "55-102",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": "55-103",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "55-104",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": "55-105",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  }
+ ]
+}

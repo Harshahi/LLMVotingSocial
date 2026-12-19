@@ -1,0 +1,1220 @@
+{
+ "kind": "whole",
+ "key": "00021-00000014.toi",
+ "model": "opus",
+ "anon": false,
+ "election": "San Francisco Board of Supervisors - District 7",
+ "candidates": [
+  "F. X. Francis Xavier Crowley",
+  "Joel Engardio",
+  "Julian P. Lagos",
+  "Michael Garcia",
+  "Norman Yee",
+  "Robert J. Squeri"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__opus__00021-00000014.toi.jsonl",
+ "voters": [
+  {
+   "id": 0,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Joel Engardio",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 1,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Norman Yee",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 2,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 3,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 4,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 5,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 6,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 7,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 8,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 9,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 10,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Norman Yee",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 11,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 12,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 13,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 14,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 15,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 16,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 17,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Norman Yee",
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 18,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Norman Yee",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 19,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 20,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 21,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "Norman Yee",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 22,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 23,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 24,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 25,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 26,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 27,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Michael Garcia",
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 28,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 29,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 30,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Norman Yee",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 31,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "Norman Yee",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 32,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Michael Garcia",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 33,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 34,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 35,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Joel Engardio",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 36,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 37,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 38,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Norman Yee",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 39,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 40,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 41,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 42,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 43,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 44,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 45,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 46,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 47,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Norman Yee",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 48,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Norman Yee",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 49,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 50,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 51,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 52,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Norman Yee",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 53,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 54,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "Joel Engardio",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 55,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 56,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 57,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Norman Yee",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 58,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 59,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 60,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 61,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Michael Garcia",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 62,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 63,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Michael Garcia",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 64,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian P. Lagos",
+    "Norman Yee",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 65,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Norman Yee",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 66,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Norman Yee",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 67,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 68,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 69,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Norman Yee",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 70,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Norman Yee",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 71,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Norman Yee",
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 72,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 73,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Norman Yee",
+    "Robert J. Squeri",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 74,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Michael Garcia",
+    "Norman Yee",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 75,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 76,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Julian P. Lagos",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 77,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 78,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 79,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 80,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 81,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 82,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Norman Yee"
+   ]
+  },
+  {
+   "id": 83,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 84,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 85,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 86,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Robert J. Squeri",
+    "Michael Garcia",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 87,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "F. X. Francis Xavier Crowley",
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Norman Yee",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 88,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "Joel Engardio"
+   ]
+  },
+  {
+   "id": 89,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "Norman Yee",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 90,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian P. Lagos",
+    "Joel Engardio",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 91,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 92,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley",
+    "Michael Garcia"
+   ]
+  },
+  {
+   "id": 93,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 94,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "Norman Yee",
+    "Robert J. Squeri",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 95,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "F. X. Francis Xavier Crowley"
+   ]
+  },
+  {
+   "id": 96,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Joel Engardio",
+    "Robert J. Squeri",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 97,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Julian P. Lagos",
+    "Michael Garcia",
+    "Robert J. Squeri"
+   ]
+  },
+  {
+   "id": 98,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Michael Garcia",
+    "Robert J. Squeri",
+    "Joel Engardio",
+    "F. X. Francis Xavier Crowley",
+    "Norman Yee",
+    "Julian P. Lagos"
+   ]
+  },
+  {
+   "id": 99,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Norman Yee",
+    "F. X. Francis Xavier Crowley",
+    "Joel Engardio",
+    "Michael Garcia",
+    "Julian P. Lagos",
+    "Robert J. Squeri"
+   ]
+  }
+ ]
+}

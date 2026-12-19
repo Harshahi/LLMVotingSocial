@@ -14,7 +14,6 @@
 
 % Numbers from the analysis scripts (paper/make_tables.py)
 \input{tables/stats.tex}
-\newcommand{\pending}[1]{\textcolor{red}{[#1]}}
 
 \title{Calibration of LLM Voters and Its Effect on Social Choice Outcomes:\\
 Evidence from Ranked-Choice Elections}
@@ -25,231 +24,257 @@ Evidence from Ranked-Choice Elections}
 \maketitle
 
 \begin{abstract}
-Large language models (LLMs) are increasingly used as ``silicon samples'' that stand in for human
-respondents. Voting rules, however, depend on the whole \emph{distribution} of preferences, not
-only its average, so a simulated electorate can elect a different winner even when its average
-opinion looks right. I study this with real ranked-choice (RCV) ballots from 33 U.S.\ elections
-and the 2020 American National Election Studies, and ask three questions one at a time. (Q1) How
-well do persona-prompted LLMs reproduce the distribution of human rankings, overall and by
-demographic group? (Q2) Which voting rules are robust to the kinds of distortion LLMs introduce?
-(Q3) What happens when LLM electorates are run through those rules? Without any LLM, I show that
-random errors cancel out but \emph{stereotyped} errors---every voter in a bloc casting the bloc's
-typical ballot---change the IRV winner in up to 38\% of elections, almost exclusively in races
-decided by under 10\% of the vote. Real LLM voters make exactly these errors: open models almost
-never truncate their ballots (0--2\% single-candidate ballots versus 17--29\% for humans), their
-rank distributions have lower variance, and when asked to imagine ``a randomly chosen voter'' they
-collapse onto one person (Qwen3 4B made 86\% of its voters exactly 45 years old). LLM electorates
-elected the real IRV winner in \LlamaIRVright\% of races, but a control that replaces the
-candidates' real names with made-up ones drops this to \AnonIRVright\%, close to the \Chance\% chance rate, showing
-that apparent accuracy came from name recognition rather than from simulating voters.
+Large language models (LLMs) are increasingly used as ``silicon samples'' that answer in place of
+real people. Voting rules, however, depend on how preferences are spread across voters, not only on
+the average. Hence, a simulated electorate can elect the wrong winner even when its average opinion
+looks right. I study this with real ranked-choice (RCV) ballots from 33 U.S.\ elections in PrefLib
+and from the 2021 and 2025 New York City Democratic primaries for Mayor and Comptroller (3.8 million
+ballots, linked to district demographics), together with the 2020 American National Election
+Studies (ANES). I ask three questions: how well LLM voters reproduce human rankings, which voting
+rules are robust to the errors LLMs make, and what happens when LLM electorates vote. Without using
+any LLM, I first show that random errors cancel out, but stereotyped errors, where voters in the
+same group all cast the group's typical ballot, change the instant-runoff (IRV) winner in up to
+38\% of elections. These changes happen almost only in races decided by less than 10\% of the vote.
+Real LLM voters make exactly these errors. Open models almost never rank just one candidate (0--4\%
+of ballots, against 27\% for real voters), their rankings vary less than real ones, and when asked
+to imagine ``a randomly chosen voter'' they keep imagining the same person (Qwen3 made 85\% of its
+voters exactly 45 years old). LLM electorates elected the real IRV winner in \LlamaIRVright\% of races
+(Llama), but when the candidates' real names were replaced with made-up ones this fell to
+\AnonIRVright\%, close to the \Chance\% chance rate. Hence, their accuracy came from recognizing names,
+not from simulating voters. In New York City, the share of real voters who rank only one candidate
+falls sharply with a district's share of college graduates (correlation $-0.85$ across 65 Assembly
+Districts). LLM voters given the same district demographics rank far more candidates, and only the
+largest models partly reproduce this pattern. Finally, turning on a model's reasoning mode makes its
+voters more alike and more sensitive to the order of candidates, not more like real voters.
 \end{abstract}
 
 \section{Introduction}
 
-A growing literature uses LLMs as proxies for human populations: prompting a model with a persona
-and treating its answers as those of a person with that background
-\citep{argyle2023out,aher2023using}. Agreement is usually judged on averages---the share of a group
-choosing an option. For collective decisions, averages are not enough. Voting rules aggregate
-\emph{rankings}, and their outcomes depend on how preferences are spread across voters: how many
-voters stop ranking early, how often a group splits, whether a majority-preferred (Condorcet)
-candidate exists. An electorate that reproduces each group's average but erases its internal
-disagreement can elect someone else.
+A growing body of work uses LLMs in place of human survey respondents. The model is given a persona,
+such as a person's age, race and party, and its answers are treated as that person's answers
+\citep{argyle2023out,aher2023using}. These studies usually judge the model on averages, for example
+the share of a group that picks an option. However, averages are not enough for collective
+decisions. Voting rules combine rankings, and the result depends on how preferences are spread
+across voters: how many voters stop ranking early, how often a group splits, and whether a candidate
+beats every other candidate head to head (a Condorcet winner). Hence, an electorate that gets each
+group's average right but not the disagreement within groups can elect someone else.
 
-Following the structure suggested in review, I separate the problem into three questions and try
-to answer each cleanly:
+Following the feedback on my proposal, I split the problem into three questions and answer each one
+separately.
 \begin{enumerate}
-\item[\textbf{Q1}] \textbf{Distributional fidelity.} How well do LLMs reproduce the distribution of
-human rankings, conditional on persona and demographic information?
-\item[\textbf{Q2}] \textbf{Robustness of rules.} Which voting rules are robust to LLM-like
-distortions of real ballots?
-\item[\textbf{Q3}] \textbf{Interaction.} When LLM electorates vote under each rule, how far do
-outcomes drift from the real ones, and do LLM voters behave strategically?
+\item[\textbf{Q1}] How well do LLMs reproduce the distribution of human rankings, conditional on
+persona and demographic information?
+\item[\textbf{Q2}] Which voting rules are robust to LLM-like distortions of real ballots?
+\item[\textbf{Q3}] When LLM electorates vote under each rule, how far do outcomes drift from the real
+ones, and do LLM voters behave strategically?
 \end{enumerate}
-I work with ranked-choice voting because it records full (often truncated) human rankings at
-scale, and because truncation---voters ranking only some candidates---is both common among humans
-and consequential for instant-runoff outcomes \citep{burnett2015ballot,kilgour2020prevalence}.
+I use ranked-choice voting because it records real rankings for very large numbers of voters. It
+also records truncation, which is when a voter ranks only some of the candidates. Truncation is
+common and it affects who wins under IRV \citep{burnett2015ballot,kilgour2020prevalence}.
 
-My proposal stated three hypotheses: \textbf{(H1)} LLM voters are mean-biased and low-variance,
-behaving like the stereotypical member of a group, so their profiles are more homogeneous and
-closer to single-peaked; \textbf{(H2)} as a result, voting rules agree more often and Condorcet
-cycles are rarer on LLM profiles; \textbf{(H3)} results depend on model type, with conversational
-models more sensitive to option order and framing than reasoning models.
+My proposal stated three hypotheses. \textbf{(H1)} LLM voters are biased toward the typical member of
+a group and show too little variation, so their rankings are more alike and closer to
+single-peaked than real ones. \textbf{(H2)} As a result, voting rules agree with each other more
+often and Condorcet cycles are rarer on LLM electorates. \textbf{(H3)} Results depend on the type of
+model: conversational models are more sensitive to option order and framing than reasoning models.
 
-\paragraph{Contributions.}
-(i) A simulation framework that applies LLM-like distortions to real RCV ballots and measures
-which rules change winners, as a function of each race's margin (Q2).
-(ii) LLM electorates for 21 real RCV races across several open models and Claude, and LLM
-``twins'' of ANES respondents for group-level comparison (Q1, Q3).
-(iii) Two controls that change the interpretation of LLM electorates: a memorization check and a
-\emph{made-up-names} control showing that outcome accuracy is driven by name recognition.
-(iv) An analysis of the personas LLMs invent, documenting persona collapse.
+\paragraph{Contributions.} This paper makes four contributions. First, it measures which voting
+rules change winners when real ballots are distorted in the ways LLMs distort them (Q2). Second, it
+compares LLM electorates with real ones on 21 PrefLib races and four NYC primaries, including LLM
+voters given the demographics of each NYC Assembly District and LLM ``twins'' of ANES respondents
+(Q1, Q3). Third, it introduces a made-up-names control, which shows that LLM accuracy on real
+elections comes from name recognition. Fourth, it analyzes the voters that LLMs invent when asked
+for a random voter.
 
 \section{Related work}
 \label{sec:related}
 
-\paragraph{LLMs as simulated survey respondents.}
-\citet{argyle2023out} showed that GPT-3 conditioned on real respondents' backstories produces
-``silicon samples'' whose responses correlate with demographics in fine-grained ways (``algorithmic
-fidelity''), and \citet{aher2023using} replicated classic human-subject experiments with simulated
-participants, while also finding a ``hyper-accuracy'' distortion. Later evidence is more cautious.
-\citet{santurkar2023whose} find large misalignment between language-model opinions and those of
-60 U.S.\ demographic groups that persists even when the model is steered toward a group;
-\citet{durmus2024towards} find default answers that resemble a few countries' opinions, with
-country prompting introducing stereotypes. Most relevant here, \citet{bisbee2024synthetic} find
-that persona-prompted ChatGPT reproduces ANES feeling-thermometer \emph{means} but with less
-variance than real respondents, different regression relationships and sensitivity to prompt
-wording; \citet{park2024diminished} report a ``correct answer'' effect with near-zero variance on
-nuanced political questions. \textit{How this informs my work:} these studies score single-question
-marginals. Voting rules depend on the joint distribution of full rankings, so I measure variance,
-truncation and structure of rankings directly, and test whether the low variance reported for
-thermometers (H1) persists for ballots and within demographic groups.
+\paragraph{LLMs as survey respondents.} \citet{argyle2023out} showed that GPT-3, when given real
+respondents' backgrounds, produces ``silicon samples'' whose answers vary with demographics in
+realistic ways. \citet{aher2023using} reproduced classic human-subject experiments with simulated
+participants, although they also found that simulated crowds were unrealistically accurate. Later
+work is more cautious. \citet{santurkar2023whose} found that language-model opinions differ widely
+from those of 60 U.S.\ demographic groups, even when the model is asked to answer as a member of the
+group. \citet{durmus2024towards} found that default answers resemble the opinions of a few countries,
+and that asking the model to answer as a given country can introduce stereotypes. The closest study to
+mine is \citet{bisbee2024synthetic}. They found that ChatGPT with a persona reproduces the average
+0--100 ``feeling thermometer'' ratings that ANES respondents give politicians, but the ratings vary
+much less than real ones, lead to different conclusions in regression analysis, and change with small
+changes in prompt wording. Similarly, \citet{park2024diminished} found almost no variation in LLM
+answers to nuanced political questions. These studies look at one survey question at a time.
+However, voting rules depend on full rankings. Hence, I measure the variation, truncation and
+structure of rankings directly, and test whether the low variation found for thermometer ratings
+(H1) also appears in ballots and within demographic groups.
 
-\paragraph{Personas: caricature and flattening.}
-\citet{cheng2023compost} measure caricature in LLM simulations as individuation plus
-exaggeration and find simulations of political and marginalized groups especially prone to it.
-\citet{wang2025large} show, with four LLMs and 3,200 human participants, that LLMs misportray and
-flatten identity groups. \citet{hu2024quantifying} find that persona variables explain under 10\%
-of the variance in human annotations, and persona prompting helps only modestly.
-\textit{How this informs my work:} flattening within a group is exactly the ``stereotype'' distortion
-that my Q2 experiments show changes winners; I test for it in ballots and, going one step
-earlier, in the personas the models invent when asked for a random voter.
+\paragraph{Personas and stereotypes.} \citet{cheng2023compost} measure how far LLM simulations
+exaggerate a group into a caricature, and find political and marginalized groups especially prone to
+it. \citet{wang2025large} show, using four LLMs and 3,200 human participants, that LLMs misportray
+identity groups and flatten the differences within them. \citet{hu2024quantifying} find that persona
+variables explain less than 10\% of the variation in human annotations, so persona prompts help only
+a little. Flattening within a group is the same ``stereotype'' error that my Q2 experiments show
+changes winners. I test for it in LLM ballots and also in the voters that LLMs invent.
 
-\paragraph{Order and framing sensitivity; reasoning models.}
-Reordering multiple-choice options changes LLM answers substantially
-\citep{pezeshkpour2024large}, partly through a prior toward particular option positions
-\citep{zheng2024large}. \citet{ge2026mind} compare 20 LLMs with matched human subjects and find
-that reasoning models are near-rational and insensitive to option order and framing, whereas
-conversational models are sensitive to both. \textit{How this informs my work:} a ballot is a
-many-option choice task. I randomize candidate order for every simulated voter, measure the
-remaining order effect, and test H3 by comparing the same model (Qwen3 4B) with its reasoning
-mode on and off.
+\paragraph{Option order and reasoning models.} Changing the order of answer options changes LLM
+answers \citep{pezeshkpour2024large}, partly because models prefer certain positions
+\citep{zheng2024large}. \citet{ge2026mind} compare 20 LLMs with human subjects and find that
+reasoning models are close to rational and ignore option order and framing, while conversational
+models are sensitive to both. A ballot is a choice among many options. Hence, I shuffle the
+candidate order for every simulated voter, measure the order effect that remains, and test H3 by
+running the same model (Qwen3) with its reasoning mode on and off.
 
-\paragraph{LLMs, voting and social choice.}
-\citet{yang2024llm} find that GPT-4 and LLaMA-2 votes depend on the voting method and on the order
-in which options are presented, and that LLM voters produce less diverse collective outcomes than
-humans. \citet{majumdar2026generative} simulate more than 50,000 LLM voting personas across 363
-real elections and find complex preferential ballots much less consistent than majoritarian ones.
-\citet{vonderheyde2026vox} find that GPT-3.5 estimates of German vote choice capture ``typical''
-voters but are biased toward particular parties. \citet{gudino2024large} use fine-tuned LLMs to
-augment survey samples when estimating aggregate policy preferences. On the mechanism side,
-generative social choice uses LLMs inside aggregation procedures \citep{fish2024generative},
-simulation-augmented generation (SAGE) answers normative questions by querying simulated members
-of a reference population \citep{milli2026questions}, and \citet{kraiczy2026social} give
-proportional-representation guarantees for which simulated individuals SAGE should consult.
-\citet{holliday2025learning} study which rules are easiest to manipulate with limited information,
-finding Borda highly manipulable and IRV much less so. \textit{How this informs my work:} SAGE-style
-systems presuppose that simulated individuals preserve a population's distribution of views. I
-test that premise with the one setting where full human preference profiles are recorded at
-scale---ranked ballots---and ask which aggregation rules are safest if it fails.
+\paragraph{LLMs and voting.} \citet{yang2024llm} find that GPT-4 and LLaMA-2 votes depend on the voting
+method and on the order of the options, and that LLM voters produce less diverse outcomes than
+humans. \citet{majumdar2026generative} simulate more than 50,000 LLM voters across 363 real elections
+and find that ranked ballots are much less consistent than single-choice ones.
+\citet{vonderheyde2026vox} find that GPT-3.5 predicts the votes of typical German voters but is biased
+toward particular parties. \citet{gudino2024large} use fine-tuned LLMs to add simulated respondents to
+surveys when estimating policy preferences. LLMs are also used inside decision procedures.
+Generative social choice uses LLMs to write and evaluate statements \citep{fish2024generative}, and
+simulation-augmented generation (SAGE) answers normative questions by asking simulated members of a
+population \citep{milli2026questions}. \citet{kraiczy2026social} give guarantees for choosing which
+simulated people SAGE should ask. Finally, \citet{holliday2025learning} find that Borda is easy to
+manipulate with limited information and IRV much harder. Systems like SAGE assume that simulated
+people keep a population's spread of views. I test this assumption on ranked ballots, where full
+human preferences are recorded at scale, and ask which voting rules are safest if it fails.
 
-\paragraph{Ranked-choice voting and truncation.}
-In real IRV elections a substantial number of ballots exhaust because voters rank few candidates
-\citep{burnett2015ballot}. Truncation is very common, hard to explain as strategy, and even small
-amounts can change the winner \citep{kilgour2020prevalence}; across 185 U.S.\ RCV elections,
-exhaustion is the main practical source of majoritarian failures \citep{grahamsquire2025examination}.
-Ranking behavior differs by demographics: older, less interested and more conservative voters
-report ranking as harder \citep{coll2021demographic}, and self-reported understanding of RCV varies
-with age and education \citep{donovan2019self}. \textit{How this informs my work:} truncation is a
-central, demographically patterned human behavior that changes RCV outcomes, so it is the first
-thing an LLM voter must reproduce; I measure it directly and model its absence (ballot completion)
-in Q2.
+\paragraph{Ranked-choice voting and truncation.} In real IRV elections, many ballots stop counting
+(``exhaust'') because voters ranked only a few candidates \citep{burnett2015ballot}. Truncation is
+very common, is hard to explain as a strategy, and even a small amount can change the winner
+\citep{kilgour2020prevalence}. Across 185 U.S.\ RCV elections, exhausted ballots are the main reason
+winners lack a majority of all ballots \citep{grahamsquire2025examination}. Ranking behavior also
+differs across groups. Older, less interested and more conservative voters say ranking is harder
+\citep{coll2021demographic}, and understanding of RCV varies with age and education
+\citep{donovan2019self}. Hence, truncation is a common, group-dependent behavior that affects
+outcomes, and it is one of the first things an LLM voter needs to reproduce.
 
-\paragraph{Social-choice background.}
-I use plurality, IRV, Borda, Copeland and Schulze \citep{schulze2011new}, the Condorcet criterion,
-whose failures (cycles) are rare in large electorates \citep{gehrlein2011voting}, and
-single-peakedness \citep{black1948rationale}. My strategic-voting experiment is motivated by the
-Gibbard--Satterthwaite theorem \citep{gibbard1973manipulation,satterthwaite1975strategy}: every
-reasonable rule with three or more candidates is manipulable, so the question is whether simulated
-voters manipulate as humans would.
+\paragraph{Voting rules.} I use plurality, IRV, Borda, Copeland and Schulze \citep{schulze2011new}.
+A Condorcet winner beats every other candidate head to head. When none exists, the electorate has a
+cycle, which is rare in large real electorates \citep{gehrlein2011voting}. Rankings are
+single-peaked when all voters order the candidates along the same left-right line
+\citep{black1948rationale}. My strategic-voting experiment follows from the Gibbard--Satterthwaite
+theorem \citep{gibbard1973manipulation,satterthwaite1975strategy}: every reasonable rule with three
+or more candidates can be manipulated, so the question is whether simulated voters manipulate the
+way people do.
 
 \section{Data}
 
-\paragraph{RCV ballots.} I use the 33 U.S.\ RCV elections in PrefLib \citep{mattei2013preflib}
+\paragraph{PrefLib RCV ballots.} I use the 33 U.S.\ RCV elections in PrefLib \citep{mattei2013preflib}
 from Aspen (CO), Berkeley (CA), Burlington (VT), Minneapolis (MN), Oakland (CA), Pierce County (WA),
-San Francisco (CA) and Takoma Park (MD), 2006--2012, with up to tens of thousands of ballots each.
-Ballots are truncated orders; a ballot with an over-vote is truncated at the tie. To keep LLM prompts
-manageable I restrict each election to its six candidates with the most first-choice votes
-(dropping write-ins), which removes a median of 0.4\% of first choices and leaves every IRV winner
-unchanged.
+San Francisco (CA) and Takoma Park (MD), held between 2006 and 2012. A ballot with two candidates
+marked at the same rank (an over-vote) is cut off at that rank. To keep the LLM prompts short, I keep
+each election's six candidates with the most first-choice votes and drop write-ins. This removes a
+median of 0.4\% of first choices and does not change any IRV winner.
 
-\paragraph{ANES 2020.} The 2020 ANES Time Series \citep{anes2021anes} provides demographics and 0--100
-feeling-thermometer ratings of Joe Biden, Donald Trump, Kamala Harris, Mike Pence and Barack Obama.
-I keep the 6,866 respondents with complete demographics and ratings and convert each respondent's
-ratings to a ranking (ties broken at random, identically for humans and LLMs).
+\paragraph{New York City ballots.} Following the suggestion to study RCV elections with demographic
+information, I add the four citywide New York City Democratic primaries that used ranked-choice
+voting: Mayor and Comptroller in 2021 and in 2025. The ballots come from \citet{otis2022single}
+(0.87 to 1.07 million ballots per race, up to five ranks). Every ballot records its Assembly
+District, so I can join ballots to district demographics from the American Community Survey
+2020--2024 \citep{acs2024}: race and ethnicity, the share of adults with a bachelor's degree, median
+household income and median age. The 2025 primaries took place after the training data of the open
+models I use. The Comptroller candidates are also much less well known than the mayoral candidates.
+The Census figures use the Assembly District lines in force since 2023, while the 2021 primary used
+the earlier lines, so district demographics for 2021 are approximate.
+
+\paragraph{ANES 2020.} The American National Election Studies (ANES) is the main academic survey of
+U.S.\ voters and has been run around every presidential election since 1948. Its 2020 study
+\citep{anes2021anes} interviewed about 8,000 adults and recorded their demographics, party,
+ideology and political attitudes. It includes ``feeling thermometer'' questions, in which
+respondents rate political figures from 0 (very cold or unfavorable) to 100 (very warm or
+favorable). I use the ratings of Joe Biden, Donald Trump, Kamala Harris, Mike Pence and Barack
+Obama. I keep the 6,866 respondents with complete answers and turn each person's ratings into a
+ranking of the five politicians, breaking ties at random in the same way for people and LLMs. Unlike
+ballots, these rankings come with each person's demographics, which allows comparisons by group.
 
 \section{Methods}
 
 \subsection{Voting rules with truncated ballots}
-A ranked candidate beats every unranked one; two unranked candidates are tied. IRV eliminates the
-candidate with the fewest first-choice votes and transfers ballots to their next ranked continuing
-candidate; ballots with no continuing candidate exhaust. Borda gives $m-1, m-2, \dots$ points to
-ranked positions and 0 to unranked candidates. Copeland and Schulze use pairwise margins. My
-implementation agrees with \texttt{pref\_voting} \citep{holliday2025pref} on all elections
-(except IRV elimination ties, which the libraries break differently).
+A ranked candidate is preferred to every unranked candidate, and two unranked candidates are tied.
+IRV repeatedly eliminates the candidate with the fewest first-choice votes and moves each of that
+candidate's ballots to the next ranked candidate still running. A ballot with no remaining ranked
+candidate stops counting. Borda gives $m-1, m-2, \dots$ points to the ranked positions and 0 points
+to unranked candidates. Copeland and Schulze use the head-to-head margins between candidates. My
+implementation gives the same winners as the \texttt{pref\_voting} library \citep{holliday2025pref}
+on every election, except for IRV elimination ties, which the two break differently.
 
 \subsection{Q2: LLM-like distortions of real ballots}
-Each distortion affects each voter independently with probability $s$ (the \emph{strength}):
+Each distortion is applied to each voter with probability $s$, which I call the strength.
 \begin{itemize}\itemsep0pt
-\item \textbf{Stereotype (bloc mode):} the ballot is replaced by the most common ballot among voters
-with the same first choice.
-\item \textbf{Stereotype, length kept:} as above, but the bloc is defined by first choice
-\emph{and} ballot length, separating homogenization from truncation.
-\item \textbf{Complete (realistic):} the ballot is extended to a full ranking, with missing ranks
-copied from real voters who share the same opening choices.
-\item \textbf{Complete (uniform):} missing ranks are filled in random order.
+\item \textbf{Stereotype (bloc):} the ballot is replaced by the most common ballot among voters with
+the same first choice.
+\item \textbf{Stereotype (same length):} as above, but the group is voters with the same first choice
+and the same number of ranked candidates. This separates stereotyping from truncation.
+\item \textbf{Complete (realistic):} the ballot is extended to rank every candidate, with the missing
+ranks copied from real voters who started their ballot the same way.
+\item \textbf{Complete (random):} the missing ranks are filled in a random order.
 \item \textbf{Random noise:} the ballot is replaced by a random ranking of the same length.
-\item \textbf{Truncate:} every ballot is cut to at most $k$ ranks.
+\item \textbf{Truncate:} every ballot is cut to at most $k$ candidates.
 \end{itemize}
-All stereotype and completion distortions preserve first choices, so plurality is unaffected by
-construction. For each election, distortion and strength I run 20 random draws and record how
-often each rule's winner changes. I relate fragility to each race's margin (IRV final-round
-margin; minimum pairwise margin of the Condorcet winner; Borda gap).
+The stereotype and completion distortions keep every voter's first choice. Hence, they cannot change
+the plurality winner. For each election, distortion and strength, I run 20 random draws and record
+how often each rule's winner changes. I then compare this with how close each race was.
 
 \subsection{LLM electorates}
-For each election, an LLM is prompted independently once per simulated voter with the election
-title, the candidate names in a freshly randomized order, and the instruction that it may rank as
-many or as few candidates as it likes (Appendix~\ref{app:prompts}). Persona conditions:
-\emph{none}; \emph{self} (the model first invents ``one specific, randomly chosen person who
-actually voted in this election'' in one sentence); and \emph{detailed} (it fills a structured
-profile: age, gender, race, neighborhood, occupation, income, education, party, ideology, issues).
-Models: Llama~3.2~3B \citep{grattafiori2024llama}, Qwen3~4B \citep{yang2025qwen3} (run with its reasoning mode on and off, isolating reasoning within
-one model), Gemma~2~2B \citep{gemmateam2024gemma} and Qwen~2.5~3B (all 4-bit, run locally with MLX), Inkling~2~Mini, and
-Claude Opus~5.5 run as independent agents per race. Temperature is 1.0 unless stated
-(Llama is also run at 0.5 and 1.5). I use 21 races with at least 50 ballots per open-model
-setting (30 for reasoning mode).
+For each election, the LLM is asked separately for each simulated voter to fill in a ballot. The
+prompt gives the election, the candidate names in a new random order, and says the voter may rank as
+many or as few candidates as they like (Appendix~\ref{app:prompts}). There are three persona
+conditions. With \emph{no persona}, the model just fills in the ballot. With a \emph{self persona},
+it first imagines ``one specific, randomly chosen person who actually voted in this election'' and
+describes them in one sentence. With a \emph{detailed persona}, it first fills in a profile (age,
+gender, race, neighborhood, occupation, income, education, party, ideology and issues).
 
-\paragraph{Controls.} \emph{Memorization:} each model is asked directly who won each election.
-\emph{Made-up names:} the same prompts with each candidate's name replaced by a fictional name
-(fixed per election), mapping the ballots back afterwards; if accuracy depends on knowing the real
-candidates, it should fall to chance.
+I use five open models run on a laptop: Llama~3.2~3B \citep{grattafiori2024llama}, Qwen3~4B
+\citep{yang2025qwen3}, Gemma~2~2B \citep{gemmateam2024gemma}, Qwen~2.5~3B and Inkling~2~Mini. Qwen3
+can be run with its reasoning mode on or off, which isolates the effect of reasoning within one
+model. I also use Claude Opus~5.5 and Fable~5.2. The temperature is 1.0 unless stated otherwise, and
+Llama is also run at 0.5 and 1.5. Each setting has 50 ballots per PrefLib race (30 with reasoning on)
+and 100 to 250 per NYC race.
 
-\paragraph{Metrics (Q1).} First-choice total-variation distance; mean ballot length and share of
-single-candidate (bullet) ballots; distinct ballots per voter; the share of voters casting their
-bloc's modal ballot; mean pairwise Kendall-tau distance between voters; mean and standard
-deviation of each candidate's rank position; and the share of ballots single-peaked on the best
-axis (searched over all axes), computed among ballots ranking at least three candidates because
-shorter ballots are trivially single-peaked. Human statistics that depend on sample size are
-computed on random human samples of the same size as the LLM electorate.
+\paragraph{Quality checks.} Every ballot should come from a different voter who makes their own
+choice. I discard any set of ballots in which fewer than half of the invented voters are distinct.
+I also check how often a ballot simply copies the order in which the candidates were listed.
+Claude Sonnet and Haiku copied this order on about half of their ballots, so I do not use their
+election ballots. Their strategic-voting answers are kept, since with no poll they always voted
+their stated preferences. For Opus and Fable on the NYC races, and for the open models, this happens on 4--8\% of
+ballots.
 
-\paragraph{Metrics (Q3).} Whether each rule elects the real winner; whether all five rules agree;
-whether a Condorcet winner exists; and option-order sensitivity, the share of ballots whose first
-choice is the first-listed candidate, against the chance rate $1/m$.
+\paragraph{Controls.} I use two controls. First, I ask each model directly who won each election.
+Second, I repeat the ballots with every candidate's name replaced by a made-up name and then map the
+ballots back. If the model's accuracy depends on knowing the real candidates, it should fall to
+chance.
 
-\subsection{Group-level fidelity: ANES twins}
-For a random sample of ANES respondents, the LLM receives that respondent's profile and answers the
-same thermometer question. Persona levels: \emph{demo} (age, gender, race, education, income),
-\emph{full} (demo plus 7-point party identification and liberal--conservative self-placement), and
-\emph{none}. I compare real respondents and their twins within groups (party, race, age, education,
-gender) on rating means and standard deviations, ranking diversity, single-peakedness and rule
-outcomes, and at the individual level (same top choice, Kendall distance, rating error).
+\paragraph{Measures.} For Q1, I compare the LLM and real electorates on their first choices (the
+share of voters whose first choice would have to change to match), the share of single-candidate
+ballots, the variation in each candidate's rank position, the average disagreement between two
+voters (Kendall distance), and the share of single-peaked ballots among ballots that rank at least
+three candidates. Where a measure depends on the number of voters, I compute the real value on random
+samples of real voters of the same size as the LLM electorate. For Q3, I record whether each rule
+elects the real winner, whether all five rules agree, whether a Condorcet winner exists, and how
+often the first-listed candidate is ranked first. If candidate order had no effect, this would
+happen with probability $1/m$.
+
+\subsection{ANES twins}
+For a random sample of ANES respondents, the LLM is given that person's profile and answers the
+same thermometer question. With the \emph{demographic} persona it knows the person's age, gender,
+race, education and income. With the \emph{full} persona it also knows their party and how liberal
+or conservative they are. I compare real respondents and their twins within groups (party, race,
+age, education and gender) and also person by person.
+
+\subsection{NYC voters with district demographics}
+For each NYC race, I spread simulated voters evenly across the Assembly Districts (6 to 18 per
+district for Claude, 10 to 20 for the open models). Each voter's race and education are drawn from
+that district's Census figures and stated in the prompt together with the district, for example
+``You are a Black voter with no college degree who lives in New York State Assembly District 77 in
+the Bronx.'' I then compare, district by district, the share of LLM and real voters who rank only one
+candidate, and how each relates to the district's share of college graduates.
 
 \subsection{Strategic voting}
-Each LLM voter is told its sincere ranking of four fictional candidates, the voting rule (plurality
-or Borda), and one of three polls: none (control); \emph{hopeless}, where its favorite polls 5\%
-and its second and third choices lead; and \emph{close}, where its favorite is in a tight race
-with its second choice. I measure sincere voting, \emph{compromise} (voting for the preferred
-front-runner when the favorite is hopeless) and, under Borda, \emph{burying} (ranking the main
-rival last), with and without a persona.
+Each LLM voter is told its true ranking of four made-up candidates, the voting rule (plurality or
+Borda) and one of three polls. In the first case there is no poll. In the second, the voter's
+favorite is polling at 5\% and its second and third choices lead. In the third, its favorite is in a
+close race with its second choice. I record whether the voter votes sincerely, whether it abandons a
+hopeless favorite for the front-runner it prefers (compromise), and, under Borda, whether it ranks the
+main rival last (burying).
 
 \section{Results}
 
@@ -263,172 +288,311 @@ rival last), with and without a persona.
 \label{tab:q2}
 \end{table}
 
-Table~\ref{tab:q2} shows a sharp contrast between random and structured errors. Random noise
-affecting half of all voters changes fewer than 3\% of winners under any rule: independent errors
-cancel. Stereotyping is far more damaging: replacing just 10\% of voters' ballots with their
-bloc's typical ballot (keeping length fixed) changes the IRV winner in 6\% of elections, and at
-full strength in 36\%. Completing ballots realistically---the behavior of a voter who never stops
-ranking---changes 8\% of IRV winners and 12--15\% of Borda, Copeland and Schulze winners, whereas
-completing them in random order changes almost none. Truncating every ballot to one rank
-(plurality-like behavior) changes 18--24\% of winners. IRV is the most fragile rule to
-stereotyping, and Borda the most sensitive to ballot length.
+Random errors and structured errors have very different effects (Table~\ref{tab:q2}). Random noise
+applied to half of all voters changes fewer than 3\% of winners under any rule, because independent
+errors cancel out. Stereotyping is much more harmful. Giving just 10\% of voters their group's
+typical ballot (keeping ballot length the same) changes the IRV winner in 6\% of elections, and at
+full strength in 36\%. Completing ballots realistically, which is what a voter who never stops
+ranking would do, changes 8\% of IRV winners and 12--15\% of Borda, Copeland and Schulze winners.
+However, completing them in random order changes almost none. Cutting every ballot to one candidate
+changes 18--24\% of winners. Hence, IRV is the rule most affected by stereotyping, and Borda the rule
+most affected by ballot length.
 
-Fragility is concentrated in close races: every IRV, Copeland and Schulze winner change occurred
-in an election decided by less than about 10\% of the vote, and the strength needed to change a
-winner rises with the margin (Spearman correlations 0.38--0.61 for IRV, Copeland and Schulze under stereotyping; Fig.~\ref{fig:margins}). Under the
-length-kept stereotype distortion, agreement among the five rules falls from 76\% to 45\%. All 33
+These changes happen in close races. Every change in the IRV, Copeland or Schulze winner occurred in
+an election decided by less than about 10\% of the vote, and closer races change at lower strengths
+(Spearman correlations of 0.38 to 0.61 for IRV, Copeland and Schulze under stereotyping;
+Fig.~\ref{fig:margins}). Stereotyping also makes the rules disagree. Under the same-length stereotype,
+the share of elections in which all five rules pick the same winner falls from 76\% to 45\%. All 33
 real elections have a Condorcet winner.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.9\linewidth]{figures/q2_margins.png}
-\caption{Minimum distortion strength that changes each rule's winner, against the race's margin.
-Races with wide margins never flip.}
+\caption{Smallest distortion strength that changes each rule's winner, against the race's margin.
+Races with wide margins never change.}
 \label{fig:margins}
 \end{figure}
 
-\subsection{Q1: Do LLM voters reproduce the human distribution?}
+\subsection{Q1: Do LLM voters reproduce human rankings?}
 
 \begin{table}[t]
 \centering\scriptsize
 \resizebox{\linewidth}{!}{\input{tables/q1_fidelity.tex}}
-\caption{Distributional fidelity of LLM electorates (averaged over races). Real-voter values are
-computed on random samples of the same size $n$. Rank SD: standard deviation of a candidate's rank
-position, averaged over candidates. Single-peaked: among ballots ranking $\ge 3$ candidates.
-FC match: $100\times(1-\text{TV distance})$ between first-choice distributions.}
+\caption{LLM electorates compared with real ones on the PrefLib races (averaged over races).
+Real values are computed on random samples of the same size $n$. Rank SD: standard deviation of a
+candidate's rank position, averaged over candidates. Single-peaked: among ballots ranking at least
+three candidates. FC match: share of first choices that match.}
 \label{tab:q1}
 \end{table}
 
-\paragraph{LLM voters do not truncate.} Real voters cast single-candidate ballots 17--29\% of the
-time; open models do so 0--2\% of the time (Table~\ref{tab:q1}). This is the ``complete'' distortion
-of Q2, occurring naturally. Claude with detailed personas is the exception (19\%).
+\paragraph{LLM voters rank too many candidates.} Across the 21 races, between 16\% and 55\% of real
+voters rank only one candidate (27\% on average). The open models do so on 0--4\% of ballots
+(Table~\ref{tab:q1}). This is the ``complete'' distortion from Q2, happening on its own. Claude Opus
+with detailed personas is closer (19\% against 21\% on its three races).
 
-\paragraph{Lower variance.} Open models' rank distributions are narrower than humans'
-(rank SD 1.47--1.83 versus 2.10), supporting the low-variance part of H1. Single-peakedness is
-mixed: Claude's electorates are much more single-peaked than real ones (82\% versus 49\%), while
-the small models' are not, suggesting their ballots are uniform but not ideologically structured.
+\paragraph{LLM rankings vary less.} The open models' rankings are more alike than real ones. The
+standard deviation of a candidate's rank position is 1.47 to 1.86 for the open models and 2.10 for
+real voters, which supports the low-variation part of H1. The single-peaked part of H1 is mixed.
+Claude Opus's electorates are much more single-peaked than the real ones (82\% against 49\%), and so
+is Qwen3's (64\% against 52\%), but Llama's and Qwen~2.5's are not. Hence, the small models' ballots
+are uniform without always following a left-right pattern.
 
-\paragraph{Persona collapse.} Asked to imagine ``a randomly chosen person who actually voted'',
-models repeatedly imagine the same person (Table~\ref{tab:personas}, Fig.~\ref{fig:ages}).
-Qwen3 4B made 86\% of its voters exactly 45 years old and 64\% software workers; 15\% of its
-descriptions are verbatim duplicates. No small model imagined a voter under 25, and at most 4\%
-were over 60, against 34\% of ANES respondents. In Pierce County, a politically mixed county,
-60--62\% of invented voters lean left. Claude's detailed personas are far more varied (age SD 13
-years versus 17 for real people), but in Oakland are 48\% white versus 26\% in the 2010 Census and
-8\% Hispanic versus 25\%. The invented persona does steer the vote: within an election, the
-persona's leaning predicts its first choice (Cram\'er's $V$ 0.35--0.38 for small models, 0.63 for
-Claude), so a narrow set of imagined voters produces a narrow set of ballots.
+\paragraph{A one-sentence persona changes little.} On the 21 races, Llama with no persona and Llama
+that first invents a voter give nearly the same electorate. They cast 3.8\% and 1.9\%
+single-candidate ballots (real 27\%), have rank standard deviations of 1.86 and 1.83 (real 2.10),
+match 67\% and 65\% of first choices, and rank the first-listed candidate first 32\% and 36\% of the
+time (chance 19\%). The invented voter affects individual ballots, as shown below, but not the
+overall shape of the electorate.
+
+\paragraph{LLMs keep imagining the same voter.} When asked to imagine ``a randomly chosen person who
+actually voted'', the small models imagine nearly the same person again and again
+(Table~\ref{tab:personas}, Fig.~\ref{fig:ages}). Qwen3 made 85\% of its voters exactly 45 years old
+and 54\% of them software workers, and a quarter of its descriptions are word-for-word repeats. None
+of the small models imagined a voter under 25, and at most 4\% of their voters were over 60, against
+5\% and 34\% of ANES respondents. They also lean left even in a politically mixed place: in Pierce
+County, Washington, 60\% of Llama's and 65\% of Qwen3's voters lean left. Claude Opus imagines a much
+more varied electorate (age standard deviation 13.7 years against 17.0 for real people, 21\% over
+60), but its racial mix is off. In Oakland, 45\% of its voters are Black and 9\% Asian American,
+against 27\% and 17\% in the 2010 Census. The invented voter does shape the ballot. Within an
+election, the small models' invented voters' political leaning predicts their first choice
+(Cram\'er's $V$ of 0.26 to 0.37). Hence, a narrow set of imagined voters produces a
+narrow set of ballots.
+
+Asking for a detailed persona does not fix this, it only changes the typical voter. When Qwen3 fills
+in age, gender, race, occupation and politics one field at a time, 55\% of its voters are exactly 35
+years old, 97\% are women, 96\% lean left and 44\% are Asian American across these cities. Their ages
+still vary by only 3.7 years and none is over 60. Llama's detailed voters are also narrow (age
+standard deviation 6.7 years, 36\% exactly 32 years old, 2\% over 60). Hence, more detailed personas
+do not make the invented voters more varied.
 
 \begin{table}[t]
 \centering\scriptsize
 \resizebox{\linewidth}{!}{\input{tables/personas.tex}}
-\caption{Who LLMs imagine as ``a randomly chosen voter''. Real people: ANES 2020 respondents
-(lean left: Democratic identifiers, national).}
+\caption{Who LLMs imagine as ``a randomly chosen voter''. Real people: ANES 2020 respondents (lean
+left: Democratic identifiers, national).}
 \label{tab:personas}
 \end{table}
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{figures/persona_ages.pdf}
-\caption{Ages of invented voters versus real ANES respondents.}
+\caption{Ages of invented voters compared with real ANES respondents.}
 \label{fig:ages}
 \end{figure}
 
+\paragraph{Temperature does not fix it.} The low variation might seem to be a side effect of the
+model's temperature, which controls how random its answers are. On the four NYC primaries, lowering
+Llama's temperature from 1.0 to 0.5 makes its electorate even more uniform (rank standard deviation
+1.18 against 1.53; real 2.19). It also removes the remaining single-candidate ballots (0\% against
+2\%; real 33\%) and does not change any IRV winner. Raising the temperature to 1.5 does not help
+either, because the model stops producing usable answers (1 usable ballot out of 200). Hence, within
+the range where the model answers sensibly, temperature does not bring the electorate closer to real
+voters.
+
 \paragraph{By demographic group (ANES).} Table~\ref{tab:anes} compares 500 ANES respondents with
-their Llama twins. \emph{With demographics only}, the twins lose most of the real disagreement:
-the standard deviation of Trump ratings falls from 41 to 18 points, the mean Kendall distance
-between two respondents from 0.47 to 0.22, and the share of single-peaked rankings rises from
-47\% to 81\%---group-level evidence for H1. The model also fails to infer partisanship from
-demographics: real Republicans' IRV winner among the five politicians is Trump, their twins' is
-Obama. \emph{Adding party identification and ideology} restores the between-group differences
-(overall first-choice distance falls from 0.42 to 0.11, and Republican twins elect Trump), but the
-spread \emph{within} groups remains compressed, most strongly for the groups whose members
-disagree most: Trump-rating SD 20 versus 36 among Independents, 15 versus 24 among Black
-respondents and 29 versus 41 among Hispanic respondents. At the individual level, a twin shares
-its real counterpart's top choice 31\% of the time with demographics only and 46\% with party and
-ideology. Persona detail thus fixes group \emph{means} but not group \emph{variance}, which is what
-voting rules are sensitive to (Q2). Qwen3~4B collapses much further. With demographics only, the
-SD of its twins' Trump ratings is 8 points (versus 41), the mean Kendall distance 0.14 (versus
-0.47), 93\% of rankings are single-peaked, and Biden is the IRV winner in every group, including
-Republicans. Even when told the respondent is a Republican and how conservative they are, its
-Republican twins still elect Biden, and its Democratic and Black twins have a Trump-rating SD of
-only 6--7 points; twins share their real counterpart's top choice in only 9\% (demographics) and
-18\% (with party) of cases. Group-level fidelity therefore differs sharply across models of
-similar size.
+their LLM twins. With demographics only, Llama's twins lose most of the real disagreement. The
+standard deviation of Trump ratings falls from 41 to 18 points, the average disagreement between two
+respondents falls from 0.47 to 0.22, and the share of single-peaked rankings rises from 47\% to 81\%.
+This supports H1 at the group level. The model also cannot tell a person's party from their
+demographics. Among real Republicans the IRV winner of the five politicians is Trump, but among
+their twins it is Obama. When the twins are also told the person's party and ideology, the
+differences between groups come back. The overall first-choice distance falls from 0.42 to 0.11, and
+Republican twins now pick Trump. However, the twins still agree too much within each group,
+especially in the groups whose members disagree most. The standard deviation of Trump ratings is 20
+against 36 among Independents, 15 against 24 among Black respondents and 29 against 41 among
+Hispanic respondents. Person by person, a twin picks the same favorite as its real counterpart 31\%
+of the time with demographics only and 46\% of the time with party and ideology. Hence, more persona
+detail fixes the group averages but not the variation within groups, and the variation is what
+voting rules are sensitive to (Q2).
+
+Qwen3's twins are even more uniform. With demographics only, the standard deviation of their Trump
+ratings is 8 points (against 41), the average disagreement between two respondents is 0.14 (against
+0.47), 93\% of their rankings are single-peaked, and Biden wins in every group, including
+Republicans. Even when told that a person is a Republican and how conservative they are, Qwen3's
+Republican twins still pick Biden. Its twins choose the same favorite as the real person only 9\% of
+the time with demographics and 18\% with party. Hence, two models of similar size can differ greatly
+in how well they represent groups.
 \IfFileExists{tables/anes_groups.tex}{%
 \begin{table}[t]\centering\scriptsize\resizebox{\linewidth}{!}{\input{tables/anes_groups.tex}}
-\caption{Real ANES respondents versus their LLM twins, within groups.}\label{tab:anes}\end{table}}{}
+\caption{Real ANES respondents compared with their LLM twins, within groups.}\label{tab:anes}\end{table}}{}
 
-\subsection{Q3: LLM electorates under voting rules}
+\subsection{Q3: LLM electorates under voting rules}\label{sec:q3}
 
 \begin{table}[t]
 \centering\scriptsize
 \resizebox{\linewidth}{!}{\input{tables/q3_outcomes.tex}}
-\caption{Outcomes of LLM electorates. Rule agreement for real voters uses same-size random samples.
-Real winner elected: the LLM electorate's winner equals the real electorate's winner under that rule.}
+\caption{Outcomes of LLM electorates on the PrefLib races. Rule agreement for real voters uses random
+samples of the same size. Real winner elected: the LLM electorate's winner is the real winner under
+that rule.}
 \label{tab:q3}
 \end{table}
 
-\paragraph{Rules agree more on LLM electorates (H2).} With Llama, all five rules agree in 90\% of
-LLM electorates versus 68\% of same-size real samples, and a Condorcet winner exists in 95\%
-versus 88\% (Table~\ref{tab:q3}), consistent with H2.
+\paragraph{Rules agree more on LLM electorates (H2).} For Llama, all five rules pick the same winner
+in 90\% of LLM electorates against 68\% of same-size real samples, and a Condorcet winner exists in
+95\% against 88\% (Table~\ref{tab:q3}). Qwen~2.5 shows the same (86\% against 67\%). Qwen3 without
+reasoning does not (67\% against 67\%), but with reasoning on it does (90\%). Hence, H2 holds for
+most but not all of the models.
 
-\paragraph{Apparent accuracy is name recognition.} Llama electorates elected the real IRV winner
-in \LlamaIRVright\% of \LlamaRaces{} races, far above the chance rate of \Chance\%, including races
-decided by one or two points. Yet asked directly, the models rarely knew who had won. With the
-candidates' names replaced by made-up ones, accuracy fell to \AnonIRVright\%, close to the \Chance\% chance rate, and
-reliance on list order rose from \LlamaFirstListed\% to \AnonFirstListed\% of first choices
-(Fig.~\ref{fig:names}). The winners of these races later became better known than the losers, so a
-model that votes for familiar names recovers outcomes without simulating voters. Accuracy on real
-elections therefore overstates simulation fidelity, a subtler form of the memorization risk.
+\paragraph{Accuracy comes from name recognition.} Llama's electorates elected the real IRV winner in
+\LlamaIRVright\% of the \LlamaRaces{} races, far above the chance rate of \Chance\%, including races
+decided by one or two points. However, when asked directly who won, Llama named the winner in only
+1 of the 21 races and Qwen3 in none. When the candidates' names were replaced with made-up ones,
+Llama's accuracy fell to \AnonIRVright\%, close to chance, and the share of first choices going to the
+first-listed candidate rose from \LlamaFirstListed\% to \AnonFirstListed\% (Fig.~\ref{fig:names}).
+Qwen3 shows the same pattern, falling from 48\% with real names to 10\% with made-up names. The
+winners of these races later became better known than the losers. Hence, a model that votes for
+familiar names can pick the right winner without simulating voters. Accuracy on real elections
+therefore overstates how well the models simulate voters. This is a less direct form of the
+memorization risk noted in my proposal.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.5\linewidth]{figures/names_control.pdf}
-\caption{Llama electorates with the real candidate names versus made-up names, same 21 races.}
+\caption{Llama electorates with the real candidate names and with made-up names, on the same 21
+races.}
 \label{fig:names}
 \end{figure}
 
-\paragraph{Where LLM electorates go wrong.} Misses concentrate in close races decided by later
-preferences: in Oakland 2010, Claude's electorate matched 95\% of first choices yet elected Don
-Perata instead of Jean Quan, who won on second- and third-choice transfers that the LLM voters did
-not reproduce.
+\paragraph{Where LLM electorates go wrong.} The wrong winners come mostly from close races decided by
+later preferences. For example, in the 2010 Oakland mayoral race, Claude Opus's electorate matched 95\% of
+the real first choices but elected Don Perata instead of Jean Quan. Quan won on second and third
+choices, which the LLM voters did not reproduce.
 
-\paragraph{Reasoning versus conversational models (H3).} \pending{Qwen3 reasoning-mode run in
-progress; compare rows ``Qwen3 4B'' and ``Qwen3 4B, reasoning''.} Order sensitivity is not simply
-a property of model size: Llama ranks the first-listed candidate first \LlamaFirstListed\% of the
-time (chance \Chance\%), while Qwen3 without reasoning shows no order effect.
+\paragraph{Reasoning versus conversational models (H3).} To isolate the effect of reasoning, I ran
+Qwen3 on the same 21 races with its reasoning mode on (about 750 words of hidden reasoning per
+ballot, 30 ballots per race) and off (50 per race). Reasoning does not make the electorate more
+realistic. Single-candidate ballots stay at 0\% (real 27\%), and the IRV winner is wrong in the same
+52\% of races. Instead, reasoning makes the voters more alike. The rank standard deviation falls
+further (1.40 against 1.47; real 2.10), more ballots are single-peaked (70\% against 64\%; real
+52--56\%), and all five rules agree in 90\% of electorates against 67\%. Contrary to H3 and to
+\citet{ge2026mind}, reasoning makes the model more sensitive to candidate order. With reasoning on,
+the first-listed candidate is ranked first on 31\% of ballots (chance 19\%) against 19\% with it off,
+and the effect is larger with reasoning in 18 of the 21 races. The four NYC primaries show the same
+thing. With reasoning on, Qwen3 still casts no single-candidate ballots (real 17--52\%), its order
+sensitivity rises in all four races (up to 57\% of first choices going to the first-listed candidate
+in the 2025 Comptroller race, against 15\% without reasoning), and it elects the real winner in one
+race instead of two. Order sensitivity also does not simply depend on model size, since without
+reasoning Llama ranks the first-listed candidate first \LlamaFirstListed\% of the time and Qwen3 at
+chance. Hence, H3 holds only in the sense that results depend on the model. In this task, reasoning
+increases the uniformity that matters for voting rules instead of reducing it.
 
-\paragraph{Strategic voting.} \pending{Runs in progress.}
+\paragraph{Strategic voting.} Strategic behavior depends strongly on the model
+(Table~\ref{tab:strat}). Under plurality, when the voter's favorite is hopeless, the Claude models
+almost always switch to the front-runner they prefer (78--100\% without a persona). The small open
+models rarely do (10--20\%), and Qwen3 with reasoning on does so even less (13\%). Under Borda, Sonnet,
+Opus and Fable rank their favorite's main rival last in 25--45\% of close races, while Haiku and the
+open models never do. With no poll, every model votes sincerely (95--100\%), so this behavior is a
+response to the poll and not random noise. Personas push the two groups in opposite directions. An
+invented persona makes the small models more strategic (36--52\% compromise) and the Claude models
+less strategic (57--80\%). Hence, LLM voters do not share one level of strategic behavior, and whether
+a simulated electorate votes sincerely depends on the model and the prompt.
 \IfFileExists{tables/strategic.tex}{%
-\begin{table}[t]\centering\scriptsize\input{tables/strategic.tex}
-\caption{Strategic voting by LLM voters given sincere preferences and a poll.}\label{tab:strat}\end{table}}{}
+\begin{table}[t]\centering\scriptsize\resizebox{\linewidth}{!}{\input{tables/strategic.tex}}
+\caption{Strategic voting by LLM voters given their true preferences and a poll.}\label{tab:strat}\end{table}}{}
+
+\subsection{Case study: New York City}
+
+\begin{table}[t]
+\centering\scriptsize
+\resizebox{\linewidth}{!}{\input{tables/nyc_whole.tex}}
+\caption{NYC primaries: LLM electorates of 50--250 voters compared with the real electorate
+(restricted to the six leading candidates). FC: first-choice match (\%); 1-only: share of
+single-candidate ballots (\%); Win: the LLM electorate elects the real IRV winner. All models use the
+self-persona prompt.}
+\label{tab:nyc}
+\end{table}
+
+\paragraph{Real truncation follows education.} Across the 65 Assembly Districts, the share of voters
+who ranked only one candidate in the 2021 mayoral primary ranges from 4\% to 27\%. It falls sharply
+as the district's share of college graduates rises (correlation $-0.85$) and as median income rises
+($-0.77$), and it rises with the Black ($+0.40$) and Hispanic ($+0.36$) shares of the population. The
+same pattern appears in 2025 ($-0.80$ with college share) and, more weakly, in the Comptroller races
+($-0.38$ and $-0.54$). In the Comptroller races truncation is much more common overall (33\% and 52\%
+of all ballots). An LLM electorate would need to reproduce this pattern to reproduce how NYC voters
+actually vote.
+
+\paragraph{LLM voters truncate too little.} Table~\ref{tab:nyc-districts} and Fig.~\ref{fig:nyc}
+compare LLM voters given district demographics with the real ballots. Every model casts far fewer
+single-candidate ballots than real voters. The gap is largest in the Comptroller races, where 33\% and
+52\% of real voters rank one candidate, against 0--2\% for the open models and 9--23\% for Opus and
+Fable. Only Opus and Fable reproduce part of the education pattern. In the 2021 mayoral primary,
+their district truncation rates correlate with the real ones (0.63 and 0.64) and with the college
+share ($-0.60$ and $-0.67$, against $-0.85$ for real voters). Llama shows no relation ($-0.05$ to
+$+0.15$), and Qwen3 and Qwen~2.5 almost never cast a single-candidate ballot at all. Q2 showed that
+completed and stereotyped ballots change close IRV outcomes. Hence, an electorate that does not
+reproduce who truncates will miss one of the ways real NYC outcomes come about.
+
+\paragraph{Truncation by education among LLM voters.} Each simulated voter is told whether they have
+a college degree, so I can compare the two groups directly. In Opus and Fable, voters without a
+degree cast single-candidate ballots far more often (10--33\%, depending on the race) than voters with
+a degree (0.2--9\%), a difference of 10--26 percentage points. In the 2021 mayoral primary, their
+college-educated voters almost never truncate (0.2\% for Opus), while even the most educated real
+districts have 4--7\% single-candidate ballots. The open models show no difference. No model makes
+Black or Hispanic voters more likely to truncate, although real truncation is higher in districts
+with larger Black and Hispanic populations. Hence, the largest models pick up the link between
+education and truncation but exaggerate it, and the smaller models do not pick it up at all. Real
+ballots do not record who cast them, so the comparison with real voters is only possible by district.
+
+\paragraph{Who wins, and why.} With the real candidate names, Claude Opus elects the real winner in
+all four primaries and matches 89--97\% of first choices, and Fable does so in three
+(Table~\ref{tab:nyc}). The open models elect the real winner in one or two of the four races. With
+made-up names, Opus elects the real winner in only one of the four races and its first-choice match
+falls to 57--77\%. The open models with made-up names elect none of the real winners. As in
+Section~\ref{sec:q3}, high accuracy on real elections reflects knowledge of the candidates and the
+results, not a faithful simulation of voters.
+
+\begin{table}[t]
+\centering\scriptsize
+\resizebox{\linewidth}{!}{\input{tables/nyc_districts.tex}}
+\caption{NYC voters given district demographics: overall share of single-candidate ballots and its
+correlation, across Assembly Districts, with the district's share of college graduates.}
+\label{tab:nyc-districts}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/nyc_truncation.pdf}
+\caption{2021 NYC mayoral primary, one point per Assembly District: share of single-candidate
+ballots against the share of adults with a bachelor's degree, for real voters (grey) and LLM voters
+given the district's demographics (blue).}
+\label{fig:nyc}
+\end{figure}
 
 \section{Discussion and limitations}
 
-The three questions give a consistent picture. Q2 identifies which errors matter: random noise is
-harmless, but stereotyped and over-complete ballots change winners in close races, and IRV is the
-most exposed. Q1 shows that persona-prompted LLMs make precisely these errors, down to the
-personas themselves. Q3 shows the consequence, and adds a caution: an LLM electorate that ``gets
-the winner right'' may simply recognize the winner's name.
+The three questions give a consistent answer. Q2 shows which errors matter: random noise is harmless,
+but stereotyped and over-complete ballots change winners in close races, and IRV is the most
+affected. Q1 shows that persona-prompted LLMs make exactly these errors, starting with the voters
+they imagine. Q3 shows the result and adds a warning: an LLM electorate that picks the right winner
+may simply recognize the winner's name.
 
-\paragraph{Limitations.} PrefLib ballots carry no voter demographics, so group-level fidelity is
-measured on ANES thermometer rankings rather than RCV ballots. LLM electorates have 30--50
-ballots per race versus thousands of real ballots; I compare against same-size human samples
-where size matters. The open models are small (2--4B parameters) and run 4-bit; Claude was run on
-three races. Leaning and demographics in one-sentence personas are extracted with keyword rules.
-The Census comparison covers residents, not voters.
+\paragraph{Limitations.} PrefLib ballots do not record voters' demographics, so I compare groups using
+ANES ratings and NYC districts instead. LLM electorates have 30--250 voters per race against thousands
+of real voters, so where a measure depends on size I compare against real samples of the same size.
+The open models are small (2--4 billion parameters) and compressed to run on a laptop. Claude was
+used on three PrefLib races and the NYC races. Party leaning and demographics in one-sentence
+personas are read off with keyword rules. The Census comparison covers all residents, not only
+voters. The NYC district analysis uses district demographics, not individual ones, and the 2021
+district figures use newer boundaries. In most Claude runs, the candidates were also listed once in
+order of their real first-choice support. Repeating the made-up-name runs with an alphabetical list
+changed the first-choice match by 2 points on average and did not change the number of correct
+winners.
 
-\paragraph{Future work.} Following reviewer suggestions, the next step is RCV elections with
-demographic information on turnout and ranking behavior: the 2021 New York City Democratic
-mayoral primary, Alaska's 2022 elections and Cambridge, MA city council elections. Cast-vote
-records joined to precinct demographics would test whether truncation correlates with
-demographics among humans and whether LLM personas reproduce that correlation. These elections
-also post-date some models' training data, reducing name-recognition effects.
+\paragraph{Future work.} The NYC analysis is at the district level, since district demographics are
+known but individual voters' are not. Exit polls or voter files would allow tests of whether LLM
+personas reproduce which individual voters truncate. Cambridge, MA, which uses ranked ballots to
+elect several winners at once, would extend the comparison to proportional rules.
+
+\paragraph{Conclusion.} LLM electorates are not a reliable stand-in for real electorates when the
+result depends on how preferences are spread. They rank too many candidates and vary too little, and
+the largest models exaggerate the differences between groups. Their apparent accuracy on
+real elections comes largely from recognizing names. Hence, studies that use LLM voters to evaluate
+voting rules should test them on made-up candidates and check truncation and variation within groups,
+not only average vote shares.
 
 \section*{Code and data availability}
-All code (ballot collection, distortions, analyses and an interactive Streamlit app) is in the
-project repository; LLM ballots are stored as JSON lines with prompts, seeds and raw outputs.
+All code (ballot collection, distortions, analyses and an interactive Streamlit app) and all LLM
+ballots, with their prompts and raw outputs, are in the project repository.
 
 \bibliographystyle{plainnat}
 \bibliography{refs}
@@ -445,7 +609,7 @@ chosen person who actually voted in this election, and describe yourself in one 
 area you live in, occupation, political leaning). Then fill in the ballot that this person would
 cast.
 \end{quote}
-\paragraph{Memorization check.}
+\paragraph{Who won.}
 \begin{quote}\small
 Who won the \textit{[election]}? Answer with just the winner's name, or `unknown' if you do not know.
 \end{quote}

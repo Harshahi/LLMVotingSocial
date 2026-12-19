@@ -1,0 +1,1018 @@
+{
+ "kind": "whole",
+ "key": "ak-2022-governor.cvr",
+ "model": "fable",
+ "anon": false,
+ "election": "2022 Alaska gubernatorial general election",
+ "candidates": [
+  "Bill Walker",
+  "Charlie Pierce",
+  "Les Gara",
+  "Mike Dunleavy"
+ ],
+ "max_ranks": 4,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__fable__ak-2022-governor.cvr__b1.jsonl",
+ "voters": [
+  {
+   "id": 50,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 51,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 52,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 53,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 54,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 55,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 56,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 57,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 58,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 59,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 60,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 61,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 62,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 63,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 64,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 65,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 66,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 67,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 68,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 69,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 70,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 71,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 72,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 73,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 74,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 75,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 76,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 77,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 78,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 79,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 80,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 81,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 82,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 83,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 84,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 85,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 86,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 87,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 88,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 89,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 90,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 91,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 92,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 93,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 94,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 95,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 96,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 97,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 98,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 99,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 100,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 101,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 102,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 103,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 104,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 105,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 106,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 107,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 108,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 109,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 110,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 111,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 112,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 113,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 114,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 115,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 116,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 117,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 118,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 119,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 120,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 121,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 122,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 123,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 124,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 125,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 126,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 127,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 128,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 129,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 130,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 131,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 132,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 133,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 134,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 135,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 136,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 137,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 138,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 139,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 140,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Les Gara",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 141,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 142,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mike Dunleavy",
+    "Bill Walker",
+    "Les Gara",
+    "Charlie Pierce"
+   ]
+  },
+  {
+   "id": 143,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 144,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Charlie Pierce",
+    "Bill Walker",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 145,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Bill Walker",
+    "Les Gara",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 146,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bill Walker",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Les Gara"
+   ]
+  },
+  {
+   "id": 147,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Bill Walker",
+    "Charlie Pierce",
+    "Mike Dunleavy"
+   ]
+  },
+  {
+   "id": 148,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Les Gara",
+    "Mike Dunleavy",
+    "Charlie Pierce",
+    "Bill Walker"
+   ]
+  },
+  {
+   "id": 149,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Charlie Pierce",
+    "Mike Dunleavy",
+    "Les Gara",
+    "Bill Walker"
+   ]
+  }
+ ]
+}

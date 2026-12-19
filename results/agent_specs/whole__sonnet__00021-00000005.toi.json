@@ -1,0 +1,1220 @@
+{
+ "kind": "whole",
+ "key": "00021-00000005.toi",
+ "model": "sonnet",
+ "anon": false,
+ "election": "2008 San Francisco Board of Supervisors - District 9",
+ "candidates": [
+  "David Campos",
+  "Eric Quezada",
+  "Eric Storey",
+  "Eva Royale",
+  "Mark Sanchez",
+  "Tom Valtin"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__sonnet__00021-00000005.toi.jsonl",
+ "voters": [
+  {
+   "id": 0,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "David Campos",
+    "Eva Royale",
+    "Eric Quezada",
+    "Tom Valtin",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 1,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "David Campos",
+    "Eric Quezada",
+    "Eva Royale",
+    "Tom Valtin",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 2,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "David Campos",
+    "Eric Quezada",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 3,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eric Quezada",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 4,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "David Campos",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 5,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Quezada",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 6,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Tom Valtin",
+    "Eric Quezada",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 7,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eric Storey",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 8,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "David Campos",
+    "Eric Storey",
+    "Eva Royale",
+    "Mark Sanchez",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 9,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eric Quezada",
+    "David Campos",
+    "Eva Royale",
+    "Tom Valtin",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 10,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "David Campos",
+    "Eva Royale",
+    "Tom Valtin",
+    "Eric Storey",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 11,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "Tom Valtin",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Eric Storey",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 12,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "Tom Valtin",
+    "Eric Storey",
+    "Mark Sanchez",
+    "David Campos",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 13,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Eric Quezada",
+    "Tom Valtin",
+    "Mark Sanchez",
+    "David Campos",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 14,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eric Quezada",
+    "Tom Valtin",
+    "David Campos",
+    "Eva Royale",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 15,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "Eva Royale",
+    "Tom Valtin",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 16,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eva Royale",
+    "David Campos",
+    "Eric Quezada",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 17,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "David Campos",
+    "Tom Valtin",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 18,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Quezada",
+    "Eric Storey",
+    "Tom Valtin",
+    "Eva Royale",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 19,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Tom Valtin",
+    "Eva Royale",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 20,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "David Campos",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 21,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "Eva Royale",
+    "David Campos",
+    "Eric Storey",
+    "Tom Valtin",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 22,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Tom Valtin",
+    "Eric Quezada",
+    "Eric Storey",
+    "Mark Sanchez",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 23,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eva Royale",
+    "Eric Quezada",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 24,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "Tom Valtin",
+    "David Campos",
+    "Mark Sanchez",
+    "Eric Storey",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 25,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Eric Storey",
+    "Mark Sanchez",
+    "David Campos",
+    "Eric Quezada",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 26,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Quezada",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 27,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Quezada",
+    "Tom Valtin",
+    "Mark Sanchez",
+    "Eric Storey",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 28,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Eric Quezada",
+    "Tom Valtin",
+    "David Campos",
+    "Mark Sanchez",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 29,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eric Storey",
+    "Tom Valtin",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 30,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "David Campos",
+    "Eric Storey",
+    "Eric Quezada",
+    "Tom Valtin",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 31,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Eric Quezada",
+    "David Campos",
+    "Eric Storey",
+    "Tom Valtin",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 32,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Mark Sanchez",
+    "Eric Storey",
+    "Eva Royale",
+    "David Campos",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 33,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "Eric Storey",
+    "Tom Valtin",
+    "Eric Quezada",
+    "Eva Royale",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 34,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eva Royale",
+    "Eric Quezada",
+    "Tom Valtin",
+    "David Campos",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 35,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eva Royale",
+    "David Campos",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 36,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eric Storey",
+    "Eva Royale",
+    "David Campos",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 37,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Mark Sanchez",
+    "Eva Royale",
+    "David Campos",
+    "Eric Quezada",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 38,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "Tom Valtin",
+    "Eric Storey",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 39,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "Mark Sanchez",
+    "David Campos",
+    "Eva Royale",
+    "Eric Storey",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 40,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eva Royale",
+    "Eric Storey",
+    "Eric Quezada",
+    "Tom Valtin",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 41,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eva Royale",
+    "Eric Quezada",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 42,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eva Royale",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 43,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eva Royale",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "Tom Valtin",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 44,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eva Royale",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 45,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "David Campos",
+    "Eva Royale",
+    "Eric Storey",
+    "Eric Quezada",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 46,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "David Campos",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 47,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "David Campos",
+    "Tom Valtin",
+    "Mark Sanchez",
+    "Eric Storey",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 48,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "David Campos",
+    "Eric Storey",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 49,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Eric Storey",
+    "Eva Royale",
+    "Mark Sanchez",
+    "David Campos",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 50,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Eric Quezada",
+    "Eric Storey",
+    "Eva Royale",
+    "Mark Sanchez",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 51,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eva Royale",
+    "Eric Quezada",
+    "David Campos",
+    "Mark Sanchez",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 52,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "Eric Storey",
+    "Eva Royale",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 53,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eva Royale",
+    "David Campos",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 54,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "David Campos",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 55,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Eric Storey",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 56,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Eric Storey",
+    "Eva Royale",
+    "David Campos",
+    "Mark Sanchez",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 57,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "David Campos",
+    "Tom Valtin",
+    "Eric Quezada",
+    "Eric Storey",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 58,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eva Royale",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 59,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Quezada",
+    "Eva Royale",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 60,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "David Campos",
+    "Tom Valtin",
+    "Eva Royale",
+    "Mark Sanchez",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 61,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "Eric Storey",
+    "Eva Royale",
+    "Eric Quezada",
+    "David Campos",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 62,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eva Royale",
+    "Tom Valtin",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 63,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Eric Quezada",
+    "Eva Royale",
+    "Eric Storey",
+    "David Campos",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 64,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Tom Valtin",
+    "Eva Royale",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 65,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eric Quezada",
+    "Eva Royale",
+    "David Campos",
+    "Tom Valtin",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 66,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eva Royale",
+    "Eric Quezada",
+    "David Campos",
+    "Tom Valtin",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 67,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eva Royale",
+    "Tom Valtin",
+    "Mark Sanchez",
+    "David Campos",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 68,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Tom Valtin",
+    "David Campos",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 69,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Storey",
+    "Tom Valtin",
+    "Eva Royale",
+    "Eric Quezada",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 70,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Mark Sanchez",
+    "Eric Storey",
+    "Tom Valtin",
+    "Eric Quezada",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 71,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Eva Royale",
+    "Mark Sanchez",
+    "Eric Quezada",
+    "David Campos",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 72,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Tom Valtin",
+    "Eric Quezada",
+    "Eva Royale",
+    "David Campos",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 73,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "Tom Valtin",
+    "Eric Storey",
+    "Eva Royale",
+    "Mark Sanchez",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 74,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "Eva Royale",
+    "Eric Quezada",
+    "Eric Storey",
+    "Tom Valtin",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 75,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Eric Storey",
+    "David Campos",
+    "Eric Quezada",
+    "Eva Royale",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 76,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Eric Storey",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "David Campos",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 77,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Eric Storey",
+    "Mark Sanchez",
+    "David Campos",
+    "Eric Quezada",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 78,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "David Campos",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 79,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Mark Sanchez",
+    "Eric Storey",
+    "Eric Quezada",
+    "Tom Valtin",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 80,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eric Storey",
+    "Eva Royale",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 81,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Quezada",
+    "David Campos",
+    "Tom Valtin",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 82,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "David Campos",
+    "Tom Valtin",
+    "Eric Quezada",
+    "Eva Royale",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 83,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "Eva Royale",
+    "Eric Quezada",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 84,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Storey",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 85,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Eric Quezada",
+    "Eric Storey",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 86,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Tom Valtin",
+    "David Campos",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 87,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Tom Valtin",
+    "Eric Quezada",
+    "Eric Storey",
+    "David Campos",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 88,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "Mark Sanchez",
+    "David Campos",
+    "Eric Quezada",
+    "Tom Valtin",
+    "Eva Royale"
+   ]
+  },
+  {
+   "id": 89,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Storey",
+    "Eric Quezada",
+    "Eva Royale",
+    "Tom Valtin",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 90,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Storey",
+    "David Campos",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 91,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Quezada",
+    "Tom Valtin",
+    "Eric Storey",
+    "Eva Royale",
+    "Mark Sanchez"
+   ]
+  },
+  {
+   "id": 92,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Mark Sanchez",
+    "Tom Valtin",
+    "David Campos",
+    "Eric Storey",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 93,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eva Royale",
+    "Eric Quezada",
+    "Eric Storey",
+    "Mark Sanchez",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 94,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Eric Storey",
+    "Eva Royale",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 95,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Valtin",
+    "Eric Storey",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eva Royale",
+    "David Campos"
+   ]
+  },
+  {
+   "id": 96,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "Eric Storey",
+    "Tom Valtin",
+    "Eva Royale",
+    "David Campos",
+    "Eric Quezada"
+   ]
+  },
+  {
+   "id": 97,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Campos",
+    "Tom Valtin",
+    "Eric Quezada",
+    "Mark Sanchez",
+    "Eva Royale",
+    "Eric Storey"
+   ]
+  },
+  {
+   "id": 98,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eva Royale",
+    "Eric Storey",
+    "Mark Sanchez",
+    "David Campos",
+    "Eric Quezada",
+    "Tom Valtin"
+   ]
+  },
+  {
+   "id": 99,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mark Sanchez",
+    "Eric Quezada",
+    "Eric Storey",
+    "David Campos",
+    "Tom Valtin",
+    "Eva Royale"
+   ]
+  }
+ ]
+}

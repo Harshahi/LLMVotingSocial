@@ -21,3 +21,7 @@ scripts/*.txt.done
 
 # Course feedback (private)
 annotated-Project Proposal*.pdf
+
+# Bulky intermediate agent files and personal course PDFs
+results/agent_out/
+CS370___Paper.pdf

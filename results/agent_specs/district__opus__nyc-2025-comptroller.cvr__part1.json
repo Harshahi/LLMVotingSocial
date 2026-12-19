@@ -1,0 +1,1317 @@
+{
+ "kind": "district",
+ "key": "nyc-2025-comptroller.cvr",
+ "model": "opus",
+ "election": "2025 New York City Democratic Primary for Comptroller",
+ "candidates": [
+  "Ismael Malave Perez",
+  "Justin Brannan",
+  "Kevin S. Parker",
+  "Mark D. Levine"
+ ],
+ "max_ranks": 4,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/district__opus__nyc-2025-comptroller.cvr__part1.jsonl",
+ "voters": [
+  {
+   "id": "44-4",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "44-5",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 44 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "45-0",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "45-1",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "45-2",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "45-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "45-4",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "45-5",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 45 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "46-0",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "46-1",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "46-2",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "46-3",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "46-4",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "46-5",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 46 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "47-0",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "47-1",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "47-2",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "47-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "47-4",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "47-5",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 47 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "48-0",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "48-1",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "48-2",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "48-3",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "48-4",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "48-5",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 48 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "49-0",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "49-1",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "49-2",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "49-3",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "49-4",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "49-5",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 49 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "50-0",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "50-1",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "50-2",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "50-3",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "50-4",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "50-5",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 50 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "51-0",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "51-1",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "51-2",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "51-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "51-4",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "51-5",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 51 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "52-0",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "52-1",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "52-2",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "52-3",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "52-4",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "52-5",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 52 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "53-0",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "53-1",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "53-2",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "53-3",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "53-4",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "53-5",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 53 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "54-0",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "54-1",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "54-2",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "54-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "54-4",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "54-5",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 54 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "55-0",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "55-1",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "55-2",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "55-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "55-4",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "55-5",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 55 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "56-0",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 56 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "56-1",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 56 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "56-2",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 56 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "56-3",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 56 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "56-4",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 56 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "56-5",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 56 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "57-0",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 57 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "57-1",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 57 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "57-2",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 57 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "57-3",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 57 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "57-4",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 57 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "57-5",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 57 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "58-0",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 58 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "58-1",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 58 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "58-2",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 58 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "58-3",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 58 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "58-4",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 58 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "58-5",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 58 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "59-0",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 59 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "59-1",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 59 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "59-2",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 59 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "59-3",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 59 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "59-4",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 59 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "59-5",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 59 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "60-0",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 60 in Brooklyn.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "60-1",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 60 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "60-2",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 60 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "60-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 60 in Brooklyn.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "60-4",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 60 in Brooklyn.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "60-5",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 60 in Brooklyn.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "61-0",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 61 in Staten Island.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "61-1",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 61 in Staten Island.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "61-2",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 61 in Staten Island.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "61-3",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 61 in Staten Island.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "61-4",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 61 in Staten Island.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "61-5",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 61 in Staten Island.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "62-0",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 62 in Staten Island.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "62-1",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 62 in Staten Island.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "62-2",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 62 in Staten Island.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "62-3",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 62 in Staten Island.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "62-4",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 62 in Staten Island.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "62-5",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 62 in Staten Island.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "63-0",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 63 in Staten Island.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "63-1",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 63 in Staten Island.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "63-2",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 63 in Staten Island.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "63-3",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 63 in Staten Island.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "63-4",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 63 in Staten Island.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "63-5",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 63 in Staten Island.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "64-0",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 64 in Staten Island.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "64-1",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 64 in Staten Island.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "64-2",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 64 in Staten Island.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "64-3",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 64 in Staten Island.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "64-4",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 64 in Staten Island.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "64-5",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 64 in Staten Island.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "65-0",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 65 in Manhattan.",
+   "candidate_order": [
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "65-1",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 65 in Manhattan.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "65-2",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 65 in Manhattan.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine"
+   ]
+  },
+  {
+   "id": "65-3",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 65 in Manhattan.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "65-4",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 65 in Manhattan.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Justin Brannan",
+    "Kevin S. Parker"
+   ]
+  },
+  {
+   "id": "65-5",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 65 in Manhattan.",
+   "candidate_order": [
+    "Justin Brannan",
+    "Kevin S. Parker",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  },
+  {
+   "id": "66-0",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Ismael Malave Perez",
+    "Mark D. Levine",
+    "Kevin S. Parker",
+    "Justin Brannan"
+   ]
+  },
+  {
+   "id": "66-1",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Kevin S. Parker",
+    "Justin Brannan",
+    "Mark D. Levine",
+    "Ismael Malave Perez"
+   ]
+  }
+ ]
+}

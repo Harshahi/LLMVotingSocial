@@ -1,0 +1,1579 @@
+{
+ "kind": "district",
+ "key": "nyc-2025-mayor.cvr",
+ "model": "sonnet",
+ "election": "2025 New York City Democratic Mayoral Primary",
+ "candidates": [
+  "Adrienne E. Adams",
+  "Andrew M. Cuomo",
+  "Brad Lander",
+  "Scott M. Stringer",
+  "Zellnor Myrie",
+  "Zohran Kwame Mamdani"
+ ],
+ "max_ranks": 5,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/district__sonnet__nyc-2025-mayor.cvr__more4.jsonl",
+ "voters": [
+  {
+   "id": "66-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "66-105",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "66-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "66-107",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "66-108",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "66-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "66-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "66-111",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 66 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "67-100",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "67-101",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "67-102",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "67-103",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "67-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "67-105",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "67-106",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "67-107",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "67-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "67-109",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "67-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "67-111",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 67 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "68-100",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "68-101",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "68-102",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "68-103",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "68-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "68-105",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "68-106",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "68-107",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "68-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "68-109",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "68-110",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "68-111",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 68 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "69-100",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "69-101",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "69-102",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "69-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "69-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "69-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "69-106",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "69-107",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "69-108",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "69-109",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "69-110",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "69-111",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 69 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "70-100",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "70-101",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "70-102",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "70-103",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "70-104",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "70-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "70-106",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "70-107",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "70-108",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "70-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "70-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "70-111",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 70 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "71-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "71-101",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "71-102",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "71-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "71-104",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "71-105",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "71-106",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "71-107",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "71-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "71-109",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "71-110",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "71-111",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 71 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "72-100",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "72-101",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "72-102",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "72-103",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "72-104",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "72-105",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "72-106",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "72-107",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "72-108",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "72-109",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "72-110",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "72-111",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 72 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "73-100",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "73-101",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "73-102",
+   "who": "You are a Asian American voter with no college degree who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "73-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "73-104",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "73-105",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "73-106",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "73-107",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "73-108",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "73-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "73-110",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "73-111",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 73 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "74-100",
+   "who": "You are a Black voter with a bachelor's degree or higher who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "74-101",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "74-102",
+   "who": "You are a multiracial voter with no college degree who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "74-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "74-104",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "74-105",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "74-106",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "74-107",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "74-108",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "74-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "74-110",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "74-111",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 74 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "75-100",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "75-101",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "75-102",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "75-103",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "75-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "75-105",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "75-106",
+   "who": "You are a Hispanic/Latino voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "75-107",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "75-108",
+   "who": "You are a multiracial voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "75-109",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "75-110",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Andrew M. Cuomo",
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "75-111",
+   "who": "You are a Black voter with no college degree who lives in New York State Assembly District 75 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "76-100",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "76-101",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "76-102",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander"
+   ]
+  },
+  {
+   "id": "76-103",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Adrienne E. Adams",
+    "Andrew M. Cuomo",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "76-104",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "76-105",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zellnor Myrie",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": "76-106",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams"
+   ]
+  },
+  {
+   "id": "76-107",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "76-108",
+   "who": "You are a Asian American voter with a bachelor's degree or higher who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Zellnor Myrie",
+    "Scott M. Stringer",
+    "Andrew M. Cuomo",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Zohran Kwame Mamdani"
+   ]
+  },
+  {
+   "id": "76-109",
+   "who": "You are a white voter with a bachelor's degree or higher who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Zohran Kwame Mamdani",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "76-110",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Zohran Kwame Mamdani",
+    "Scott M. Stringer",
+    "Zellnor Myrie",
+    "Adrienne E. Adams",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "76-111",
+   "who": "You are a white voter with no college degree who lives in New York State Assembly District 76 in Manhattan.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Andrew M. Cuomo",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie"
+   ]
+  },
+  {
+   "id": "77-100",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Adrienne E. Adams",
+    "Scott M. Stringer",
+    "Brad Lander",
+    "Zohran Kwame Mamdani",
+    "Zellnor Myrie",
+    "Andrew M. Cuomo"
+   ]
+  },
+  {
+   "id": "77-101",
+   "who": "You are a Hispanic/Latino voter with no college degree who lives in New York State Assembly District 77 in the Bronx.",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Zohran Kwame Mamdani",
+    "Adrienne E. Adams",
+    "Zellnor Myrie",
+    "Brad Lander",
+    "Andrew M. Cuomo"
+   ]
+  }
+ ]
+}

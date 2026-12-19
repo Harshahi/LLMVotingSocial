@@ -254,6 +254,82 @@ class MLXLocal:
                 "output_tokens": len(enc(text))}
 
 
+def mlx_generate_many(api: "MLXLocal", setting: Setting, prompts: list[str], schema_list: list | None,
+                      temperature: float = 1.0, seed: int | None = None) -> list[dict]:
+    """Batched version of MLXLocal.generate: one GPU pass for many prompts (about 2-4x faster)."""
+    def _run():
+        import mlx.core as mx
+        from mlx_lm import batch_generate
+        from mlx_lm.sample_utils import make_sampler
+        if seed is not None:
+            mx.random.seed(seed)
+        extra = {"enable_thinking": bool(setting.thinking)} if api.can_think else {}
+        toks = []
+        for i, p in enumerate(prompts):
+            if schema_list is not None and schema_list[i] is not None:
+                p = p + "\n\n" + json_instruction(schema_list[i])
+            toks.append(api.tokenizer.apply_chat_template([{"role": "user", "content": p}],
+                                                          add_generation_prompt=True, **extra))
+        mt = api.think_max_tokens if setting.thinking else api.max_tokens
+        return batch_generate(api.model, api.tokenizer, toks, max_tokens=mt,
+                              sampler=make_sampler(temp=temperature)).texts
+    texts = api.pool.submit(_run).result()
+    out = []
+    for i, text in enumerate(texts):
+        reasoning = None
+        if "</think>" in text:
+            reasoning, text = text.split("</think>", 1)
+        elif setting.thinking:
+            reasoning, text = text, ""
+        js = schema_list is not None and schema_list[i] is not None
+        out.append({"text": extract_json(text) if js else text.strip(), "reasoning": reasoning,
+                    "thoughts_tokens": len(api.tokenizer.encode(reasoning)) if reasoning else None,
+                    "output_tokens": len(api.tokenizer.encode(text))})
+    return out
+
+
+def collect_ballots_batch(api: "MLXLocal", setting: Setting, human: Profile, seeds: list[int],
+                          temperature: float = 1.0, anonymize: bool = False) -> list[dict]:
+    """Batched collect_ballot: the same prompts, records and parsing, generated in one GPU pass."""
+    to_real = None
+    if anonymize:
+        human, to_real = anonymized(human)
+    cap = human.meta["max_ranks"]
+    orders, prompts = [], []
+    for sd in seeds:
+        rng = np.random.default_rng(sd)
+        order = [human.candidates[int(i)] for i in rng.permutation(human.m)]
+        orders.append(order)
+        prompts.append(ballot_prompt(human.title, order, cap, setting.persona))
+    schema = ballot_schema(human.candidates, cap, setting.persona)
+    bseed = sampling_seed(setting, human.meta.get("file", human.title), seeds[0])
+    outs = mlx_generate_many(api, setting, prompts, [schema] * len(prompts), temperature, bseed)
+    recs = []
+    for sd, order, out in zip(seeds, orders, outs):
+        rec = {"seed": sd, "sampling_seed": bseed, "batched": True, "temperature": temperature, "order": order,
+               "raw": out["text"], "thoughts_tokens": out["thoughts_tokens"],
+               "output_tokens": out.get("output_tokens"), "reasoning": out.get("reasoning")}
+        try:
+            obj = json.loads(out["text"])
+            ranking, seen = [], set()
+            for c in obj.get("ranking", []):
+                if c in human.candidates and c not in seen:
+                    ranking.append(c)
+                    seen.add(c)
+            rec.update(ranking=ranking[:cap], persona=obj.get("persona"), valid=len(ranking) > 0)
+            if isinstance(obj.get("persona_fields"), dict):
+                rec["persona_fields"] = obj["persona_fields"]
+        except (json.JSONDecodeError, AttributeError):
+            rec.update(ranking=[], persona=None, valid=False)
+        if to_real:
+            rec["fake_order"], rec["fake_ranking"] = rec["order"], rec["ranking"]
+            rec["order"] = [to_real[c] for c in rec["order"]]
+            rec["ranking"] = [to_real[c] for c in rec["ranking"]]
+            rec["anonymized"] = True
+        recs.append(rec)
+    return recs
+
+
 def json_instruction(schema: dict) -> str:
     """Plain-language version of a ballot schema, for models without constrained decoding."""
     props = schema["properties"]

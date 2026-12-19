@@ -1,0 +1,1220 @@
+{
+ "kind": "whole",
+ "key": "00021-00000006.toi",
+ "model": "haiku",
+ "anon": false,
+ "election": "2010 San Francisco Board of Supervisors - District 10",
+ "candidates": [
+  "Lynette Sweet",
+  "Malia Cohen",
+  "Marlene Tran",
+  "Steve Moss",
+  "Teresa Duque",
+  "Tony Kelly"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__haiku__00021-00000006.toi.jsonl",
+ "voters": [
+  {
+   "id": 0,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Malia Cohen",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 1,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Malia Cohen",
+    "Marlene Tran",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 2,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Steve Moss",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 3,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Marlene Tran",
+    "Steve Moss",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 4,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Marlene Tran",
+    "Steve Moss",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 5,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Steve Moss",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 6,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Teresa Duque",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Tony Kelly",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 7,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Teresa Duque",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Steve Moss",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 8,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Marlene Tran",
+    "Tony Kelly",
+    "Teresa Duque",
+    "Malia Cohen",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 9,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 10,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 11,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Marlene Tran",
+    "Steve Moss",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 12,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Steve Moss",
+    "Marlene Tran",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 13,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Teresa Duque",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 14,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Teresa Duque",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Steve Moss",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 15,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 16,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Steve Moss",
+    "Teresa Duque",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 17,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Steve Moss",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Tony Kelly",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 18,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 19,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Steve Moss",
+    "Tony Kelly",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 20,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Teresa Duque",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Malia Cohen",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 21,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Steve Moss",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 22,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Steve Moss",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 23,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 24,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 25,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Steve Moss",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 26,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Teresa Duque",
+    "Steve Moss",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 27,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Malia Cohen",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Tony Kelly",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 28,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Malia Cohen",
+    "Steve Moss",
+    "Teresa Duque",
+    "Lynette Sweet",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 29,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 30,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Tony Kelly",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 31,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Steve Moss",
+    "Marlene Tran",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 32,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Steve Moss",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 33,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Teresa Duque",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Tony Kelly",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 34,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 35,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Tony Kelly",
+    "Teresa Duque",
+    "Malia Cohen",
+    "Steve Moss",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 36,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 37,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 38,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 39,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Steve Moss",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 40,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Tony Kelly",
+    "Steve Moss",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 41,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 42,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Marlene Tran",
+    "Steve Moss",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 43,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Marlene Tran",
+    "Steve Moss",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 44,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Tony Kelly",
+    "Teresa Duque",
+    "Steve Moss",
+    "Lynette Sweet",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 45,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Steve Moss",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 46,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Steve Moss",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 47,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Malia Cohen",
+    "Marlene Tran",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 48,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Marlene Tran",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 49,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Malia Cohen",
+    "Steve Moss",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 50,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Marlene Tran",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 51,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Steve Moss",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 52,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Steve Moss",
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 53,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Tony Kelly",
+    "Steve Moss",
+    "Malia Cohen",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 54,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 55,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Marlene Tran",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 56,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Steve Moss",
+    "Marlene Tran",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 57,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 58,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 59,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Tony Kelly",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 60,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Tony Kelly",
+    "Steve Moss",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 61,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Steve Moss",
+    "Tony Kelly",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 62,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Tony Kelly",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 63,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Tony Kelly",
+    "Steve Moss",
+    "Teresa Duque",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 64,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Marlene Tran",
+    "Tony Kelly",
+    "Steve Moss",
+    "Malia Cohen",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 65,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 66,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Steve Moss",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 67,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Teresa Duque",
+    "Steve Moss",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 68,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Steve Moss",
+    "Malia Cohen",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 69,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Malia Cohen",
+    "Marlene Tran",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 70,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Steve Moss",
+    "Marlene Tran",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 71,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Steve Moss",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 72,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 73,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Steve Moss",
+    "Teresa Duque",
+    "Marlene Tran"
+   ]
+  },
+  {
+   "id": 74,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 75,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 76,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 77,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Steve Moss",
+    "Lynette Sweet",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 78,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Tony Kelly",
+    "Steve Moss",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 79,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 80,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Teresa Duque",
+    "Steve Moss",
+    "Lynette Sweet",
+    "Tony Kelly",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 81,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Teresa Duque",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 82,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Tony Kelly",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Malia Cohen",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 83,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Steve Moss",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 84,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Malia Cohen",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Teresa Duque",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 85,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Tony Kelly",
+    "Steve Moss",
+    "Teresa Duque",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 86,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 87,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Teresa Duque",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 88,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Steve Moss",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 89,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Teresa Duque",
+    "Tony Kelly",
+    "Malia Cohen",
+    "Marlene Tran",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 90,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 91,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Steve Moss"
+   ]
+  },
+  {
+   "id": 92,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Malia Cohen",
+    "Steve Moss",
+    "Lynette Sweet",
+    "Marlene Tran",
+    "Tony Kelly",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 93,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Malia Cohen",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Steve Moss",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 94,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Lynette Sweet",
+    "Tony Kelly",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 95,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Steve Moss",
+    "Tony Kelly",
+    "Marlene Tran",
+    "Teresa Duque",
+    "Malia Cohen"
+   ]
+  },
+  {
+   "id": 96,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tony Kelly",
+    "Steve Moss",
+    "Malia Cohen",
+    "Teresa Duque",
+    "Marlene Tran",
+    "Lynette Sweet"
+   ]
+  },
+  {
+   "id": 97,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lynette Sweet",
+    "Teresa Duque",
+    "Malia Cohen",
+    "Marlene Tran",
+    "Steve Moss",
+    "Tony Kelly"
+   ]
+  },
+  {
+   "id": 98,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Steve Moss",
+    "Malia Cohen",
+    "Tony Kelly",
+    "Marlene Tran",
+    "Lynette Sweet",
+    "Teresa Duque"
+   ]
+  },
+  {
+   "id": 99,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marlene Tran",
+    "Tony Kelly",
+    "Lynette Sweet",
+    "Steve Moss",
+    "Teresa Duque",
+    "Malia Cohen"
+   ]
+  }
+ ]
+}

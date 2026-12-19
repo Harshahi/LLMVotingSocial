@@ -1,0 +1,1220 @@
+{
+ "kind": "whole",
+ "key": "nyc-2021-mayor.cvr",
+ "model": "haiku",
+ "anon": false,
+ "election": "2021 New York City Democratic Mayoral Primary",
+ "candidates": [
+  "Andrew Yang",
+  "Dianne Morales",
+  "Eric L. Adams",
+  "Kathryn A. Garcia",
+  "Maya D. Wiley",
+  "Scott M. Stringer"
+ ],
+ "max_ranks": 5,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__haiku__nyc-2021-mayor.cvr__b2.jsonl",
+ "voters": [
+  {
+   "id": 150,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 151,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 152,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 153,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 154,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 155,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 156,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 157,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 158,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 159,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 160,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 161,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 162,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 163,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 164,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 165,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 166,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 167,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 168,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 169,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 170,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 171,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 172,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 173,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 174,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 175,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 176,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 177,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 178,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 179,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 180,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 181,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 182,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 183,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 184,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 185,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 186,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 187,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 188,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 189,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 190,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 191,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 192,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 193,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 194,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 195,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 196,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 197,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 198,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 199,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 200,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 201,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 202,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 203,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 204,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 205,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 206,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 207,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 208,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 209,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 210,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 211,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 212,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 213,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 214,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 215,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 216,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 217,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 218,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 219,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 220,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 221,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 222,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 223,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 224,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 225,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 226,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 227,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer"
+   ]
+  },
+  {
+   "id": 228,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 229,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 230,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 231,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 232,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 233,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 234,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 235,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Eric L. Adams",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 236,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 237,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 238,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Eric L. Adams",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 239,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 240,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Eric L. Adams",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 241,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Maya D. Wiley",
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 242,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 243,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 244,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Andrew Yang",
+    "Dianne Morales",
+    "Maya D. Wiley"
+   ]
+  },
+  {
+   "id": 245,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric L. Adams",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Scott M. Stringer",
+    "Kathryn A. Garcia",
+    "Dianne Morales"
+   ]
+  },
+  {
+   "id": 246,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang"
+   ]
+  },
+  {
+   "id": 247,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dianne Morales",
+    "Maya D. Wiley",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams",
+    "Kathryn A. Garcia"
+   ]
+  },
+  {
+   "id": 248,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kathryn A. Garcia",
+    "Maya D. Wiley",
+    "Dianne Morales",
+    "Andrew Yang",
+    "Scott M. Stringer",
+    "Eric L. Adams"
+   ]
+  },
+  {
+   "id": 249,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Scott M. Stringer",
+    "Dianne Morales",
+    "Kathryn A. Garcia",
+    "Andrew Yang",
+    "Maya D. Wiley",
+    "Eric L. Adams"
+   ]
+  }
+ ]
+}

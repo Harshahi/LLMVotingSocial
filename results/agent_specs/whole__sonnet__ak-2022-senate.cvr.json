@@ -1,0 +1,518 @@
+{
+ "kind": "whole",
+ "key": "ak-2022-senate.cvr",
+ "model": "sonnet",
+ "anon": false,
+ "election": "2022 Alaska U.S. Senate general election",
+ "candidates": [
+  "Buzz Kelley",
+  "Kelly Tshibaka",
+  "Lisa Murkowski",
+  "Pat Chesbro"
+ ],
+ "max_ranks": 4,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__sonnet__ak-2022-senate.cvr.jsonl",
+ "voters": [
+  {
+   "id": 0,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Pat Chesbro",
+    "Lisa Murkowski",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 1,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Kelly Tshibaka",
+    "Pat Chesbro",
+    "Lisa Murkowski"
+   ]
+  },
+  {
+   "id": 2,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 3,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Buzz Kelley",
+    "Lisa Murkowski",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 4,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Kelly Tshibaka",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 5,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Kelly Tshibaka",
+    "Buzz Kelley",
+    "Lisa Murkowski"
+   ]
+  },
+  {
+   "id": 6,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Kelly Tshibaka",
+    "Pat Chesbro"
+   ]
+  },
+  {
+   "id": 7,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Lisa Murkowski",
+    "Kelly Tshibaka",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 8,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 9,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 10,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Kelly Tshibaka",
+    "Buzz Kelley",
+    "Lisa Murkowski"
+   ]
+  },
+  {
+   "id": 11,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Pat Chesbro"
+   ]
+  },
+  {
+   "id": 12,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Pat Chesbro",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 13,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Buzz Kelley",
+    "Kelly Tshibaka",
+    "Lisa Murkowski"
+   ]
+  },
+  {
+   "id": 14,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 15,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Buzz Kelley",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 16,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Lisa Murkowski",
+    "Kelly Tshibaka",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 17,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 18,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 19,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Pat Chesbro"
+   ]
+  },
+  {
+   "id": 20,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Lisa Murkowski",
+    "Kelly Tshibaka",
+    "Pat Chesbro"
+   ]
+  },
+  {
+   "id": 21,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Pat Chesbro",
+    "Lisa Murkowski",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 22,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Kelly Tshibaka",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 23,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Buzz Kelley",
+    "Lisa Murkowski",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 24,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Lisa Murkowski",
+    "Kelly Tshibaka",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 25,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Kelly Tshibaka",
+    "Pat Chesbro",
+    "Lisa Murkowski"
+   ]
+  },
+  {
+   "id": 26,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Pat Chesbro",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 27,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Buzz Kelley",
+    "Pat Chesbro",
+    "Lisa Murkowski"
+   ]
+  },
+  {
+   "id": 28,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Buzz Kelley",
+    "Lisa Murkowski",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 29,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Buzz Kelley",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 30,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 31,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Kelly Tshibaka",
+    "Pat Chesbro"
+   ]
+  },
+  {
+   "id": 32,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Buzz Kelley",
+    "Kelly Tshibaka",
+    "Lisa Murkowski"
+   ]
+  },
+  {
+   "id": 33,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Pat Chesbro",
+    "Lisa Murkowski",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 34,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Kelly Tshibaka",
+    "Pat Chesbro"
+   ]
+  },
+  {
+   "id": 35,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Lisa Murkowski",
+    "Kelly Tshibaka",
+    "Pat Chesbro"
+   ]
+  },
+  {
+   "id": 36,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Pat Chesbro"
+   ]
+  },
+  {
+   "id": 37,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Lisa Murkowski",
+    "Pat Chesbro",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 38,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Kelly Tshibaka",
+    "Pat Chesbro",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 39,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Kelly Tshibaka",
+    "Pat Chesbro",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 40,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 41,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 42,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Pat Chesbro"
+   ]
+  },
+  {
+   "id": 43,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Buzz Kelley",
+    "Pat Chesbro",
+    "Lisa Murkowski"
+   ]
+  },
+  {
+   "id": 44,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Kelly Tshibaka",
+    "Pat Chesbro",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 45,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kelly Tshibaka",
+    "Pat Chesbro",
+    "Buzz Kelley",
+    "Lisa Murkowski"
+   ]
+  },
+  {
+   "id": 46,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Buzz Kelley",
+    "Pat Chesbro",
+    "Lisa Murkowski",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 47,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Kelly Tshibaka",
+    "Lisa Murkowski",
+    "Buzz Kelley"
+   ]
+  },
+  {
+   "id": 48,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Pat Chesbro",
+    "Lisa Murkowski",
+    "Buzz Kelley",
+    "Kelly Tshibaka"
+   ]
+  },
+  {
+   "id": 49,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Lisa Murkowski",
+    "Kelly Tshibaka",
+    "Pat Chesbro",
+    "Buzz Kelley"
+   ]
+  }
+ ]
+}

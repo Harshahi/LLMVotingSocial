@@ -1,3 +1,6 @@
 # Queue A (slow reasoning runs), started after run_queue_think.sh finishes.
 uv run python -m llmvote.experiments.q4_strategic --model qwen3-4b --think on --persona none --n 15
 uv run python -m llmvote.experiments.q5_anes --model qwen3-4b --think on --persona full --n 100
+uv run python -m llmvote.experiments.q1_llm_ballots --backend mlx --n 30 --workers 1 --batch 8 --local-model data/models/Qwen3-4B-4bit --models qwen3-4b --think on --persona self --no-memorization --elections nyc-2021-mayor.cvr nyc-2025-mayor.cvr nyc-2021-comptroller.cvr nyc-2025-comptroller.cvr
+uv run python -m llmvote.experiments.q4_strategic --model qwen3-4b --think on --persona none --n 30
+uv run python -m llmvote.experiments.q7_districts --run --per-district 10 --batch 16 --model qwen-2.5-3b --key nyc-2025-mayor.cvr

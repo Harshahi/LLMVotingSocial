@@ -1,0 +1,1220 @@
+{
+ "kind": "whole",
+ "key": "00021-00000001.toi",
+ "model": "haiku",
+ "anon": false,
+ "election": "2008 San Francisco Board of Supervisors - District 1",
+ "candidates": [
+  "Alicia Wang",
+  "Brian J. Larkin",
+  "Eric Mar",
+  "Jason Jungreis",
+  "Nicholas C. Belloni",
+  "Sue Lee"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__haiku__00021-00000001.toi.jsonl",
+ "voters": [
+  {
+   "id": 0,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 1,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Eric Mar",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 2,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 3,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 4,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 5,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 6,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Sue Lee",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin",
+    "Jason Jungreis",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 7,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 8,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 9,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Jason Jungreis",
+    "Alicia Wang",
+    "Sue Lee",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 10,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Nicholas C. Belloni",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 11,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Sue Lee",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 12,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Sue Lee",
+    "Alicia Wang",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 13,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Sue Lee",
+    "Alicia Wang",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 14,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 15,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 16,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 17,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Alicia Wang",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 18,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Jason Jungreis",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 19,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 20,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Sue Lee",
+    "Nicholas C. Belloni",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 21,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Alicia Wang",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 22,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Sue Lee",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 23,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 24,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 25,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Eric Mar",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 26,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 27,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 28,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 29,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 30,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Sue Lee",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 31,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Sue Lee",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 32,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Eric Mar",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 33,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Alicia Wang",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 34,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Alicia Wang",
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 35,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Eric Mar",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 36,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 37,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 38,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Sue Lee",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 39,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 40,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 41,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Eric Mar",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 42,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Sue Lee",
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 43,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Eric Mar",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 44,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 45,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 46,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Sue Lee",
+    "Eric Mar",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 47,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 48,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Eric Mar",
+    "Alicia Wang",
+    "Sue Lee",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 49,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Sue Lee",
+    "Eric Mar",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 50,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Eric Mar",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 51,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 52,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Jason Jungreis",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 53,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Eric Mar",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 54,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Alicia Wang",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 55,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Eric Mar",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 56,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Eric Mar",
+    "Sue Lee",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 57,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Alicia Wang",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 58,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 59,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 60,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Sue Lee",
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 61,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Sue Lee",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 62,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 63,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 64,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 65,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Sue Lee",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 66,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Jason Jungreis",
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 67,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Sue Lee",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 68,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Eric Mar",
+    "Sue Lee",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 69,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Eric Mar",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 70,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Sue Lee",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 71,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Alicia Wang",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 72,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Alicia Wang",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 73,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Sue Lee",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 74,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Eric Mar",
+    "Sue Lee",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 75,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 76,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 77,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Alicia Wang",
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 78,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 79,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 80,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Eric Mar",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 81,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Sue Lee",
+    "Alicia Wang",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 82,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Jason Jungreis",
+    "Eric Mar",
+    "Alicia Wang",
+    "Sue Lee",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 83,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Alicia Wang",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 84,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Alicia Wang",
+    "Eric Mar",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 85,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 86,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 87,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 88,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alicia Wang",
+    "Sue Lee",
+    "Eric Mar",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 89,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sue Lee",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 90,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Jason Jungreis",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 91,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Eric Mar",
+    "Sue Lee",
+    "Alicia Wang",
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Brian J. Larkin"
+   ]
+  },
+  {
+   "id": 92,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jason Jungreis",
+    "Nicholas C. Belloni",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 93,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Eric Mar",
+    "Alicia Wang",
+    "Nicholas C. Belloni"
+   ]
+  },
+  {
+   "id": 94,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Eric Mar",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Alicia Wang"
+   ]
+  },
+  {
+   "id": 95,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Alicia Wang",
+    "Nicholas C. Belloni",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 96,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Alicia Wang",
+    "Eric Mar",
+    "Brian J. Larkin",
+    "Sue Lee",
+    "Jason Jungreis"
+   ]
+  },
+  {
+   "id": 97,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Alicia Wang",
+    "Brian J. Larkin",
+    "Eric Mar"
+   ]
+  },
+  {
+   "id": 98,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Nicholas C. Belloni",
+    "Jason Jungreis",
+    "Brian J. Larkin",
+    "Eric Mar",
+    "Alicia Wang",
+    "Sue Lee"
+   ]
+  },
+  {
+   "id": 99,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Brian J. Larkin",
+    "Alicia Wang",
+    "Sue Lee",
+    "Jason Jungreis",
+    "Eric Mar",
+    "Nicholas C. Belloni"
+   ]
+  }
+ ]
+}

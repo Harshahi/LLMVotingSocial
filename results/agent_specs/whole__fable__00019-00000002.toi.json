@@ -1,0 +1,1220 @@
+{
+ "kind": "whole",
+ "key": "00019-00000002.toi",
+ "model": "fable",
+ "anon": false,
+ "election": "2010 Oakland Mayor",
+ "candidates": [
+  "Don Perata",
+  "Jean Quan",
+  "Joe Tuman",
+  "Marcie Hodge",
+  "Rebecca Kaplan",
+  "Terence Candell"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__fable__00019-00000002.toi.jsonl",
+ "voters": [
+  {
+   "id": 0,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 1,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Terence Candell",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 2,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Terence Candell",
+    "Joe Tuman",
+    "Don Perata",
+    "Marcie Hodge",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 3,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Jean Quan",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 4,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Don Perata",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 5,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 6,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Don Perata",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 7,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Terence Candell",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 8,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Terence Candell",
+    "Don Perata",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 9,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 10,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Terence Candell",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Don Perata",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 11,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Joe Tuman",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 12,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Don Perata",
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 13,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Joe Tuman",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 14,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 15,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Don Perata",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 16,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Terence Candell",
+    "Don Perata",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 17,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Don Perata",
+    "Terence Candell",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 18,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 19,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Joe Tuman",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 20,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Terence Candell",
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 21,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Don Perata",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 22,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Jean Quan",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 23,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Marcie Hodge",
+    "Don Perata",
+    "Joe Tuman",
+    "Jean Quan",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 24,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Jean Quan",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 25,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Jean Quan",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 26,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Joe Tuman",
+    "Terence Candell",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 27,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Jean Quan",
+    "Don Perata",
+    "Joe Tuman",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 28,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Don Perata",
+    "Terence Candell",
+    "Jean Quan",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 29,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 30,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Jean Quan",
+    "Don Perata",
+    "Marcie Hodge",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 31,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Terence Candell",
+    "Don Perata",
+    "Marcie Hodge",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 32,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Marcie Hodge",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 33,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Don Perata",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 34,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Joe Tuman",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Don Perata",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 35,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Don Perata",
+    "Jean Quan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 36,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Terence Candell",
+    "Don Perata",
+    "Joe Tuman",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 37,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Don Perata",
+    "Jean Quan",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 38,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Don Perata",
+    "Jean Quan",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 39,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Marcie Hodge",
+    "Terence Candell",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 40,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Terence Candell",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 41,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Don Perata",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 42,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 43,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Marcie Hodge",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 44,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Don Perata",
+    "Terence Candell",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 45,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 46,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Don Perata",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 47,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 48,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Don Perata",
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 49,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Don Perata",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 50,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Joe Tuman",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 51,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Joe Tuman",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Don Perata",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 52,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Joe Tuman",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 53,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Terence Candell",
+    "Don Perata",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 54,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 55,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Jean Quan",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 56,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Jean Quan",
+    "Terence Candell",
+    "Don Perata",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 57,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Don Perata",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 58,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Don Perata",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 59,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Don Perata",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 60,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Don Perata",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 61,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Marcie Hodge",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Don Perata",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 62,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Don Perata",
+    "Terence Candell",
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 63,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Joe Tuman",
+    "Terence Candell",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 64,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 65,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Don Perata",
+    "Joe Tuman",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 66,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Jean Quan",
+    "Don Perata",
+    "Marcie Hodge",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 67,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Joe Tuman",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 68,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Joe Tuman",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 69,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Jean Quan",
+    "Don Perata",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 70,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Joe Tuman",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 71,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Jean Quan",
+    "Joe Tuman",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 72,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Joe Tuman",
+    "Don Perata",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 73,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Don Perata",
+    "Jean Quan",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 74,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Don Perata",
+    "Terence Candell",
+    "Joe Tuman",
+    "Marcie Hodge",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 75,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Terence Candell",
+    "Don Perata",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 76,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Don Perata",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Terence Candell",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 77,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Don Perata",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 78,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Marcie Hodge",
+    "Don Perata",
+    "Jean Quan",
+    "Joe Tuman",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 79,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 80,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Joe Tuman",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Don Perata",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 81,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 82,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 83,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Don Perata",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 84,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Joe Tuman",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 85,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Jean Quan",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Joe Tuman",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 86,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Don Perata",
+    "Terence Candell",
+    "Jean Quan",
+    "Joe Tuman",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 87,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Don Perata",
+    "Marcie Hodge",
+    "Jean Quan",
+    "Terence Candell",
+    "Rebecca Kaplan",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 88,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jean Quan",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Don Perata",
+    "Terence Candell",
+    "Joe Tuman"
+   ]
+  },
+  {
+   "id": 89,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Joe Tuman",
+    "Jean Quan",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 90,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Jean Quan",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Don Perata"
+   ]
+  },
+  {
+   "id": 91,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Don Perata",
+    "Terence Candell",
+    "Jean Quan",
+    "Joe Tuman",
+    "Marcie Hodge"
+   ]
+  },
+  {
+   "id": 92,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Terence Candell",
+    "Don Perata",
+    "Rebecca Kaplan",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 93,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Jean Quan",
+    "Rebecca Kaplan",
+    "Don Perata",
+    "Joe Tuman",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 94,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Don Perata",
+    "Jean Quan",
+    "Terence Candell"
+   ]
+  },
+  {
+   "id": 95,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Joe Tuman",
+    "Don Perata",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 96,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Terence Candell",
+    "Don Perata",
+    "Joe Tuman",
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 97,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Joe Tuman",
+    "Jean Quan",
+    "Don Perata",
+    "Terence Candell",
+    "Marcie Hodge",
+    "Rebecca Kaplan"
+   ]
+  },
+  {
+   "id": 98,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Rebecca Kaplan",
+    "Marcie Hodge",
+    "Don Perata",
+    "Terence Candell",
+    "Joe Tuman",
+    "Jean Quan"
+   ]
+  },
+  {
+   "id": 99,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Marcie Hodge",
+    "Rebecca Kaplan",
+    "Jean Quan",
+    "Don Perata",
+    "Joe Tuman",
+    "Terence Candell"
+   ]
+  }
+ ]
+}

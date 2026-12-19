@@ -1,0 +1,1220 @@
+{
+ "kind": "whole",
+ "key": "00019-00000004.toi",
+ "model": "sonnet",
+ "anon": false,
+ "election": "M2012 Oakland City Council - District 1",
+ "candidates": [
+  "Amy Lemley",
+  "Dan Kalb",
+  "Donald Macleay",
+  "Gordon \"Don\" Link",
+  "Len Raphael",
+  "Richard Raya"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__sonnet__00019-00000004.toi.jsonl",
+ "voters": [
+  {
+   "id": 0,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Len Raphael",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 1,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Richard Raya",
+    "Dan Kalb",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 2,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Richard Raya",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 3,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Len Raphael",
+    "Richard Raya",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 4,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Richard Raya",
+    "Len Raphael",
+    "Donald Macleay",
+    "Dan Kalb",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 5,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Dan Kalb",
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 6,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Donald Macleay",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 7,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Richard Raya",
+    "Donald Macleay",
+    "Dan Kalb",
+    "Len Raphael",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 8,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Len Raphael",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 9,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Dan Kalb",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 10,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Richard Raya",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 11,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Richard Raya",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 12,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Dan Kalb",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 13,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Richard Raya",
+    "Amy Lemley",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 14,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Richard Raya",
+    "Donald Macleay",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 15,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Dan Kalb",
+    "Richard Raya",
+    "Len Raphael",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 16,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Dan Kalb",
+    "Amy Lemley",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 17,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Dan Kalb",
+    "Amy Lemley",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 18,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Donald Macleay",
+    "Len Raphael",
+    "Richard Raya",
+    "Amy Lemley",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 19,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Donald Macleay",
+    "Len Raphael",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 20,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Richard Raya",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 21,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Amy Lemley",
+    "Richard Raya",
+    "Len Raphael",
+    "Dan Kalb",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 22,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Dan Kalb",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 23,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Dan Kalb",
+    "Len Raphael",
+    "Richard Raya",
+    "Amy Lemley",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 24,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Richard Raya",
+    "Donald Macleay",
+    "Len Raphael",
+    "Amy Lemley",
+    "Dan Kalb",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 25,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Len Raphael",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 26,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Len Raphael",
+    "Richard Raya",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 27,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Richard Raya",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Len Raphael",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 28,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 29,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Richard Raya",
+    "Len Raphael",
+    "Amy Lemley",
+    "Dan Kalb",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 30,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Len Raphael",
+    "Amy Lemley",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 31,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Richard Raya",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 32,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Richard Raya",
+    "Donald Macleay",
+    "Amy Lemley",
+    "Len Raphael",
+    "Dan Kalb",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 33,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Richard Raya",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 34,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 35,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Richard Raya",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 36,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Richard Raya",
+    "Dan Kalb",
+    "Len Raphael",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 37,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Len Raphael",
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 38,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Richard Raya",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 39,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Len Raphael",
+    "Donald Macleay",
+    "Amy Lemley",
+    "Richard Raya",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 40,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 41,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Richard Raya",
+    "Dan Kalb",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 42,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Richard Raya",
+    "Amy Lemley",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 43,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Amy Lemley",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 44,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Dan Kalb",
+    "Richard Raya",
+    "Len Raphael",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 45,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Richard Raya",
+    "Len Raphael",
+    "Dan Kalb",
+    "Amy Lemley",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 46,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Richard Raya",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Len Raphael",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 47,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Richard Raya",
+    "Amy Lemley",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 48,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Richard Raya",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 49,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Len Raphael",
+    "Amy Lemley",
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 50,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Len Raphael",
+    "Amy Lemley",
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 51,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Amy Lemley",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 52,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Richard Raya",
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 53,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Amy Lemley",
+    "Richard Raya",
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 54,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Richard Raya",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 55,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Donald Macleay",
+    "Amy Lemley",
+    "Dan Kalb",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 56,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Richard Raya",
+    "Len Raphael",
+    "Donald Macleay",
+    "Dan Kalb",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 57,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Donald Macleay",
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 58,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Richard Raya",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 59,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Amy Lemley",
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 60,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Len Raphael",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 61,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Amy Lemley",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 62,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 63,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 64,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Donald Macleay",
+    "Len Raphael",
+    "Richard Raya",
+    "Amy Lemley",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 65,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Richard Raya",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 66,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Richard Raya",
+    "Donald Macleay",
+    "Amy Lemley",
+    "Dan Kalb",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 67,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Richard Raya",
+    "Len Raphael",
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 68,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Richard Raya",
+    "Dan Kalb",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 69,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Dan Kalb",
+    "Len Raphael",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 70,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Len Raphael",
+    "Dan Kalb",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 71,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Dan Kalb",
+    "Richard Raya",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 72,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Len Raphael",
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 73,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Len Raphael",
+    "Donald Macleay",
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 74,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Richard Raya",
+    "Amy Lemley",
+    "Len Raphael",
+    "Donald Macleay",
+    "Dan Kalb",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 75,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Donald Macleay",
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 76,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Dan Kalb",
+    "Richard Raya",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Gordon \"Don\" Link"
+   ]
+  },
+  {
+   "id": 77,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Richard Raya",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 78,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Dan Kalb",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 79,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Amy Lemley",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 80,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Dan Kalb",
+    "Richard Raya",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 81,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Richard Raya",
+    "Len Raphael",
+    "Donald Macleay",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 82,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Donald Macleay",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 83,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Dan Kalb",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 84,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Dan Kalb",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 85,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Richard Raya",
+    "Dan Kalb",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Amy Lemley",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 86,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Dan Kalb",
+    "Len Raphael",
+    "Donald Macleay",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 87,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Richard Raya",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Amy Lemley",
+    "Len Raphael",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 88,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Richard Raya",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 89,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Len Raphael",
+    "Richard Raya",
+    "Dan Kalb",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 90,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Len Raphael",
+    "Richard Raya",
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 91,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Donald Macleay",
+    "Len Raphael",
+    "Amy Lemley",
+    "Dan Kalb",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 92,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Richard Raya",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 93,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Dan Kalb",
+    "Amy Lemley",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Richard Raya"
+   ]
+  },
+  {
+   "id": 94,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Amy Lemley",
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Richard Raya",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 95,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Donald Macleay",
+    "Dan Kalb",
+    "Amy Lemley"
+   ]
+  },
+  {
+   "id": 96,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Gordon \"Don\" Link",
+    "Richard Raya",
+    "Donald Macleay",
+    "Amy Lemley",
+    "Len Raphael",
+    "Dan Kalb"
+   ]
+  },
+  {
+   "id": 97,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Donald Macleay",
+    "Gordon \"Don\" Link",
+    "Dan Kalb",
+    "Amy Lemley",
+    "Richard Raya",
+    "Len Raphael"
+   ]
+  },
+  {
+   "id": 98,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Kalb",
+    "Amy Lemley",
+    "Gordon \"Don\" Link",
+    "Len Raphael",
+    "Richard Raya",
+    "Donald Macleay"
+   ]
+  },
+  {
+   "id": 99,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Richard Raya",
+    "Len Raphael",
+    "Gordon \"Don\" Link",
+    "Amy Lemley",
+    "Donald Macleay",
+    "Dan Kalb"
+   ]
+  }
+ ]
+}

@@ -39,6 +39,7 @@ def main():
     ap.add_argument("--anonymize", action="store_true",
                     help="replace candidate names with made-up ones (control for name recognition); "
                          "give the run its own --models name, e.g. llama-3.2-3b-anon")
+    ap.add_argument("--batch", type=int, default=1, help="mlx backend: ballots generated per GPU pass")
     ap.add_argument("--temperature", type=float, default=1.0,
                     help="sampling temperature; give the run its own --models name, e.g. llama-3.2-3b-t0.5")
     ap.add_argument("--n", type=int, default=50, help="ballots per election per setting")
@@ -55,7 +56,8 @@ def main():
     a = ap.parse_args()
 
     humans = {}
-    for p in preflib.load_all_us_rcv():
+    from llmvote import cvr
+    for p in list(preflib.load_all_us_rcv()) + cvr.load_all():
         f = p.meta["file"]
         if f in SKIP or (a.elections and f not in a.elections):
             continue
@@ -120,6 +122,34 @@ def main():
             with path.open("a") as fh:
                 fh.write(json.dumps(rec) + "\n")
         return 1
+
+    if a.backend == "mlx" and a.batch > 1:
+        from collections import defaultdict
+        groups = defaultdict(list)
+        for i, s, f in todo:
+            groups[(s, f)].append(i)
+        got = k = 0
+        # round-robin over (setting, election) so partial runs stay balanced
+        chunks = [(s, f, ids[j:j + a.batch]) for (s, f), ids in groups.items() for j in range(0, len(ids), a.batch)]
+        chunks.sort(key=lambda c: c[2][0])
+        for s, f, ids in chunks:
+            try:
+                recs = llm.collect_ballots_batch(api, s, humans[f], ids, temperature=a.temperature,
+                                                 anonymize=a.anonymize)
+            except Exception as e:
+                print(f"error on {s.slug} {f} batch: {str(e)[:150]}")
+                continue
+            path = llm.jsonl_path(s, f)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open("a") as fh:
+                for rec in recs:
+                    fh.write(json.dumps(rec) + "\n")
+            got += len(recs)
+            k += 1
+            if k % 10 == 0:
+                print(f"  {got}/{len(todo)} collected", flush=True)
+        print(f"collected {got} ballots this run")
+        return
 
     got = 0
     with cf.ThreadPoolExecutor(a.workers) as ex:

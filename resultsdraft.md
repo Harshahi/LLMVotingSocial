@@ -70,3 +70,45 @@ A model counts as knowing if the real winner's last name appears in its answer.
 - The Census covers all residents, not voters.
 - The ANES reference is national, not city-level.
 - Detailed personas from Llama and Qwen3 are still being collected tonight and will be added.
+
+## Running Claude as voters: batch size, cost and copy-paste voters
+
+**How it works.** Each Claude agent (Haiku, Sonnet, Opus or Fable) gets one spec file listing 50–130 voters to simulate. Each voter comes with its own shuffled candidate order, and the agent writes one ballot line per voter.
+
+**Most of the cost is setup, not voting.** An agent used about 30,000–60,000 tokens for a 100-voter batch. About 20,000–30,000 of that is fixed setup (system instructions and tool definitions), paid again by every agent, so only about a third goes to the ballots themselves.
+
+**Bigger batches would be cheaper.** Batches of 300–500 voters instead of 100 pay the setup cost once instead of 3–5 times, roughly halving the cost per vote. The risk is that very long jobs are where Sonnet started copy-pasting voter types.
+
+**Copy-paste voters.** In 17 batches, all from Sonnet, the agent did not imagine each voter separately. It reused a few voter "types" across many voters (e.g., "A Palin-supporting conservative Alaskan voter" ×34; "A New York City Democratic primary voter" ×100). That amounts to the model writing down its own guess of the vote shares instead of simulating independent voters. Haiku, Opus and Fable did not do this.
+- **Rule:** a whole-electorate batch is quarantined (excluded) if fewer than half of its voters have a distinct persona.
+- **Fix:** the instructions were tightened (decide each voter individually, no code, no reused voter types), and the rejected batches were re-run.
+- **District files are exempt:** there, repeated descriptions are expected, because voters in the same district share the same race and education.
+
+## Temperature doesn't fix stereotyping (Llama, 4 NYC primaries)
+
+| Temperature | Rank spread (SD) | Single-choice ballots | Voters casting their bloc's typical ballot | Usable ballots |
+|---|---|---|---|---|
+| 0.5 | 1.18 | 0% | 27% | 200 / 200 |
+| 1.0 (default) | 1.53 | 2% | 20% | ~193 / 200 |
+| 1.5 | — | — | — | **1 / 200** (gibberish) |
+| *Real voters* | *2.19* | *33%* | *39%* | — |
+
+- **Lower temperature makes voters more uniform.** Higher temperature breaks the output before it gets anywhere near real-voter diversity.
+- **No IRV winner changes** between 0.5 and 1.0.
+
+## Detailed persona templates don't fix persona collapse
+
+Asked to fill in age, gender, race, job and politics field by field, the small models still imagine nearly the same voter. The collapse only moves:
+
+| Invented by | Most common age (share) | Age spread | Over 60 | Female | Lean left |
+|---|---|---|---|---|---|
+| Qwen3, one sentence | 45 (87%) | 3.0 yrs | 0% | 40% | 86% |
+| Qwen3, detailed template | 35 (55%) | 3.7 yrs | 0% | 97% | 96% |
+| Llama, one sentence | 35 (23%) | 9.0 yrs | 4% | 95% (of the 21% that state a gender) | 82% |
+| Llama, detailed template | 32 (36%) | 6.7 yrs | 2% | 70% | 95% |
+| Claude Opus, detailed | 29 (4%) | 13.2 yrs | 24% | 48% | 81% |
+| Real people (ANES 2020) | none above 4% | 17.0 yrs | 34% | 53% | 48% (Democrats) |
+
+Qwen3's detailed voters are also 44% Asian American across these cities.
+
+Caveat: only about half of Llama's detailed-persona answers were usable; the rest ran past the length limit or broke the format.
