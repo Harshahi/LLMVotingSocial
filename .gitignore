@@ -7,8 +7,10 @@ __pycache__/
 # Secrets (Gemini API key lives here)
 .env
 
-# Large or third-party data, re-downloadable: PrefLib cache, ANES files, local model weights (~23 GB)
-data/
+# Local model weights (~23 GB) and raw cast-vote-record downloads (>100 MB each; rebuild with
+# scripts/download_data.sh). The small processed data the app needs IS committed.
+data/models/
+data/cvr/*.tab
 
 # Logs and run bookkeeping from the long LLM queues
 results/llm/*.log

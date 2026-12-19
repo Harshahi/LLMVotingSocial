@@ -1,15 +1,15 @@
 [project]
 name = "llmvote"
 version = "0.1.0"
-description = "Add your description here"
+description = "Calibration of LLM voters and its effect on social choice outcomes"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "altair>=6.4.0",
     "google-genai>=3.9.0",
     "matplotlib>=3.11.2",
-    "mlx-lm>=0.32.2",
-    "mlx-vlm>=0.8.4",
+    "mlx-lm>=0.32.2; sys_platform == 'darwin'",
+    "mlx-vlm>=0.8.4; sys_platform == 'darwin'",
     "numba>=0.68.1",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
