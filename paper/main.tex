@@ -267,7 +267,7 @@ those answers.
 
 \paragraph{Controls.} I use two controls. First, I ask each model directly who won each election, to see whether it has the result memorized.
 Second, I repeat the ballots with every candidate's name replaced by a made-up name and then map the
-ballots back. The prompt then contains only the election title and names the model has never seen,
+ballots back (Appendix~\ref{app:chance}). The prompt then contains only the election title and names the model has never seen,
 so nothing in it favors one candidate over another. Hence, if the model's accuracy depends on knowing
 the real candidates, it should fall to chance. The made-up names also show how the models vote when
 memory cannot play any role. If they still rank too many candidates and vary too little, these
@@ -467,10 +467,11 @@ reasoning does not (67\% against 67\%), but with reasoning on it does (90\%). He
 most but not all of the models.
 
 \paragraph{Accuracy comes from name recognition.} Llama's electorates elected the real IRV winner in
-\LlamaIRVright\% of the \LlamaRaces{} races, far above the chance rate of \Chance\%, including races
+\LlamaIRVright\% of the \LlamaRaces{} races, far above the chance rate of \Chance\%
+(Appendix~\ref{app:chance} shows both calculations), including races
 decided by one or two points. However, when asked directly who won, Llama named the winner in only
 1 of the 21 races and Qwen3 in none. When the candidates' names were replaced with made-up ones,
-Llama's accuracy fell to \AnonIRVright\%, close to chance, and the share of first choices going to the
+Llama's accuracy fell to \AnonIRVright\% (5 of 21 races), close to chance, and the share of first choices going to the
 first-listed candidate rose from \LlamaFirstListed\% to \AnonFirstListed\% (Fig.~\ref{fig:names}).
 Qwen3 shows the same pattern, falling from 48\% with real names to 10\% with made-up names. The
 other problems do not go away with made-up names. Llama and Qwen3 still cast only 0--1\% of
@@ -675,5 +676,39 @@ a year. In politics you consider yourself a \textit{[party ID]}, and you describ
 \textit{[ideology]}. You are answering a survey. It is September 2020, shortly before the
 presidential election. [\dots] Rate each person on a feeling thermometer from 0 to 100. [\dots]
 \end{quote}
+
+\section{How winner accuracy and the chance rate are calculated}
+\label{app:chance}
+
+\paragraph{Winner accuracy.} For each of the 21 PrefLib races, the LLM fills in about 50 ballots, each
+as a different invented voter. I count these ballots with IRV, exactly as the real election was
+counted. The LLM electorate is correct for that race if its IRV winner is the real IRV winner.
+Winner accuracy is the share of races that are correct. For Llama with the real candidate names,
+the LLM electorate elected the real winner in 15 of the 21 races ($15/21 = 71\%$).
+
+\paragraph{Made-up names.} I then repeat the same races with every candidate's name replaced by a
+made-up name (for example, ``Jean Quan'' becomes ``Robin Marchetti''). The election title and the
+prompt are otherwise the same. After the model votes, each made-up name is mapped back to the real
+candidate and the ballots are counted again with IRV. With made-up names, Llama's electorate elected
+the real winner in 5 of the 21 races ($5/21 = 24\%$). For Qwen3 the counts are 10 of 21 (48\%) with
+real names and 2 of 21 (10\%) with made-up names.
+
+\paragraph{Chance rate.} The chance rate is the accuracy one would get by picking the winner of each
+race at random. A race with $m$ candidates has a $1/m$ chance of a random pick being right, so the
+chance rate is the average of $1/m$ over the races. After keeping each race's six leading candidates,
+the 21 races have the following numbers of candidates: one race with 3, four races with 4, two races
+with 5 and fourteen races with 6. Hence, the chance rate is
+\[
+\frac{1}{21}\left(1\cdot\tfrac{1}{3} + 4\cdot\tfrac{1}{4} + 2\cdot\tfrac{1}{5} + 14\cdot\tfrac{1}{6}\right)
+= \frac{4.07}{21} \approx 19\%.
+\]
+The same value is the chance rate for the share of ballots that rank the first-listed candidate
+first: if candidate order had no effect, the first-listed candidate would be a voter's first choice
+with probability $1/m$.
+
+\paragraph{Interpretation.} The only difference between the two runs is the candidates' names. With
+real names the LLM electorate is right in 71\% of races. With made-up names it is right in 24\%,
+which is close to the 19\% that random guessing would give. Hence, the gap between the two comes from
+the model recognizing the real candidates, not from the invented voters.
 
 \end{document}
