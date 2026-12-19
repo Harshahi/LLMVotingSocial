@@ -1,0 +1,621 @@
+{
+ "kind": "whole",
+ "key": "00020-00000004.toi",
+ "model": "fable",
+ "anon": true,
+ "election": "2008 Pierce County Assessor - Treasurer",
+ "candidates": [
+  "Drew Abernathy",
+  "Jamie Lindqvist",
+  "Jordan Castellano",
+  "Quinn Vasquez",
+  "Riley Sorensen",
+  "Taylor Okafor"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\n- Each voter's candidate_order is random and means nothing. Do NOT rank candidates in the order they\n  are listed; decide each voter's ranking from who that voter is.\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__fable-anon__00020-00000004.toi__anonclean.jsonl",
+ "voters": [
+  {
+   "id": 2000,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Taylor Okafor",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2001,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Vasquez",
+    "Jamie Lindqvist",
+    "Drew Abernathy",
+    "Riley Sorensen",
+    "Taylor Okafor",
+    "Jordan Castellano"
+   ]
+  },
+  {
+   "id": 2002,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Quinn Vasquez",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Riley Sorensen"
+   ]
+  },
+  {
+   "id": 2003,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Riley Sorensen",
+    "Quinn Vasquez",
+    "Jamie Lindqvist",
+    "Taylor Okafor"
+   ]
+  },
+  {
+   "id": 2004,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2005,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Jamie Lindqvist",
+    "Riley Sorensen",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2006,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Drew Abernathy",
+    "Quinn Vasquez",
+    "Riley Sorensen"
+   ]
+  },
+  {
+   "id": 2007,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2008,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Jamie Lindqvist",
+    "Riley Sorensen",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2009,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Quinn Vasquez",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Riley Sorensen",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2010,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Lindqvist",
+    "Jordan Castellano",
+    "Taylor Okafor",
+    "Drew Abernathy",
+    "Riley Sorensen",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2011,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Lindqvist",
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Riley Sorensen",
+    "Quinn Vasquez",
+    "Taylor Okafor"
+   ]
+  },
+  {
+   "id": 2012,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Taylor Okafor",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Quinn Vasquez",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2013,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Quinn Vasquez",
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Drew Abernathy",
+    "Jordan Castellano"
+   ]
+  },
+  {
+   "id": 2014,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Jordan Castellano",
+    "Taylor Okafor",
+    "Quinn Vasquez",
+    "Drew Abernathy",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2015,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Vasquez",
+    "Jamie Lindqvist",
+    "Riley Sorensen",
+    "Taylor Okafor",
+    "Drew Abernathy",
+    "Jordan Castellano"
+   ]
+  },
+  {
+   "id": 2016,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Abernathy",
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Taylor Okafor",
+    "Quinn Vasquez",
+    "Jordan Castellano"
+   ]
+  },
+  {
+   "id": 2017,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Jordan Castellano",
+    "Taylor Okafor",
+    "Drew Abernathy",
+    "Quinn Vasquez",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2018,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Abernathy",
+    "Riley Sorensen",
+    "Jordan Castellano",
+    "Jamie Lindqvist",
+    "Quinn Vasquez",
+    "Taylor Okafor"
+   ]
+  },
+  {
+   "id": 2019,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Riley Sorensen",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2020,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Taylor Okafor",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2021,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Jamie Lindqvist",
+    "Taylor Okafor",
+    "Quinn Vasquez",
+    "Drew Abernathy",
+    "Riley Sorensen"
+   ]
+  },
+  {
+   "id": 2022,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Drew Abernathy",
+    "Jamie Lindqvist",
+    "Jordan Castellano",
+    "Quinn Vasquez",
+    "Riley Sorensen"
+   ]
+  },
+  {
+   "id": 2023,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Abernathy",
+    "Jamie Lindqvist",
+    "Jordan Castellano",
+    "Taylor Okafor",
+    "Quinn Vasquez",
+    "Riley Sorensen"
+   ]
+  },
+  {
+   "id": 2024,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Abernathy",
+    "Riley Sorensen",
+    "Taylor Okafor",
+    "Quinn Vasquez",
+    "Jordan Castellano",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2025,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Vasquez",
+    "Riley Sorensen",
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Jordan Castellano",
+    "Drew Abernathy"
+   ]
+  },
+  {
+   "id": 2026,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Quinn Vasquez",
+    "Jamie Lindqvist",
+    "Riley Sorensen",
+    "Drew Abernathy",
+    "Taylor Okafor"
+   ]
+  },
+  {
+   "id": 2027,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Vasquez",
+    "Taylor Okafor",
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Drew Abernathy",
+    "Jordan Castellano"
+   ]
+  },
+  {
+   "id": 2028,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Quinn Vasquez",
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Taylor Okafor"
+   ]
+  },
+  {
+   "id": 2029,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Vasquez",
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Taylor Okafor",
+    "Riley Sorensen",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2030,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Vasquez",
+    "Riley Sorensen",
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Jamie Lindqvist",
+    "Taylor Okafor"
+   ]
+  },
+  {
+   "id": 2031,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Riley Sorensen",
+    "Quinn Vasquez",
+    "Drew Abernathy"
+   ]
+  },
+  {
+   "id": 2032,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2033,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Riley Sorensen",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2034,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Riley Sorensen",
+    "Quinn Vasquez",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2035,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Riley Sorensen",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Quinn Vasquez",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2036,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Quinn Vasquez",
+    "Jordan Castellano",
+    "Riley Sorensen",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2037,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Riley Sorensen",
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Quinn Vasquez",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2038,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Jordan Castellano",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2039,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2040,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Lindqvist",
+    "Taylor Okafor",
+    "Jordan Castellano",
+    "Riley Sorensen",
+    "Drew Abernathy",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2041,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Drew Abernathy",
+    "Jamie Lindqvist",
+    "Taylor Okafor",
+    "Jordan Castellano",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2042,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2043,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Lindqvist",
+    "Quinn Vasquez",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Riley Sorensen"
+   ]
+  },
+  {
+   "id": 2044,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Quinn Vasquez",
+    "Riley Sorensen"
+   ]
+  },
+  {
+   "id": 2045,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Jamie Lindqvist",
+    "Quinn Vasquez",
+    "Taylor Okafor",
+    "Riley Sorensen"
+   ]
+  },
+  {
+   "id": 2046,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Vasquez",
+    "Riley Sorensen",
+    "Drew Abernathy",
+    "Taylor Okafor",
+    "Jordan Castellano",
+    "Jamie Lindqvist"
+   ]
+  },
+  {
+   "id": 2047,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Riley Sorensen",
+    "Jamie Lindqvist",
+    "Taylor Okafor",
+    "Drew Abernathy",
+    "Jordan Castellano",
+    "Quinn Vasquez"
+   ]
+  },
+  {
+   "id": 2048,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Drew Abernathy",
+    "Riley Sorensen",
+    "Quinn Vasquez",
+    "Jamie Lindqvist",
+    "Jordan Castellano"
+   ]
+  },
+  {
+   "id": 2049,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Taylor Okafor",
+    "Jamie Lindqvist",
+    "Quinn Vasquez",
+    "Jordan Castellano",
+    "Drew Abernathy",
+    "Riley Sorensen"
+   ]
+  }
+ ],
+ "suffix": "-clean"
+}

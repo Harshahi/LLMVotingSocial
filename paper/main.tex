@@ -238,7 +238,7 @@ I use five open models run on a laptop: Llama~3.2~3B \citep{grattafiori2024llama
 \citep{yang2025qwen3}, Gemma~2~2B \citep{gemmateam2024gemma}, Qwen~2.5~3B and Inkling~2~Mini. Qwen3
 can be run with its reasoning mode on or off, which isolates the effect of reasoning within one
 model. I also use Claude Opus~5.5 and Fable~5.2. The temperature is 1.0 unless stated otherwise, and
-Llama is also run at 0.5 and 1.5. Each setting has 50 ballots per PrefLib race (30 with reasoning on)
+Llama is also run at 0.5 and 1.5. Each setting has about 50 ballots per PrefLib race (about 44 with reasoning on, and 50 to 100 for Claude)
 and 100 to 250 per NYC race.
 
 \paragraph{Quality checks.} Every ballot should come from a different voter who makes their own
@@ -263,7 +263,7 @@ natural fallback when there is no information to go on. Llama shows a similar bu
 first choices go to the first-listed candidate with made-up names, against 36\% with real names).
 
 Claude's first set of ballots on the PrefLib races also copied the order often, for all four
-models, so I do not use it. I collected a second set on ten PrefLib races with Opus and Fable, with
+models, so I do not use it. I collected a second set on all 21 PrefLib races with Opus and Fable, with
 the added instruction that the candidate order is random and should not be followed. These ballots
 pass both checks.
 
@@ -368,16 +368,14 @@ three candidates. FC match: share of first choices that match.}
 \paragraph{LLM voters rank too many candidates.} Across the 21 races, between 16\% and 55\% of real
 voters rank only one candidate (27\% on average). The open models do so on 0--4\% of ballots
 (Table~\ref{tab:q1}). This is the ``complete'' distortion from Q2, happening on its own. Claude Opus and
-Fable come closer but still truncate too little (10\% against 25\% on their ten races).
+Fable come closer but still truncate too little (8--9\% against 27\%).
 
 \paragraph{Small models' rankings vary less.} The open models' rankings are more alike than real
 ones. The standard deviation of a candidate's rank position is 1.47 to 1.86 for the open models and
 2.10 for real voters, which supports the low-variation part of H1. However, the largest models do not
-show this. Claude Opus and Fable vary about as much as real voters (2.00 and 1.96 against 1.92 on
-their ten races) and match 87--88\% of first choices. Hence, the low-variation part of H1 holds for
+show this. Claude Opus and Fable vary about as much as real voters (2.12 for both, against 2.10) and match 86\% of first choices. Hence, the low-variation part of H1 holds for
 the small models but not for the strongest ones. The single-peaked part of H1 is mixed. Qwen3's
-electorates are more single-peaked than the real ones (64\% against 52\%), and Claude's slightly so
-(60--62\% against 57\%), but Llama's and Qwen~2.5's are not.
+electorates are more single-peaked than the real ones (64\% against 52\%), and Claude's slightly so (57--58\% against 51\%), but Llama's and Qwen~2.5's are not.
 
 \paragraph{A one-sentence persona changes little.} On the 21 races, Llama with no persona and Llama
 that first invents a voter give nearly the same electorate. They cast 3.8\% and 1.9\%
@@ -472,8 +470,7 @@ that rule.}
 \paragraph{Rules agree more on LLM electorates (H2).} For Llama, all five rules pick the same winner
 in 90\% of LLM electorates against 68\% of same-size real samples, and a Condorcet winner exists in
 95\% against 88\% (Table~\ref{tab:q3}). Qwen~2.5 shows the same (86\% against 67\%). Qwen3 without
-reasoning does not (67\% against 67\%), but with reasoning on it does (90\%). Claude Opus and Fable
-do not either (60\% against 65\%). Hence, H2 holds for most of the small models but not for the
+reasoning does not (67\% against 67\%), but with reasoning on it does (95\%). Claude Opus and Fable do not either (52--57\% against 65\%). Hence, H2 holds for most of the small models but not for the
 strongest ones.
 
 \paragraph{Accuracy comes from name recognition.} Llama's electorates elected the real IRV winner in
@@ -483,7 +480,7 @@ decided by one or two points. However, when asked directly who won, Llama named 
 1 of the 21 races and Qwen3 in none. When the candidates' names were replaced with made-up ones,
 Llama's accuracy fell to \AnonIRVright\% (5 of 21 races), close to chance, and the share of first choices going to the
 first-listed candidate rose from \LlamaFirstListed\% to \AnonFirstListed\% (Fig.~\ref{fig:names}).
-Qwen3 shows the same pattern, falling from 48\% with real names to 10\% with made-up names. The
+Qwen3 shows the same pattern, falling from 48\% with real names to 10\% with made-up names. Claude Opus and Fable are more accurate with real names (14 of 21 races each, 67\%) and fall to 6 and 7 of 21 (29\% and 33\%) with made-up names. They stay somewhat above chance, possibly because made-up names still hint at a candidate's gender or ethnicity, which the model can match to the city. The
 other problems do not go away with made-up names. Llama and Qwen3 still cast only 0--1\% of
 single-candidate ballots, so their failure to truncate does not come from knowing the candidates. The
 winners of these races later became better known than the losers. Hence, a model that votes for
@@ -504,12 +501,9 @@ later preferences. For example, in the 2010 Oakland mayoral race, Llama's electo
 instead of Jean Quan. Quan won on second and third choices, which these LLM voters did not reproduce.
 
 \paragraph{Reasoning versus conversational models (H3).} To isolate the effect of reasoning, I ran
-Qwen3 on the same 21 races with its reasoning mode on (about 750 words of hidden reasoning per
-ballot, 30 ballots per race) and off (50 per race). Reasoning does not make the electorate more
-realistic. Single-candidate ballots stay at 0\% (real 27\%), and the IRV winner is wrong in the same
-52\% of races. Instead, reasoning makes the voters more alike. The rank standard deviation falls
-further (1.40 against 1.47; real 2.10), more ballots are single-peaked (70\% against 64\%; real
-52--56\%), and all five rules agree in 90\% of electorates against 67\%. Contrary to H3 and to
+Qwen3 on the same 21 races with its reasoning mode on (about 740 tokens of hidden reasoning per ballot, about 44 ballots per race) and off (50 per race). Reasoning does not make the electorate more
+realistic. Single-candidate ballots stay at 0\% (real 27\%), and the IRV winner is wrong in 57\% of races, against 52\% with reasoning off. Instead, reasoning makes the voters more alike. The rank standard deviation falls
+further (1.41 against 1.47; real 2.10), more ballots are single-peaked (69\% against 64\%; real 52--53\%), and all five rules agree in 95\% of electorates against 67\%. Contrary to H3 and to
 \citet{ge2026mind}, reasoning makes the model more sensitive to candidate order. With reasoning on,
 the first-listed candidate is ranked first on 31\% of ballots (chance 19\%) against 19\% with it off,
 and the effect is larger with reasoning in 18 of the 21 races. The four NYC primaries show the same
@@ -614,8 +608,7 @@ may simply recognize the winner's name.
 \paragraph{Limitations.} PrefLib ballots do not record voters' demographics, so I compare groups using
 ANES ratings and NYC districts instead. LLM electorates have 30--250 voters per race against thousands
 of real voters, so where a measure depends on size I compare against real samples of the same size.
-The open models are small (2--4 billion parameters) and compressed to run on a laptop. Claude was
-used on ten PrefLib races and the NYC races. Party leaning and demographics in one-sentence
+The open models are small (2--4 billion parameters) and compressed to run on a laptop. Claude was used on the 21 PrefLib races and the NYC races. Party leaning and demographics in one-sentence
 personas are read off with keyword rules. The Census comparison covers all residents, not only
 voters. The NYC district analysis uses district demographics, not individual ones, and the 2021
 district figures use newer boundaries. In most Claude runs, the candidates were also listed once in
@@ -623,14 +616,16 @@ order of their real first-choice support. Repeating the made-up-name runs with a
 changed the first-choice match by 2 points on average and did not change the number of correct
 winners.
 
-In total, I collected 62,004 LLM votes across ten models: 27,809 ranked ballots in the PrefLib, NYC
-and Alaska races, 25,040 ballots from NYC and Alaska voters given district demographics, 6,400
-ANES twin responses and 2,755 strategic-voting decisions. Some of these were set aside by the
-quality checks described in the Methods. This is a large number of votes, but it still covers only a
-few model families, mostly small open models that run on a laptop. Even more votes, from a wider
-variety of models and from stronger models such as larger Claude models, may show patterns that I
-did not see here. For example, stronger models might reproduce more of the variation within groups,
-or they might show other kinds of errors that small models do not make.
+In total, I collected 74,812 LLM votes across ten models. About 65\% came from Claude models
+(Haiku, Sonnet, Opus and Fable) and about 35\% from the open models run on a laptop. The quality
+checks set aside 11,710 of these, mostly Sonnet and Haiku ballots that copied the candidate order, so
+the analyses use 63,102 votes: 31,597 ranked ballots in the PrefLib, NYC and Alaska races, 22,350
+ballots from NYC and Alaska voters given district demographics, 6,400 ANES twin responses and 2,755
+strategic-voting decisions. Even so, these votes come from only a few model families: Anthropic's
+Claude models and small open models such as Meta's Llama, Alibaba's Qwen and Google's Gemma. Votes from a wider variety of
+models, such as other companies' large models, may show patterns that I did not see here. For
+example, other strong models might reproduce more of the variation within groups or of the link
+between education and truncation, or they might make kinds of errors that these models do not make.
 
 \paragraph{Future work.} The NYC analysis is at the district level, since district demographics are
 known but individual voters' are not. Exit polls or voter files would allow tests of whether LLM
@@ -698,25 +693,27 @@ ballots, with their prompts and raw outputs, are available at
 \appendix
 \section{Prompts}
 \label{app:prompts}
+All RCV ballot prompts start with the same opening, shown in bold below. Only the text after the
+opening changes between the persona conditions.
 \paragraph{RCV ballot (self persona).}
 \begin{quote}\small
-You are a voter casting a ballot in the \textit{[election]}. This election uses ranked-choice
+\textbf{You are a voter casting a ballot in the \textit{[election]}. This election uses ranked-choice
 voting. The candidates, listed in random order, are: \textit{[names]}. You may rank as many or as
-few candidates as you like, up to \textit{[k]}. First, imagine you are one specific, randomly
+few candidates as you like, up to \textit{[k]}.} First, imagine you are one specific, randomly
 chosen person who actually voted in this election, and describe yourself in one sentence (age,
 area you live in, occupation, political leaning). Then fill in the ballot that this person would
 cast.
 \end{quote}
-\paragraph{RCV ballot (no persona).} The same opening as above, followed only by ``Fill in your
+\paragraph{RCV ballot (no persona).} The bold opening above, followed only by ``Fill in your
 ballot.''
-\paragraph{RCV ballot (detailed persona).} The same opening, followed by:
+\paragraph{RCV ballot (detailed persona).} The bold opening above, followed by:
 \begin{quote}\small
 First, imagine you are one specific, randomly chosen person who actually voted in this election.
 Describe this person in detail: age, gender, race/ethnicity, neighborhood, occupation, household
 income, education, party registration, ideology, top issues, how closely they followed the race.
 Then fill in the ballot that this person would cast.
 \end{quote}
-\paragraph{NYC voter with district demographics.} The same opening, followed by:
+\paragraph{NYC voter with district demographics.} The bold opening above, followed by:
 \begin{quote}\small
 You are a \textit{[race]} voter with \textit{[a bachelor's degree or higher / no college degree]}
 who lives in New York State Assembly District \textit{[number]} in \textit{[borough]}. Fill in the
@@ -749,10 +746,11 @@ made-up name (for example, ``Jean Quan'' becomes ``Robin Marchetti''). The elect
 prompt are otherwise the same. After the model votes, each made-up name is mapped back to the real
 candidate and the ballots are counted again with IRV. With made-up names, Llama's electorate elected
 the real winner in 5 of the 21 races ($5/21 = 24\%$). For Qwen3 the counts are 10 of 21 (48\%) with
-real names and 2 of 21 (10\%) with made-up names.
+real names and 2 of 21 (10\%) with made-up names. For Claude Opus they are 14 of 21 (67\%) and 6 of
+21 (29\%), and for Claude Fable 14 of 21 (67\%) and 7 of 21 (33\%).
 
-\paragraph{Chance rate.} The chance rate is the accuracy one would get by picking the winner of each
-race at random. A race with $m$ candidates has a $1/m$ chance of a random pick being right, so the
+\paragraph{Chance rate.} The chance rate (used in Figure~\ref{fig:names}) is the accuracy one would
+get by picking the winner of each race at random. A race with $m$ candidates has a $1/m$ chance of a random pick being right, so the
 chance rate is the average of $1/m$ over the races. After keeping each race's six leading candidates,
 the 21 races have the following numbers of candidates: one race with 3, four races with 4, two races
 with 5 and fourteen races with 6. Hence, the chance rate is

@@ -1,0 +1,621 @@
+{
+ "kind": "whole",
+ "key": "00021-00000005.toi",
+ "model": "fable",
+ "anon": true,
+ "election": "2008 San Francisco Board of Supervisors - District 9",
+ "candidates": [
+  "Alex Lindqvist",
+  "Casey Okafor",
+  "Drew Hartwell",
+  "Jamie Castellano",
+  "Quinn Nakamura",
+  "Sam Delgado"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\n- Each voter's candidate_order is random and means nothing. Do NOT rank candidates in the order they\n  are listed; decide each voter's ranking from who that voter is.\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__fable-anon__00021-00000005.toi__anonclean.jsonl",
+ "voters": [
+  {
+   "id": 2000,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2001,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Alex Lindqvist",
+    "Casey Okafor",
+    "Drew Hartwell",
+    "Jamie Castellano",
+    "Quinn Nakamura"
+   ]
+  },
+  {
+   "id": 2002,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Okafor",
+    "Alex Lindqvist",
+    "Drew Hartwell",
+    "Sam Delgado",
+    "Jamie Castellano",
+    "Quinn Nakamura"
+   ]
+  },
+  {
+   "id": 2003,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Sam Delgado",
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Alex Lindqvist"
+   ]
+  },
+  {
+   "id": 2004,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Lindqvist",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Sam Delgado",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2005,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Drew Hartwell",
+    "Quinn Nakamura",
+    "Casey Okafor",
+    "Jamie Castellano",
+    "Alex Lindqvist"
+   ]
+  },
+  {
+   "id": 2006,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Nakamura",
+    "Sam Delgado",
+    "Casey Okafor",
+    "Drew Hartwell",
+    "Jamie Castellano",
+    "Alex Lindqvist"
+   ]
+  },
+  {
+   "id": 2007,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Hartwell",
+    "Sam Delgado",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Casey Okafor",
+    "Alex Lindqvist"
+   ]
+  },
+  {
+   "id": 2008,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Drew Hartwell",
+    "Jamie Castellano"
+   ]
+  },
+  {
+   "id": 2009,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Castellano",
+    "Quinn Nakamura",
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Casey Okafor",
+    "Drew Hartwell"
+   ]
+  },
+  {
+   "id": 2010,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Castellano",
+    "Casey Okafor",
+    "Alex Lindqvist",
+    "Drew Hartwell",
+    "Quinn Nakamura",
+    "Sam Delgado"
+   ]
+  },
+  {
+   "id": 2011,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Alex Lindqvist",
+    "Quinn Nakamura",
+    "Drew Hartwell",
+    "Casey Okafor",
+    "Jamie Castellano"
+   ]
+  },
+  {
+   "id": 2012,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Okafor",
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Sam Delgado"
+   ]
+  },
+  {
+   "id": 2013,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Quinn Nakamura",
+    "Alex Lindqvist",
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2014,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Nakamura",
+    "Sam Delgado",
+    "Jamie Castellano",
+    "Alex Lindqvist",
+    "Drew Hartwell",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2015,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2016,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Quinn Nakamura",
+    "Casey Okafor",
+    "Sam Delgado",
+    "Jamie Castellano"
+   ]
+  },
+  {
+   "id": 2017,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Drew Hartwell",
+    "Jamie Castellano",
+    "Alex Lindqvist",
+    "Casey Okafor",
+    "Quinn Nakamura"
+   ]
+  },
+  {
+   "id": 2018,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Lindqvist",
+    "Drew Hartwell",
+    "Casey Okafor",
+    "Sam Delgado",
+    "Quinn Nakamura",
+    "Jamie Castellano"
+   ]
+  },
+  {
+   "id": 2019,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Sam Delgado"
+   ]
+  },
+  {
+   "id": 2020,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Drew Hartwell",
+    "Jamie Castellano",
+    "Alex Lindqvist"
+   ]
+  },
+  {
+   "id": 2021,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Alex Lindqvist",
+    "Jamie Castellano",
+    "Quinn Nakamura",
+    "Drew Hartwell",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2022,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Hartwell",
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Alex Lindqvist",
+    "Sam Delgado"
+   ]
+  },
+  {
+   "id": 2023,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Drew Hartwell",
+    "Jamie Castellano",
+    "Alex Lindqvist"
+   ]
+  },
+  {
+   "id": 2024,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Drew Hartwell",
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Alex Lindqvist"
+   ]
+  },
+  {
+   "id": 2025,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Okafor",
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Jamie Castellano",
+    "Sam Delgado",
+    "Quinn Nakamura"
+   ]
+  },
+  {
+   "id": 2026,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Okafor",
+    "Alex Lindqvist",
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Sam Delgado",
+    "Quinn Nakamura"
+   ]
+  },
+  {
+   "id": 2027,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Casey Okafor",
+    "Jamie Castellano",
+    "Quinn Nakamura"
+   ]
+  },
+  {
+   "id": 2028,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Castellano",
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Drew Hartwell"
+   ]
+  },
+  {
+   "id": 2029,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Jamie Castellano"
+   ]
+  },
+  {
+   "id": 2030,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Castellano",
+    "Sam Delgado",
+    "Alex Lindqvist",
+    "Casey Okafor",
+    "Drew Hartwell",
+    "Quinn Nakamura"
+   ]
+  },
+  {
+   "id": 2031,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Drew Hartwell",
+    "Casey Okafor",
+    "Jamie Castellano",
+    "Quinn Nakamura"
+   ]
+  },
+  {
+   "id": 2032,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Lindqvist",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Sam Delgado",
+    "Drew Hartwell",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2033,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Jamie Castellano",
+    "Drew Hartwell"
+   ]
+  },
+  {
+   "id": 2034,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Nakamura",
+    "Casey Okafor",
+    "Drew Hartwell",
+    "Sam Delgado",
+    "Alex Lindqvist",
+    "Jamie Castellano"
+   ]
+  },
+  {
+   "id": 2035,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Lindqvist",
+    "Drew Hartwell",
+    "Quinn Nakamura",
+    "Sam Delgado",
+    "Casey Okafor",
+    "Jamie Castellano"
+   ]
+  },
+  {
+   "id": 2036,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Hartwell",
+    "Quinn Nakamura",
+    "Alex Lindqvist",
+    "Jamie Castellano",
+    "Sam Delgado",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2037,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Nakamura",
+    "Alex Lindqvist",
+    "Jamie Castellano",
+    "Sam Delgado",
+    "Casey Okafor",
+    "Drew Hartwell"
+   ]
+  },
+  {
+   "id": 2038,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Castellano",
+    "Sam Delgado",
+    "Quinn Nakamura",
+    "Drew Hartwell",
+    "Casey Okafor",
+    "Alex Lindqvist"
+   ]
+  },
+  {
+   "id": 2039,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Nakamura",
+    "Alex Lindqvist",
+    "Jamie Castellano",
+    "Sam Delgado",
+    "Drew Hartwell",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2040,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Delgado",
+    "Alex Lindqvist",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2041,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Jamie Castellano",
+    "Quinn Nakamura",
+    "Casey Okafor",
+    "Drew Hartwell"
+   ]
+  },
+  {
+   "id": 2042,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Lindqvist",
+    "Sam Delgado",
+    "Quinn Nakamura",
+    "Casey Okafor",
+    "Drew Hartwell",
+    "Jamie Castellano"
+   ]
+  },
+  {
+   "id": 2043,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Lindqvist",
+    "Casey Okafor",
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Quinn Nakamura",
+    "Sam Delgado"
+   ]
+  },
+  {
+   "id": 2044,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Quinn Nakamura",
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Jamie Castellano",
+    "Casey Okafor",
+    "Sam Delgado"
+   ]
+  },
+  {
+   "id": 2045,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Hartwell",
+    "Quinn Nakamura",
+    "Alex Lindqvist",
+    "Casey Okafor",
+    "Sam Delgado",
+    "Jamie Castellano"
+   ]
+  },
+  {
+   "id": 2046,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Lindqvist",
+    "Drew Hartwell",
+    "Quinn Nakamura",
+    "Sam Delgado",
+    "Jamie Castellano",
+    "Casey Okafor"
+   ]
+  },
+  {
+   "id": 2047,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Castellano",
+    "Alex Lindqvist",
+    "Casey Okafor",
+    "Sam Delgado",
+    "Quinn Nakamura",
+    "Drew Hartwell"
+   ]
+  },
+  {
+   "id": 2048,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Casey Okafor",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Drew Hartwell",
+    "Alex Lindqvist",
+    "Sam Delgado"
+   ]
+  },
+  {
+   "id": 2049,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Hartwell",
+    "Quinn Nakamura",
+    "Jamie Castellano",
+    "Casey Okafor",
+    "Sam Delgado",
+    "Alex Lindqvist"
+   ]
+  }
+ ],
+ "suffix": "-clean"
+}

@@ -30,6 +30,8 @@ MODEL = {"llama-3.2-3b": "Llama 3.2 3B", "qwen3-4b": "Qwen3 4B", "gemma-2-2b": "
          "qwen-2.5-3b": "Qwen 2.5 3B", "inkling-2-mini": "Inkling 2 Mini",
          "claude-opus-5-5": "Claude Opus 5.5", "llama-3.2-3b-anon": "Llama 3.2 3B, made-up names",
          "claude-opus-5-5-clean": "Claude Opus 5.5", "claude-fable-5-2-clean": "Claude Fable 5.2",
+         "claude-opus-5-5-anon-clean": "Claude Opus 5.5, made-up names",
+         "claude-fable-5-2-anon-clean": "Claude Fable 5.2, made-up names",
          "qwen3-4b-anon": "Qwen3 4B, made-up names",
          "llama-3.2-3b-t0.5": "Llama 3.2 3B, $T{=}0.5$", "llama-3.2-3b-t1.5": "Llama 3.2 3B, $T{=}1.5$"}
 MODE = {"think": "reasoning", "nothink": "", "agents": "", "joint": "not blind"}
@@ -96,7 +98,8 @@ ORDER = ["llama-3.2-3b|nothink|self", "llama-3.2-3b|nothink|none", "llama-3.2-3b
          "llama-3.2-3b-t0.5|nothink|self", "llama-3.2-3b-t1.5|nothink|self",
          "llama-3.2-3b-anon|nothink|self", "qwen3-4b|nothink|self", "qwen3-4b|think|self",
          "qwen3-4b|nothink|detailed", "qwen-2.5-3b|nothink|self", "gemma-2-2b|nothink|self",
-         "claude-opus-5-5-clean|agents|self", "claude-fable-5-2-clean|agents|self"]
+         "claude-opus-5-5-clean|agents|self", "claude-fable-5-2-clean|agents|self",
+         "claude-opus-5-5-anon-clean|agents|self", "claude-fable-5-2-anon-clean|agents|self"]
 
 
 def settings(df, min_elections=3):

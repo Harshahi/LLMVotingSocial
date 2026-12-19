@@ -1,8 +1,20 @@
 setting,city,race,census_pct,persona_pct,race_known_pct
+claude-fable-5-2-clean__agents__self,"Oakland, CA",White,25.9,26.666666666666668,60.0
+claude-fable-5-2-clean__agents__self,"Oakland, CA",Black,27.0,40.0,60.0
+claude-fable-5-2-clean__agents__self,"Oakland, CA",Hispanic,25.4,17.333333333333336,60.0
+claude-fable-5-2-clean__agents__self,"Oakland, CA",Asian,17.0,16.0,60.0
 claude-fable-5-2__agents__self,"Oakland, CA",White,25.9,20.689655172413794,65.25
 claude-fable-5-2__agents__self,"Oakland, CA",Black,27.0,45.593869731800766,65.25
 claude-fable-5-2__agents__self,"Oakland, CA",Hispanic,25.4,24.137931034482758,65.25
 claude-fable-5-2__agents__self,"Oakland, CA",Asian,17.0,9.578544061302683,65.25
+claude-opus-5-5-anon-clean__agents__self,"Oakland, CA",White,25.9,23.809523809523807,52.5
+claude-opus-5-5-anon-clean__agents__self,"Oakland, CA",Black,27.0,35.23809523809524,52.5
+claude-opus-5-5-anon-clean__agents__self,"Oakland, CA",Hispanic,25.4,20.952380952380953,52.5
+claude-opus-5-5-anon-clean__agents__self,"Oakland, CA",Asian,17.0,20.0,52.5
+claude-opus-5-5-clean__agents__self,"Oakland, CA",White,25.9,30.263157894736842,60.8
+claude-opus-5-5-clean__agents__self,"Oakland, CA",Black,27.0,38.81578947368421,60.8
+claude-opus-5-5-clean__agents__self,"Oakland, CA",Hispanic,25.4,13.815789473684212,60.8
+claude-opus-5-5-clean__agents__self,"Oakland, CA",Asian,17.0,17.105263157894736,60.8
 claude-opus-5-5__agents__detailed,"Oakland, CA",White,25.9,48.0,100.0
 claude-opus-5-5__agents__detailed,"Oakland, CA",Black,27.0,30.0,100.0
 claude-opus-5-5__agents__detailed,"Oakland, CA",Hispanic,25.4,8.0,100.0

@@ -1,0 +1,621 @@
+{
+ "kind": "whole",
+ "key": "00021-00000013.toi",
+ "model": "opus",
+ "anon": false,
+ "election": "2012 San Francisco Board of Supervisors - District 5",
+ "candidates": [
+  "Christina Olague",
+  "Daniel Everett",
+  "John Rizzo",
+  "Julian Davis",
+  "London Breed",
+  "Thea Selby"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\n- Each voter's candidate_order is random and means nothing. Do NOT rank candidates in the order they\n  are listed; decide each voter's ranking from who that voter is.\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__opus__00021-00000013.toi__clean.jsonl",
+ "voters": [
+  {
+   "id": 1000,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "London Breed",
+    "Daniel Everett",
+    "Julian Davis",
+    "Christina Olague",
+    "John Rizzo",
+    "Thea Selby"
+   ]
+  },
+  {
+   "id": 1001,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "Daniel Everett",
+    "Thea Selby",
+    "John Rizzo",
+    "Julian Davis",
+    "London Breed"
+   ]
+  },
+  {
+   "id": 1002,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "London Breed",
+    "Julian Davis",
+    "Christina Olague",
+    "John Rizzo",
+    "Daniel Everett",
+    "Thea Selby"
+   ]
+  },
+  {
+   "id": 1003,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Daniel Everett",
+    "London Breed",
+    "Julian Davis",
+    "Thea Selby",
+    "Christina Olague"
+   ]
+  },
+  {
+   "id": 1004,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "London Breed",
+    "Daniel Everett",
+    "Julian Davis",
+    "Thea Selby",
+    "John Rizzo",
+    "Christina Olague"
+   ]
+  },
+  {
+   "id": 1005,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "Daniel Everett",
+    "Julian Davis",
+    "John Rizzo",
+    "Thea Selby",
+    "London Breed"
+   ]
+  },
+  {
+   "id": 1006,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Thea Selby",
+    "Julian Davis",
+    "John Rizzo",
+    "Christina Olague",
+    "London Breed",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1007,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian Davis",
+    "Christina Olague",
+    "Daniel Everett",
+    "London Breed",
+    "John Rizzo",
+    "Thea Selby"
+   ]
+  },
+  {
+   "id": 1008,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Julian Davis",
+    "London Breed",
+    "Christina Olague",
+    "Daniel Everett",
+    "Thea Selby"
+   ]
+  },
+  {
+   "id": 1009,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Daniel Everett",
+    "Thea Selby",
+    "London Breed",
+    "John Rizzo",
+    "Julian Davis",
+    "Christina Olague"
+   ]
+  },
+  {
+   "id": 1010,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Julian Davis",
+    "Daniel Everett",
+    "Thea Selby",
+    "Christina Olague",
+    "London Breed"
+   ]
+  },
+  {
+   "id": 1011,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian Davis",
+    "Daniel Everett",
+    "London Breed",
+    "Thea Selby",
+    "Christina Olague",
+    "John Rizzo"
+   ]
+  },
+  {
+   "id": 1012,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Thea Selby",
+    "Daniel Everett",
+    "Julian Davis",
+    "Christina Olague",
+    "London Breed"
+   ]
+  },
+  {
+   "id": 1013,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Daniel Everett",
+    "Julian Davis",
+    "John Rizzo",
+    "Thea Selby",
+    "Christina Olague",
+    "London Breed"
+   ]
+  },
+  {
+   "id": 1014,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Christina Olague",
+    "Thea Selby",
+    "Julian Davis",
+    "London Breed",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1015,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Julian Davis",
+    "Christina Olague",
+    "London Breed",
+    "Thea Selby",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1016,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian Davis",
+    "John Rizzo",
+    "Daniel Everett",
+    "Thea Selby",
+    "London Breed",
+    "Christina Olague"
+   ]
+  },
+  {
+   "id": 1017,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Thea Selby",
+    "London Breed",
+    "John Rizzo",
+    "Julian Davis",
+    "Daniel Everett",
+    "Christina Olague"
+   ]
+  },
+  {
+   "id": 1018,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "London Breed",
+    "Julian Davis",
+    "Christina Olague",
+    "Daniel Everett",
+    "Thea Selby",
+    "John Rizzo"
+   ]
+  },
+  {
+   "id": 1019,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Daniel Everett",
+    "Thea Selby",
+    "London Breed",
+    "Julian Davis",
+    "Christina Olague"
+   ]
+  },
+  {
+   "id": 1020,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Thea Selby",
+    "Christina Olague",
+    "Daniel Everett",
+    "Julian Davis",
+    "London Breed",
+    "John Rizzo"
+   ]
+  },
+  {
+   "id": 1021,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Julian Davis",
+    "Thea Selby",
+    "Daniel Everett",
+    "Christina Olague",
+    "London Breed"
+   ]
+  },
+  {
+   "id": 1022,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "London Breed",
+    "Thea Selby",
+    "Christina Olague",
+    "Daniel Everett",
+    "Julian Davis"
+   ]
+  },
+  {
+   "id": 1023,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Daniel Everett",
+    "Christina Olague",
+    "Thea Selby",
+    "Julian Davis",
+    "London Breed",
+    "John Rizzo"
+   ]
+  },
+  {
+   "id": 1024,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "London Breed",
+    "Thea Selby",
+    "Christina Olague",
+    "Daniel Everett",
+    "Julian Davis"
+   ]
+  },
+  {
+   "id": 1025,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Daniel Everett",
+    "Julian Davis",
+    "John Rizzo",
+    "London Breed",
+    "Christina Olague",
+    "Thea Selby"
+   ]
+  },
+  {
+   "id": 1026,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Thea Selby",
+    "London Breed",
+    "Daniel Everett",
+    "John Rizzo",
+    "Christina Olague",
+    "Julian Davis"
+   ]
+  },
+  {
+   "id": 1027,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "London Breed",
+    "Julian Davis",
+    "Christina Olague",
+    "Thea Selby",
+    "Daniel Everett",
+    "John Rizzo"
+   ]
+  },
+  {
+   "id": 1028,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "London Breed",
+    "Julian Davis",
+    "Thea Selby",
+    "John Rizzo",
+    "Christina Olague",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1029,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "Daniel Everett",
+    "John Rizzo",
+    "Julian Davis",
+    "London Breed",
+    "Thea Selby"
+   ]
+  },
+  {
+   "id": 1030,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Daniel Everett",
+    "John Rizzo",
+    "London Breed",
+    "Thea Selby",
+    "Julian Davis",
+    "Christina Olague"
+   ]
+  },
+  {
+   "id": 1031,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "London Breed",
+    "Thea Selby",
+    "Daniel Everett",
+    "Julian Davis",
+    "John Rizzo"
+   ]
+  },
+  {
+   "id": 1032,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "Julian Davis",
+    "John Rizzo",
+    "London Breed",
+    "Daniel Everett",
+    "Thea Selby"
+   ]
+  },
+  {
+   "id": 1033,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "London Breed",
+    "Julian Davis",
+    "Daniel Everett",
+    "Christina Olague",
+    "Thea Selby"
+   ]
+  },
+  {
+   "id": 1034,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "Julian Davis",
+    "John Rizzo",
+    "London Breed",
+    "Thea Selby",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1035,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Thea Selby",
+    "London Breed",
+    "John Rizzo",
+    "Christina Olague",
+    "Julian Davis",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1036,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Daniel Everett",
+    "Thea Selby",
+    "Julian Davis",
+    "John Rizzo",
+    "Christina Olague",
+    "London Breed"
+   ]
+  },
+  {
+   "id": 1037,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Daniel Everett",
+    "London Breed",
+    "Julian Davis",
+    "Thea Selby",
+    "John Rizzo",
+    "Christina Olague"
+   ]
+  },
+  {
+   "id": 1038,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Daniel Everett",
+    "Thea Selby",
+    "London Breed",
+    "Julian Davis",
+    "Christina Olague"
+   ]
+  },
+  {
+   "id": 1039,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "London Breed",
+    "Julian Davis",
+    "Thea Selby",
+    "John Rizzo",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1040,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "Julian Davis",
+    "Thea Selby",
+    "Daniel Everett",
+    "John Rizzo",
+    "London Breed"
+   ]
+  },
+  {
+   "id": 1041,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Thea Selby",
+    "London Breed",
+    "Christina Olague",
+    "Daniel Everett",
+    "Julian Davis"
+   ]
+  },
+  {
+   "id": 1042,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "London Breed",
+    "Thea Selby",
+    "John Rizzo",
+    "Christina Olague",
+    "Julian Davis",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1043,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Christina Olague",
+    "Thea Selby",
+    "Daniel Everett",
+    "London Breed",
+    "Julian Davis"
+   ]
+  },
+  {
+   "id": 1044,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "London Breed",
+    "Thea Selby",
+    "Julian Davis",
+    "John Rizzo",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1045,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Daniel Everett",
+    "Thea Selby",
+    "Julian Davis",
+    "London Breed",
+    "Christina Olague",
+    "John Rizzo"
+   ]
+  },
+  {
+   "id": 1046,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Daniel Everett",
+    "Christina Olague",
+    "London Breed",
+    "Thea Selby",
+    "Julian Davis",
+    "John Rizzo"
+   ]
+  },
+  {
+   "id": 1047,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Rizzo",
+    "Christina Olague",
+    "Daniel Everett",
+    "Thea Selby",
+    "Julian Davis",
+    "London Breed"
+   ]
+  },
+  {
+   "id": 1048,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julian Davis",
+    "Christina Olague",
+    "London Breed",
+    "Thea Selby",
+    "John Rizzo",
+    "Daniel Everett"
+   ]
+  },
+  {
+   "id": 1049,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Christina Olague",
+    "Julian Davis",
+    "Daniel Everett",
+    "London Breed",
+    "Thea Selby",
+    "John Rizzo"
+   ]
+  }
+ ],
+ "suffix": "-clean"
+}

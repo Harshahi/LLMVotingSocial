@@ -1,0 +1,621 @@
+{
+ "kind": "whole",
+ "key": "00021-00000011.toi",
+ "model": "fable",
+ "anon": true,
+ "election": "2011 San Francisco Mayor",
+ "candidates": [
+  "Alex Hartwell",
+  "Drew Vasquez",
+  "Jamie Delgado",
+  "Jordan Nakamura",
+  "Robin Marchetti",
+  "Sam Lindqvist"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\n- Each voter's candidate_order is random and means nothing. Do NOT rank candidates in the order they\n  are listed; decide each voter's ranking from who that voter is.\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__fable-anon__00021-00000011.toi__anonclean.jsonl",
+ "voters": [
+  {
+   "id": 2000,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Nakamura",
+    "Drew Vasquez",
+    "Robin Marchetti",
+    "Jamie Delgado",
+    "Alex Hartwell",
+    "Sam Lindqvist"
+   ]
+  },
+  {
+   "id": 2001,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Robin Marchetti",
+    "Sam Lindqvist",
+    "Alex Hartwell",
+    "Jordan Nakamura"
+   ]
+  },
+  {
+   "id": 2002,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2003,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 2004,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2005,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Nakamura",
+    "Sam Lindqvist",
+    "Alex Hartwell",
+    "Robin Marchetti",
+    "Jamie Delgado",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2006,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Robin Marchetti",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2007,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Alex Hartwell",
+    "Robin Marchetti",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2008,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Jamie Delgado",
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2009,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Alex Hartwell"
+   ]
+  },
+  {
+   "id": 2010,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Nakamura",
+    "Alex Hartwell",
+    "Jamie Delgado",
+    "Sam Lindqvist",
+    "Robin Marchetti",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2011,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Alex Hartwell"
+   ]
+  },
+  {
+   "id": 2012,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Drew Vasquez",
+    "Alex Hartwell",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 2013,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Jordan Nakamura",
+    "Jamie Delgado",
+    "Alex Hartwell",
+    "Robin Marchetti",
+    "Sam Lindqvist"
+   ]
+  },
+  {
+   "id": 2014,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Jamie Delgado",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2015,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2016,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Jordan Nakamura"
+   ]
+  },
+  {
+   "id": 2017,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Jordan Nakamura",
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2018,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Sam Lindqvist",
+    "Alex Hartwell",
+    "Robin Marchetti",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2019,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Alex Hartwell"
+   ]
+  },
+  {
+   "id": 2020,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Jordan Nakamura"
+   ]
+  },
+  {
+   "id": 2021,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2022,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robin Marchetti",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Alex Hartwell"
+   ]
+  },
+  {
+   "id": 2023,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Sam Lindqvist",
+    "Drew Vasquez",
+    "Alex Hartwell",
+    "Robin Marchetti",
+    "Jordan Nakamura"
+   ]
+  },
+  {
+   "id": 2024,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Jamie Delgado",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2025,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Nakamura",
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2026,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 2027,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robin Marchetti",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Alex Hartwell",
+    "Jordan Nakamura"
+   ]
+  },
+  {
+   "id": 2028,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Nakamura",
+    "Jamie Delgado",
+    "Sam Lindqvist",
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2029,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Sam Lindqvist"
+   ]
+  },
+  {
+   "id": 2030,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Nakamura",
+    "Drew Vasquez",
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 2031,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Jordan Nakamura",
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2032,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Robin Marchetti",
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Drew Vasquez",
+    "Sam Lindqvist"
+   ]
+  },
+  {
+   "id": 2033,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Sam Lindqvist"
+   ]
+  },
+  {
+   "id": 2034,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Jordan Nakamura",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Sam Lindqvist"
+   ]
+  },
+  {
+   "id": 2035,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Drew Vasquez",
+    "Alex Hartwell",
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Sam Lindqvist",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2036,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Robin Marchetti",
+    "Jordan Nakamura",
+    "Jamie Delgado"
+   ]
+  },
+  {
+   "id": 2037,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2038,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2039,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Jordan Nakamura",
+    "Sam Lindqvist"
+   ]
+  },
+  {
+   "id": 2040,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Lindqvist",
+    "Alex Hartwell",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Jordan Nakamura",
+    "Robin Marchetti"
+   ]
+  },
+  {
+   "id": 2041,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Jordan Nakamura",
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2042,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Nakamura",
+    "Sam Lindqvist",
+    "Drew Vasquez",
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Alex Hartwell"
+   ]
+  },
+  {
+   "id": 2043,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jordan Nakamura",
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Robin Marchetti",
+    "Alex Hartwell"
+   ]
+  },
+  {
+   "id": 2044,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Alex Hartwell",
+    "Robin Marchetti",
+    "Drew Vasquez",
+    "Sam Lindqvist",
+    "Jordan Nakamura"
+   ]
+  },
+  {
+   "id": 2045,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Alex Hartwell",
+    "Jordan Nakamura",
+    "Robin Marchetti",
+    "Sam Lindqvist",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2046,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Jordan Nakamura",
+    "Sam Lindqvist"
+   ]
+  },
+  {
+   "id": 2047,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Sam Lindqvist",
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Jordan Nakamura",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2048,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Jamie Delgado",
+    "Robin Marchetti",
+    "Alex Hartwell",
+    "Sam Lindqvist",
+    "Jordan Nakamura",
+    "Drew Vasquez"
+   ]
+  },
+  {
+   "id": 2049,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Alex Hartwell",
+    "Jamie Delgado",
+    "Drew Vasquez",
+    "Robin Marchetti",
+    "Jordan Nakamura",
+    "Sam Lindqvist"
+   ]
+  }
+ ],
+ "suffix": "-clean"
+}

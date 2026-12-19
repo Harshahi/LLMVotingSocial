@@ -1,0 +1,621 @@
+{
+ "kind": "whole",
+ "key": "00021-00000002.toi",
+ "model": "opus",
+ "anon": false,
+ "election": "2008 San Francisco Board of Supervisors - District 11",
+ "candidates": [
+  "Ahsha Safai",
+  "John Avalos",
+  "Julio Ramos",
+  "Mary Goodnature",
+  "Myrna Lim",
+  "Randy Knox"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\n- Each voter's candidate_order is random and means nothing. Do NOT rank candidates in the order they\n  are listed; decide each voter's ranking from who that voter is.\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__opus__00021-00000002.toi__clean.jsonl",
+ "voters": [
+  {
+   "id": 1000,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Randy Knox",
+    "Julio Ramos",
+    "Mary Goodnature",
+    "John Avalos"
+   ]
+  },
+  {
+   "id": 1001,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Avalos",
+    "Ahsha Safai",
+    "Julio Ramos",
+    "Randy Knox",
+    "Mary Goodnature",
+    "Myrna Lim"
+   ]
+  },
+  {
+   "id": 1002,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Goodnature",
+    "John Avalos",
+    "Randy Knox",
+    "Julio Ramos",
+    "Myrna Lim",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1003,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ahsha Safai",
+    "Randy Knox",
+    "Myrna Lim",
+    "John Avalos",
+    "Julio Ramos",
+    "Mary Goodnature"
+   ]
+  },
+  {
+   "id": 1004,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Mary Goodnature",
+    "Randy Knox",
+    "John Avalos",
+    "Myrna Lim"
+   ]
+  },
+  {
+   "id": 1005,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Myrna Lim",
+    "Julio Ramos",
+    "Mary Goodnature",
+    "Ahsha Safai",
+    "Randy Knox",
+    "John Avalos"
+   ]
+  },
+  {
+   "id": 1006,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Mary Goodnature",
+    "Julio Ramos",
+    "John Avalos",
+    "Ahsha Safai",
+    "Myrna Lim"
+   ]
+  },
+  {
+   "id": 1007,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Avalos",
+    "Julio Ramos",
+    "Mary Goodnature",
+    "Myrna Lim",
+    "Randy Knox",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1008,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Mary Goodnature",
+    "John Avalos",
+    "Julio Ramos",
+    "Randy Knox"
+   ]
+  },
+  {
+   "id": 1009,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Randy Knox",
+    "John Avalos",
+    "Mary Goodnature"
+   ]
+  },
+  {
+   "id": 1010,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Myrna Lim",
+    "Mary Goodnature",
+    "Randy Knox",
+    "Ahsha Safai",
+    "John Avalos",
+    "Julio Ramos"
+   ]
+  },
+  {
+   "id": 1011,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Mary Goodnature",
+    "Ahsha Safai",
+    "Julio Ramos",
+    "John Avalos",
+    "Myrna Lim"
+   ]
+  },
+  {
+   "id": 1012,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julio Ramos",
+    "Ahsha Safai",
+    "John Avalos",
+    "Myrna Lim",
+    "Randy Knox",
+    "Mary Goodnature"
+   ]
+  },
+  {
+   "id": 1013,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Mary Goodnature",
+    "John Avalos",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Julio Ramos"
+   ]
+  },
+  {
+   "id": 1014,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Julio Ramos",
+    "Ahsha Safai",
+    "John Avalos",
+    "Mary Goodnature",
+    "Myrna Lim"
+   ]
+  },
+  {
+   "id": 1015,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Randy Knox",
+    "Julio Ramos",
+    "John Avalos",
+    "Mary Goodnature"
+   ]
+  },
+  {
+   "id": 1016,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Avalos",
+    "Julio Ramos",
+    "Mary Goodnature",
+    "Ahsha Safai",
+    "Randy Knox",
+    "Myrna Lim"
+   ]
+  },
+  {
+   "id": 1017,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Mary Goodnature",
+    "John Avalos",
+    "Randy Knox"
+   ]
+  },
+  {
+   "id": 1018,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Avalos",
+    "Myrna Lim",
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Mary Goodnature",
+    "Randy Knox"
+   ]
+  },
+  {
+   "id": 1019,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ahsha Safai",
+    "John Avalos",
+    "Randy Knox",
+    "Mary Goodnature",
+    "Myrna Lim",
+    "Julio Ramos"
+   ]
+  },
+  {
+   "id": 1020,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Goodnature",
+    "Ahsha Safai",
+    "Randy Knox",
+    "Myrna Lim",
+    "Julio Ramos",
+    "John Avalos"
+   ]
+  },
+  {
+   "id": 1021,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julio Ramos",
+    "John Avalos",
+    "Mary Goodnature",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Randy Knox"
+   ]
+  },
+  {
+   "id": 1022,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Goodnature",
+    "Julio Ramos",
+    "Myrna Lim",
+    "Randy Knox",
+    "Ahsha Safai",
+    "John Avalos"
+   ]
+  },
+  {
+   "id": 1023,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Randy Knox",
+    "John Avalos",
+    "Mary Goodnature",
+    "Julio Ramos"
+   ]
+  },
+  {
+   "id": 1024,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Goodnature",
+    "Ahsha Safai",
+    "Julio Ramos",
+    "Myrna Lim",
+    "John Avalos",
+    "Randy Knox"
+   ]
+  },
+  {
+   "id": 1025,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Myrna Lim",
+    "John Avalos",
+    "Randy Knox",
+    "Mary Goodnature",
+    "Julio Ramos",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1026,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Avalos",
+    "Myrna Lim",
+    "Ahsha Safai",
+    "Julio Ramos",
+    "Mary Goodnature",
+    "Randy Knox"
+   ]
+  },
+  {
+   "id": 1027,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Goodnature",
+    "Julio Ramos",
+    "John Avalos",
+    "Myrna Lim",
+    "Randy Knox",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1028,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Goodnature",
+    "Myrna Lim",
+    "John Avalos",
+    "Randy Knox",
+    "Julio Ramos",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1029,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Goodnature",
+    "Randy Knox",
+    "John Avalos",
+    "Myrna Lim",
+    "Julio Ramos",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1030,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Avalos",
+    "Mary Goodnature",
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Randy Knox"
+   ]
+  },
+  {
+   "id": 1031,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ahsha Safai",
+    "Randy Knox",
+    "Myrna Lim",
+    "Julio Ramos",
+    "John Avalos",
+    "Mary Goodnature"
+   ]
+  },
+  {
+   "id": 1032,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julio Ramos",
+    "Myrna Lim",
+    "Mary Goodnature",
+    "Randy Knox",
+    "John Avalos",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1033,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "John Avalos",
+    "Mary Goodnature",
+    "Julio Ramos"
+   ]
+  },
+  {
+   "id": 1034,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Mary Goodnature",
+    "John Avalos",
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Myrna Lim"
+   ]
+  },
+  {
+   "id": 1035,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Myrna Lim",
+    "Randy Knox",
+    "Mary Goodnature",
+    "John Avalos",
+    "Julio Ramos",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1036,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Mary Goodnature",
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "John Avalos"
+   ]
+  },
+  {
+   "id": 1037,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Myrna Lim",
+    "John Avalos",
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Mary Goodnature"
+   ]
+  },
+  {
+   "id": 1038,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Goodnature",
+    "Julio Ramos",
+    "John Avalos",
+    "Myrna Lim",
+    "Randy Knox",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1039,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Goodnature",
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "John Avalos",
+    "Randy Knox"
+   ]
+  },
+  {
+   "id": 1040,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Myrna Lim",
+    "Mary Goodnature",
+    "John Avalos",
+    "Randy Knox",
+    "Julio Ramos",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1041,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Avalos",
+    "Randy Knox",
+    "Mary Goodnature",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Julio Ramos"
+   ]
+  },
+  {
+   "id": 1042,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julio Ramos",
+    "Myrna Lim",
+    "Randy Knox",
+    "Mary Goodnature",
+    "Ahsha Safai",
+    "John Avalos"
+   ]
+  },
+  {
+   "id": 1043,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ahsha Safai",
+    "Randy Knox",
+    "Myrna Lim",
+    "Julio Ramos",
+    "Mary Goodnature",
+    "John Avalos"
+   ]
+  },
+  {
+   "id": 1044,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Myrna Lim",
+    "Ahsha Safai",
+    "Julio Ramos",
+    "Mary Goodnature",
+    "John Avalos"
+   ]
+  },
+  {
+   "id": 1045,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Ahsha Safai",
+    "Myrna Lim",
+    "Julio Ramos",
+    "John Avalos",
+    "Mary Goodnature"
+   ]
+  },
+  {
+   "id": 1046,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Julio Ramos",
+    "Mary Goodnature",
+    "Randy Knox",
+    "Myrna Lim",
+    "John Avalos",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1047,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "Myrna Lim",
+    "John Avalos",
+    "Mary Goodnature",
+    "Julio Ramos",
+    "Ahsha Safai"
+   ]
+  },
+  {
+   "id": 1048,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Ahsha Safai",
+    "John Avalos",
+    "Julio Ramos",
+    "Mary Goodnature",
+    "Randy Knox",
+    "Myrna Lim"
+   ]
+  },
+  {
+   "id": 1049,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Randy Knox",
+    "John Avalos",
+    "Myrna Lim",
+    "Julio Ramos",
+    "Ahsha Safai",
+    "Mary Goodnature"
+   ]
+  }
+ ],
+ "suffix": "-clean"
+}
