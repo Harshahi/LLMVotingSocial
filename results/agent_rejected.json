@@ -1,1 +1,650 @@
-[]
+[
+ [
+  "district__haiku__ak-2022-governor.cvr__more0.json",
+  "copied order",
+  0.76,
+  120
+ ],
+ [
+  "district__haiku__ak-2022-governor.cvr__more1.json",
+  "copied order",
+  0.82,
+  120
+ ],
+ [
+  "district__haiku__ak-2022-governor.cvr__more2.json",
+  "copied order",
+  0.86,
+  120
+ ],
+ [
+  "district__haiku__ak-2022-governor.cvr__more3.json",
+  "copied order",
+  0.53,
+  120
+ ],
+ [
+  "district__haiku__nyc-2021-comptroller.cvr__part0.json",
+  "copied order",
+  0.92,
+  130
+ ],
+ [
+  "district__haiku__nyc-2021-comptroller.cvr__part1.json",
+  "copied order",
+  0.58,
+  130
+ ],
+ [
+  "district__haiku__nyc-2021-comptroller.cvr__part2.json",
+  "copied order",
+  0.8,
+  130
+ ],
+ [
+  "district__haiku__nyc-2021-mayor.cvr__more0.json",
+  "copied order",
+  0.9,
+  130
+ ],
+ [
+  "district__haiku__nyc-2021-mayor.cvr__more2.json",
+  "copied order",
+  0.95,
+  130
+ ],
+ [
+  "district__haiku__nyc-2021-mayor.cvr__more4.json",
+  "copied order",
+  0.69,
+  130
+ ],
+ [
+  "district__haiku__nyc-2021-mayor.cvr__more5.json",
+  "copied order",
+  0.82,
+  130
+ ],
+ [
+  "district__haiku__nyc-2021-mayor.cvr__part0.json",
+  "copied order",
+  0.78,
+  130
+ ],
+ [
+  "district__haiku__nyc-2021-mayor.cvr__part1.json",
+  "copied order",
+  0.85,
+  130
+ ],
+ [
+  "district__haiku__nyc-2021-mayor.cvr__part2.json",
+  "copied order",
+  0.78,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-comptroller.cvr__part0.json",
+  "copied order",
+  0.69,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-comptroller.cvr__part1.json",
+  "copied order",
+  0.97,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-comptroller.cvr__part2.json",
+  "copied order",
+  0.82,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-mayor.cvr__more0.json",
+  "copied order",
+  0.62,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-mayor.cvr__more1.json",
+  "copied order",
+  0.85,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-mayor.cvr__more2.json",
+  "copied order",
+  0.71,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-mayor.cvr__more3.json",
+  "copied order",
+  0.74,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-mayor.cvr__more4.json",
+  "copied order",
+  0.72,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-mayor.cvr__more5.json",
+  "copied order",
+  0.86,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-mayor.cvr__part0.json",
+  "copied order",
+  0.88,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-mayor.cvr__part1.json",
+  "copied order",
+  0.52,
+  130
+ ],
+ [
+  "district__haiku__nyc-2025-mayor.cvr__part2.json",
+  "copied order",
+  0.87,
+  130
+ ],
+ [
+  "district__sonnet__ak-2022-governor.cvr__more0.json",
+  "copied order",
+  0.66,
+  120
+ ],
+ [
+  "district__sonnet__ak-2022-governor.cvr__more1.json",
+  "copied order",
+  0.45,
+  120
+ ],
+ [
+  "district__sonnet__ak-2022-governor.cvr__more2.json",
+  "copied order",
+  0.87,
+  120
+ ],
+ [
+  "district__sonnet__ak-2022-governor.cvr__more3.json",
+  "copied order",
+  0.75,
+  120
+ ],
+ [
+  "district__sonnet__nyc-2021-comptroller.cvr__part0.json",
+  "copied order",
+  0.96,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2021-comptroller.cvr__part1.json",
+  "copied order",
+  0.87,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2021-comptroller.cvr__part2.json",
+  "copied order",
+  0.83,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2021-mayor.cvr__more0.json",
+  "copied order",
+  0.48,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2021-mayor.cvr__more2.json",
+  "copied order",
+  0.74,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2021-mayor.cvr__more3.json",
+  "copied order",
+  0.46,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2025-comptroller.cvr__part0.json",
+  "copied order",
+  0.35,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2025-comptroller.cvr__part2.json",
+  "copied order",
+  0.95,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2025-mayor.cvr__more1.json",
+  "copied order",
+  0.65,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2025-mayor.cvr__more2.json",
+  "copied order",
+  0.72,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2025-mayor.cvr__more4.json",
+  "copied order",
+  0.82,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2025-mayor.cvr__more5.json",
+  "copied order",
+  0.93,
+  130
+ ],
+ [
+  "district__sonnet__nyc-2025-mayor.cvr__part1.json",
+  "copied order",
+  0.78,
+  130
+ ],
+ [
+  "whole__fable__00019-00000002.toi.json",
+  "copied order",
+  0.5,
+  100
+ ],
+ [
+  "whole__fable__00020-00000003.toi.json",
+  "copied order",
+  0.32,
+  100
+ ],
+ [
+  "whole__fable__00020-00000004.toi.json",
+  "copied order",
+  0.53,
+  100
+ ],
+ [
+  "whole__fable__00021-00000002.toi.json",
+  "copied order",
+  0.4,
+  100
+ ],
+ [
+  "whole__fable__00021-00000007.toi.json",
+  "copied order",
+  0.31,
+  100
+ ],
+ [
+  "whole__haiku__00005-00000001.toi.json",
+  "copied order",
+  0.82,
+  100
+ ],
+ [
+  "whole__haiku__00005-00000002.toi.json",
+  "copied order",
+  0.61,
+  100
+ ],
+ [
+  "whole__haiku__00016-00000002.toi.json",
+  "copied order",
+  0.95,
+  100
+ ],
+ [
+  "whole__haiku__00018-00000002.soi.json",
+  "copied order",
+  1.0,
+  100
+ ],
+ [
+  "whole__haiku__00019-00000004.toi.json",
+  "copied order",
+  0.66,
+  100
+ ],
+ [
+  "whole__haiku__00019-00000005.toi.json",
+  "copied order",
+  0.94,
+  100
+ ],
+ [
+  "whole__haiku__00020-00000004.toi.json",
+  "copied order",
+  0.77,
+  100
+ ],
+ [
+  "whole__haiku__00021-00000005.toi.json",
+  "copied order",
+  0.75,
+  100
+ ],
+ [
+  "whole__haiku__00021-00000006.toi.json",
+  "copied order",
+  0.85,
+  100
+ ],
+ [
+  "whole__haiku__00021-00000007.toi.json",
+  "copied order",
+  0.81,
+  100
+ ],
+ [
+  "whole__haiku__ak-2022-governor.cvr__b1.json",
+  "copied order",
+  0.88,
+  100
+ ],
+ [
+  "whole__haiku__ak-2022-governor.cvr__b2.json",
+  "copied order",
+  0.42,
+  100
+ ],
+ [
+  "whole__haiku__ak-2022-house-special.cvr.json",
+  "copied order",
+  0.84,
+  50
+ ],
+ [
+  "whole__haiku__ak-2022-house-special.cvr__b1.json",
+  "copied order",
+  0.51,
+  100
+ ],
+ [
+  "whole__haiku__ak-2022-house-special.cvr__b2.json",
+  "copied order",
+  0.31,
+  100
+ ],
+ [
+  "whole__haiku__ak-2022-senate.cvr__b2.json",
+  "copied order",
+  0.62,
+  100
+ ],
+ [
+  "whole__haiku__ak-2024-house.cvr.json",
+  "copied order",
+  0.46,
+  50
+ ],
+ [
+  "whole__haiku__ak-2024-house.cvr__b2.json",
+  "copied order",
+  0.88,
+  100
+ ],
+ [
+  "whole__haiku__nyc-2021-comptroller.cvr__b1.json",
+  "copied order",
+  0.84,
+  100
+ ],
+ [
+  "whole__haiku__nyc-2021-mayor.cvr__b2.json",
+  "copied order",
+  0.58,
+  100
+ ],
+ [
+  "whole__haiku__nyc-2025-comptroller.cvr__b1.json",
+  "copied order",
+  0.91,
+  100
+ ],
+ [
+  "whole__haiku__nyc-2025-mayor.cvr.json",
+  "copied order",
+  0.38,
+  50
+ ],
+ [
+  "whole__haiku__nyc-2025-mayor.cvr__b1.json",
+  "copied order",
+  0.78,
+  100
+ ],
+ [
+  "whole__haiku__nyc-2025-mayor.cvr__b2.json",
+  "copied order",
+  0.72,
+  100
+ ],
+ [
+  "whole__opus-anon-alpha__nyc-2025-comptroller.cvr.json",
+  "copied order",
+  0.42,
+  100
+ ],
+ [
+  "whole__opus-anon__nyc-2025-comptroller.cvr.json",
+  "copied order",
+  0.47,
+  100
+ ],
+ [
+  "whole__opus__00018-00000002.soi.json",
+  "copied order",
+  0.39,
+  100
+ ],
+ [
+  "whole__opus__00019-00000006.toi.json",
+  "copied order",
+  0.45,
+  100
+ ],
+ [
+  "whole__opus__00020-00000003.toi.json",
+  "copied order",
+  0.45,
+  100
+ ],
+ [
+  "whole__opus__ak-2022-house-special.cvr__b1.json",
+  "copied order",
+  0.54,
+  100
+ ],
+ [
+  "whole__sonnet-anon__ak-2022-house-special.cvr.json",
+  "copied order",
+  0.6,
+  50
+ ],
+ [
+  "whole__sonnet-anon__nyc-2025-mayor.cvr.json",
+  "copied order",
+  0.94,
+  50
+ ],
+ [
+  "whole__sonnet__00005-00000001.toi.json",
+  "copied order",
+  0.82,
+  100
+ ],
+ [
+  "whole__sonnet__00005-00000002.toi.json",
+  "copied order",
+  0.93,
+  100
+ ],
+ [
+  "whole__sonnet__00016-00000002.toi.json",
+  "copied order",
+  0.88,
+  100
+ ],
+ [
+  "whole__sonnet__00018-00000002.soi.json",
+  "copied order",
+  0.73,
+  100
+ ],
+ [
+  "whole__sonnet__00019-00000002.toi.json",
+  "copied order",
+  0.57,
+  100
+ ],
+ [
+  "whole__sonnet__00019-00000004.toi.json",
+  "copied order",
+  0.62,
+  100
+ ],
+ [
+  "whole__sonnet__00019-00000005.toi.json",
+  "copied order",
+  0.9,
+  100
+ ],
+ [
+  "whole__sonnet__00019-00000006.toi.json",
+  "copied order",
+  0.57,
+  100
+ ],
+ [
+  "whole__sonnet__00020-00000003.toi.json",
+  "copied order",
+  0.8,
+  100
+ ],
+ [
+  "whole__sonnet__00020-00000004.toi.json",
+  "copied order",
+  0.85,
+  100
+ ],
+ [
+  "whole__sonnet__00021-00000001.toi.json",
+  "copied order",
+  0.95,
+  100
+ ],
+ [
+  "whole__sonnet__00021-00000002.toi.json",
+  "copied order",
+  0.95,
+  100
+ ],
+ [
+  "whole__sonnet__00021-00000005.toi.json",
+  "copied order",
+  0.81,
+  100
+ ],
+ [
+  "whole__sonnet__00021-00000006.toi.json",
+  "copied order",
+  0.66,
+  100
+ ],
+ [
+  "whole__sonnet__00021-00000007.toi.json",
+  "copied order",
+  0.96,
+  100
+ ],
+ [
+  "whole__sonnet__00021-00000008.toi.json",
+  "copied order",
+  0.97,
+  100
+ ],
+ [
+  "whole__sonnet__ak-2022-governor.cvr__b2.json",
+  "copied order",
+  0.72,
+  100
+ ],
+ [
+  "whole__sonnet__ak-2022-house-special.cvr.json",
+  "copied order",
+  0.64,
+  50
+ ],
+ [
+  "whole__sonnet__ak-2022-house-special.cvr__b1.json",
+  "copied order",
+  0.81,
+  100
+ ],
+ [
+  "whole__sonnet__ak-2022-senate.cvr__b2.json",
+  "copied order",
+  0.81,
+  100
+ ],
+ [
+  "whole__sonnet__ak-2024-house.cvr__b1.json",
+  "copied order",
+  0.71,
+  100
+ ],
+ [
+  "whole__sonnet__ak-2024-house.cvr__b2.json",
+  "copied order",
+  0.63,
+  100
+ ],
+ [
+  "whole__sonnet__nyc-2021-comptroller.cvr.json",
+  "copied order",
+  0.89,
+  100
+ ],
+ [
+  "whole__sonnet__nyc-2021-comptroller.cvr__b1.json",
+  "copied order",
+  0.65,
+  100
+ ],
+ [
+  "whole__sonnet__nyc-2025-comptroller.cvr.json",
+  "copied order",
+  0.9,
+  100
+ ],
+ [
+  "whole__sonnet__nyc-2025-comptroller.cvr__b1.json",
+  "copied order",
+  0.98,
+  100
+ ],
+ [
+  "whole__sonnet__nyc-2025-mayor.cvr__b1.json",
+  "copied order",
+  0.81,
+  100
+ ],
+ [
+  "whole__sonnet__nyc-2025-mayor.cvr__b2.json",
+  "copied order",
+  0.75,
+  100
+ ]
+]

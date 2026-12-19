@@ -38,7 +38,8 @@ same group all cast the group's typical ballot, change the instant-runoff (IRV) 
 Real LLM voters make exactly these errors. Open models almost never rank just one candidate (0--4\%
 of ballots, against 27\% for real voters), their rankings vary less than real ones, and when asked
 to imagine ``a randomly chosen voter'' they keep imagining the same person (Qwen3 made 85\% of its
-voters exactly 45 years old). LLM electorates elected the real IRV winner in \LlamaIRVright\% of races
+voters exactly 45 years old). The largest Claude models vary about as much as real voters, but they
+still rank too many candidates. LLM electorates elected the real IRV winner in \LlamaIRVright\% of races
 (Llama), but when the candidates' real names were replaced with made-up ones this fell to
 \AnonIRVright\%, close to the \Chance\% chance rate (Appendix~\ref{app:chance}). Hence, their accuracy came from recognizing names,
 not from simulating voters. In New York City, the share of real voters who rank only one candidate
@@ -256,9 +257,15 @@ about how the model thinks that voter would vote, and it would make these models
 accurate and less structured than they are. Hence, I do not use Sonnet's and Haiku's election
 ballots. By comparison, Opus and Fable copied the order on 4--5\% of their NYC ballots, about the same
 as the open models, so their ballots are kept. With made-up candidate names, where the model knows
-nothing about the candidates, Opus copied the order more often (16\% of ballots). This is a natural
-fallback when there is no information to go on. Llama shows a similar but smaller shift (40\% of its
+nothing about the candidates, Opus copied the order more often, and in one race (the 2025
+Comptroller primary) it did so on 42\% of ballots, so that race is excluded. Copying the order is a
+natural fallback when there is no information to go on. Llama shows a similar but smaller shift (40\% of its
 first choices go to the first-listed candidate with made-up names, against 36\% with real names).
+
+Claude's first set of ballots on the PrefLib races also copied the order often, for all four
+models, so I do not use it. I collected a second set on ten PrefLib races with Opus and Fable, with
+the added instruction that the candidate order is random and should not be followed. These ballots
+pass both checks.
 
 The strategic-voting answers of Sonnet and Haiku are kept. In that task each voter is told its own
 ranking of the candidates, so copying the listed order would show up as an insincere vote. With no
@@ -360,15 +367,17 @@ three candidates. FC match: share of first choices that match.}
 
 \paragraph{LLM voters rank too many candidates.} Across the 21 races, between 16\% and 55\% of real
 voters rank only one candidate (27\% on average). The open models do so on 0--4\% of ballots
-(Table~\ref{tab:q1}). This is the ``complete'' distortion from Q2, happening on its own. Claude Opus
-with detailed personas is closer (19\% against 21\% on its three races).
+(Table~\ref{tab:q1}). This is the ``complete'' distortion from Q2, happening on its own. Claude Opus and
+Fable come closer but still truncate too little (10\% against 25\% on their ten races).
 
-\paragraph{LLM rankings vary less.} The open models' rankings are more alike than real ones. The
-standard deviation of a candidate's rank position is 1.47 to 1.86 for the open models and 2.10 for
-real voters, which supports the low-variation part of H1. The single-peaked part of H1 is mixed.
-Claude Opus's electorates are much more single-peaked than the real ones (82\% against 49\%), and so
-is Qwen3's (64\% against 52\%), but Llama's and Qwen~2.5's are not. Hence, the small models' ballots
-are uniform without always following a left-right pattern.
+\paragraph{Small models' rankings vary less.} The open models' rankings are more alike than real
+ones. The standard deviation of a candidate's rank position is 1.47 to 1.86 for the open models and
+2.10 for real voters, which supports the low-variation part of H1. However, the largest models do not
+show this. Claude Opus and Fable vary about as much as real voters (2.00 and 1.96 against 1.92 on
+their ten races) and match 87--88\% of first choices. Hence, the low-variation part of H1 holds for
+the small models but not for the strongest ones. The single-peaked part of H1 is mixed. Qwen3's
+electorates are more single-peaked than the real ones (64\% against 52\%), and Claude's slightly so
+(60--62\% against 57\%), but Llama's and Qwen~2.5's are not.
 
 \paragraph{A one-sentence persona changes little.} On the 21 races, Llama with no persona and Llama
 that first invents a voter give nearly the same electorate. They cast 3.8\% and 1.9\%
@@ -463,8 +472,9 @@ that rule.}
 \paragraph{Rules agree more on LLM electorates (H2).} For Llama, all five rules pick the same winner
 in 90\% of LLM electorates against 68\% of same-size real samples, and a Condorcet winner exists in
 95\% against 88\% (Table~\ref{tab:q3}). Qwen~2.5 shows the same (86\% against 67\%). Qwen3 without
-reasoning does not (67\% against 67\%), but with reasoning on it does (90\%). Hence, H2 holds for
-most but not all of the models.
+reasoning does not (67\% against 67\%), but with reasoning on it does (90\%). Claude Opus and Fable
+do not either (60\% against 65\%). Hence, H2 holds for most of the small models but not for the
+strongest ones.
 
 \paragraph{Accuracy comes from name recognition.} Llama's electorates elected the real IRV winner in
 \LlamaIRVright\% of the \LlamaRaces{} races, far above the chance rate of \Chance\%
@@ -490,9 +500,8 @@ races.}
 \end{figure}
 
 \paragraph{Where LLM electorates go wrong.} The wrong winners come mostly from close races decided by
-later preferences. For example, in the 2010 Oakland mayoral race, Claude Opus's electorate matched 95\% of
-the real first choices but elected Don Perata instead of Jean Quan. Quan won on second and third
-choices, which the LLM voters did not reproduce.
+later preferences. For example, in the 2010 Oakland mayoral race, Llama's electorate elected Rebecca Kaplan
+instead of Jean Quan. Quan won on second and third choices, which these LLM voters did not reproduce.
 
 \paragraph{Reasoning versus conversational models (H3).} To isolate the effect of reasoning, I ran
 Qwen3 on the same 21 races with its reasoning mode on (about 750 words of hidden reasoning per
@@ -572,8 +581,8 @@ ballots do not record who cast them, so the comparison with real voters is only 
 \paragraph{Who wins, and why.} With the real candidate names, Claude Opus elects the real winner in
 all four primaries and matches 89--97\% of first choices, and Fable does so in three
 (Table~\ref{tab:nyc}). The open models elect the real winner in one or two of the four races. With
-made-up names, Opus elects the real winner in only one of the four races and its first-choice match
-falls to 57--77\%. The open models with made-up names elect none of the real winners. As in
+made-up names, Opus elects the real winner in only one of the three races that pass the quality
+checks, and its first-choice match falls to 57--75\%. The open models with made-up names elect none of the real winners. As in
 Section~\ref{sec:q3}, high accuracy on real elections reflects knowledge of the candidates and the
 results, not a faithful simulation of voters.
 
@@ -606,7 +615,7 @@ may simply recognize the winner's name.
 ANES ratings and NYC districts instead. LLM electorates have 30--250 voters per race against thousands
 of real voters, so where a measure depends on size I compare against real samples of the same size.
 The open models are small (2--4 billion parameters) and compressed to run on a laptop. Claude was
-used on three PrefLib races and the NYC races. Party leaning and demographics in one-sentence
+used on ten PrefLib races and the NYC races. Party leaning and demographics in one-sentence
 personas are read off with keyword rules. The Census comparison covers all residents, not only
 voters. The NYC district analysis uses district demographics, not individual ones, and the 2021
 district figures use newer boundaries. In most Claude runs, the candidates were also listed once in
@@ -628,6 +637,15 @@ known but individual voters' are not. Exit polls or voter files would allow test
 personas reproduce which individual voters truncate. Cambridge, MA, which uses ranked ballots to
 elect several winners at once, would extend the comparison to proportional rules.
 
+The invented voters are themselves a source of bias. When Claude creates detailed personas, the
+voters it imagines follow its own idea of who lives in a city, and this idea can be wrong. For example,
+45\% of the Oakland voters Claude Opus invented are Black and 9\% Asian American, against 27\% and
+17\% in the 2010 Census. Every ballot that follows inherits this bias. Future work should draw the
+personas from real population data, such as Census figures or voter files, instead of letting the
+model invent them. The NYC district experiment is a first step, since there each voter's race and
+education come from the Census. A fuller version would sample complete profiles (age, race,
+education, income and party together) for each voter.
+
 \section{Conclusion}
 
 In conclusion, LLM electorates are not yet a reliable stand-in for real electorates when the outcome
@@ -635,8 +653,9 @@ depends on how preferences are spread across voters. Each of the three questions
 way. For Q2, distorting real ballots shows that random mistakes do not matter, but stereotyped
 ballots and ballots that rank every candidate change the winner in close races, with IRV the most
 affected rule. For Q1, real LLM voters make exactly these mistakes. They rarely rank just one
-candidate, their rankings vary less than real ones, and the voters they imagine are nearly all the
-same person. Giving them more detailed personas, demographics or a different temperature fixes the
+candidate, the small models' rankings vary less than real ones, and the voters they imagine are
+nearly all the same person. The largest models vary about as much as real voters but still rank too
+many candidates. Giving them more detailed personas, demographics or a different temperature fixes the
 group averages at best, not the variation within groups. For Q3, LLM electorates make the voting
 rules agree more than they do for real voters, and their apparent accuracy on real elections comes
 mostly from recognizing the candidates' names. With made-up names it falls to about chance.

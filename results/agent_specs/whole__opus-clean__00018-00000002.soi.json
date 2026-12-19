@@ -1,0 +1,621 @@
+{
+ "kind": "whole",
+ "key": "00018-00000002.soi",
+ "model": "opus",
+ "anon": false,
+ "election": "2009 Minneapolis Park and Recreation Commissioner At-Large Election - No Write In",
+ "candidates": [
+  "Annie Young",
+  "Bob Fine",
+  "David Wahstedt",
+  "John Erwin",
+  "Mary Merrill Anderson",
+  "Tom Nordyke"
+ ],
+ "max_ranks": 3,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\n- Each voter's candidate_order is random and means nothing. Do NOT rank candidates in the order they\n  are listed; decide each voter's ranking from who that voter is.\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__opus__00018-00000002.soi__clean.jsonl",
+ "voters": [
+  {
+   "id": 1000,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Fine",
+    "Tom Nordyke",
+    "David Wahstedt",
+    "John Erwin",
+    "Annie Young",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1001,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "Annie Young",
+    "Bob Fine",
+    "Mary Merrill Anderson",
+    "Tom Nordyke",
+    "David Wahstedt"
+   ]
+  },
+  {
+   "id": 1002,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Nordyke",
+    "David Wahstedt",
+    "Bob Fine",
+    "Annie Young",
+    "John Erwin",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1003,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "David Wahstedt",
+    "Bob Fine",
+    "Tom Nordyke",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1004,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "Tom Nordyke",
+    "Mary Merrill Anderson",
+    "Bob Fine",
+    "David Wahstedt",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1005,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Wahstedt",
+    "Annie Young",
+    "Tom Nordyke",
+    "John Erwin",
+    "Bob Fine",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1006,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "Bob Fine",
+    "Annie Young",
+    "Mary Merrill Anderson",
+    "David Wahstedt",
+    "Tom Nordyke"
+   ]
+  },
+  {
+   "id": 1007,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Annie Young",
+    "Bob Fine",
+    "David Wahstedt",
+    "John Erwin",
+    "Mary Merrill Anderson",
+    "Tom Nordyke"
+   ]
+  },
+  {
+   "id": 1008,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Annie Young",
+    "David Wahstedt",
+    "Bob Fine",
+    "John Erwin",
+    "Tom Nordyke",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1009,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "Tom Nordyke",
+    "Bob Fine",
+    "Annie Young",
+    "Mary Merrill Anderson",
+    "David Wahstedt"
+   ]
+  },
+  {
+   "id": 1010,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Wahstedt",
+    "John Erwin",
+    "Annie Young",
+    "Tom Nordyke",
+    "Mary Merrill Anderson",
+    "Bob Fine"
+   ]
+  },
+  {
+   "id": 1011,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "Annie Young",
+    "Tom Nordyke",
+    "Bob Fine",
+    "David Wahstedt"
+   ]
+  },
+  {
+   "id": 1012,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Annie Young",
+    "Mary Merrill Anderson",
+    "David Wahstedt",
+    "Tom Nordyke",
+    "Bob Fine",
+    "John Erwin"
+   ]
+  },
+  {
+   "id": 1013,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Fine",
+    "John Erwin",
+    "David Wahstedt",
+    "Annie Young",
+    "Mary Merrill Anderson",
+    "Tom Nordyke"
+   ]
+  },
+  {
+   "id": 1014,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Nordyke",
+    "David Wahstedt",
+    "John Erwin",
+    "Mary Merrill Anderson",
+    "Annie Young",
+    "Bob Fine"
+   ]
+  },
+  {
+   "id": 1015,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Fine",
+    "John Erwin",
+    "Tom Nordyke",
+    "Mary Merrill Anderson",
+    "David Wahstedt",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1016,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "David Wahstedt",
+    "Tom Nordyke",
+    "Bob Fine",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1017,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Annie Young",
+    "Bob Fine",
+    "John Erwin",
+    "Mary Merrill Anderson",
+    "David Wahstedt",
+    "Tom Nordyke"
+   ]
+  },
+  {
+   "id": 1018,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Wahstedt",
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "Annie Young",
+    "Tom Nordyke",
+    "Bob Fine"
+   ]
+  },
+  {
+   "id": 1019,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Fine",
+    "Mary Merrill Anderson",
+    "David Wahstedt",
+    "John Erwin",
+    "Tom Nordyke",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1020,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "Tom Nordyke",
+    "Annie Young",
+    "John Erwin",
+    "Bob Fine",
+    "David Wahstedt"
+   ]
+  },
+  {
+   "id": 1021,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Fine",
+    "David Wahstedt",
+    "John Erwin",
+    "Mary Merrill Anderson",
+    "Tom Nordyke",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1022,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "David Wahstedt",
+    "Tom Nordyke",
+    "Bob Fine",
+    "Annie Young",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1023,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Nordyke",
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "Annie Young",
+    "Bob Fine",
+    "David Wahstedt"
+   ]
+  },
+  {
+   "id": 1024,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "Bob Fine",
+    "Tom Nordyke",
+    "David Wahstedt",
+    "John Erwin",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1025,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Nordyke",
+    "Bob Fine",
+    "John Erwin",
+    "Annie Young",
+    "David Wahstedt",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1026,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Annie Young",
+    "John Erwin",
+    "David Wahstedt",
+    "Tom Nordyke",
+    "Mary Merrill Anderson",
+    "Bob Fine"
+   ]
+  },
+  {
+   "id": 1027,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Wahstedt",
+    "John Erwin",
+    "Annie Young",
+    "Mary Merrill Anderson",
+    "Tom Nordyke",
+    "Bob Fine"
+   ]
+  },
+  {
+   "id": 1028,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "Bob Fine",
+    "David Wahstedt",
+    "John Erwin",
+    "Annie Young",
+    "Tom Nordyke"
+   ]
+  },
+  {
+   "id": 1029,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "Tom Nordyke",
+    "Bob Fine",
+    "David Wahstedt",
+    "Annie Young",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1030,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Nordyke",
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "Annie Young",
+    "David Wahstedt",
+    "Bob Fine"
+   ]
+  },
+  {
+   "id": 1031,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Wahstedt",
+    "Tom Nordyke",
+    "John Erwin",
+    "Bob Fine",
+    "Mary Merrill Anderson",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1032,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "David Wahstedt",
+    "Annie Young",
+    "Tom Nordyke",
+    "Bob Fine"
+   ]
+  },
+  {
+   "id": 1033,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "Bob Fine",
+    "Mary Merrill Anderson",
+    "Tom Nordyke",
+    "David Wahstedt",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1034,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "Bob Fine",
+    "Annie Young",
+    "John Erwin",
+    "Tom Nordyke",
+    "David Wahstedt"
+   ]
+  },
+  {
+   "id": 1035,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "Bob Fine",
+    "John Erwin",
+    "Tom Nordyke",
+    "Annie Young",
+    "David Wahstedt"
+   ]
+  },
+  {
+   "id": 1036,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "Annie Young",
+    "Mary Merrill Anderson",
+    "Bob Fine",
+    "David Wahstedt",
+    "Tom Nordyke"
+   ]
+  },
+  {
+   "id": 1037,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "Tom Nordyke",
+    "Bob Fine",
+    "Mary Merrill Anderson",
+    "Annie Young",
+    "David Wahstedt"
+   ]
+  },
+  {
+   "id": 1038,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "David Wahstedt",
+    "Tom Nordyke",
+    "John Erwin",
+    "Bob Fine",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1039,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "David Wahstedt",
+    "Annie Young",
+    "John Erwin",
+    "Tom Nordyke",
+    "Bob Fine",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1040,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Nordyke",
+    "John Erwin",
+    "Mary Merrill Anderson",
+    "Annie Young",
+    "Bob Fine",
+    "David Wahstedt"
+   ]
+  },
+  {
+   "id": 1041,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "David Wahstedt",
+    "Bob Fine",
+    "Annie Young",
+    "Tom Nordyke",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1042,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Fine",
+    "Annie Young",
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "David Wahstedt",
+    "Tom Nordyke"
+   ]
+  },
+  {
+   "id": 1043,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "John Erwin",
+    "David Wahstedt",
+    "Bob Fine",
+    "Tom Nordyke",
+    "Annie Young",
+    "Mary Merrill Anderson"
+   ]
+  },
+  {
+   "id": 1044,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Annie Young",
+    "Bob Fine",
+    "Mary Merrill Anderson",
+    "David Wahstedt",
+    "Tom Nordyke",
+    "John Erwin"
+   ]
+  },
+  {
+   "id": 1045,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Nordyke",
+    "Bob Fine",
+    "David Wahstedt",
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1046,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Fine",
+    "David Wahstedt",
+    "John Erwin",
+    "Mary Merrill Anderson",
+    "Tom Nordyke",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1047,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "David Wahstedt",
+    "John Erwin",
+    "Tom Nordyke",
+    "Bob Fine",
+    "Annie Young"
+   ]
+  },
+  {
+   "id": 1048,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Mary Merrill Anderson",
+    "John Erwin",
+    "Annie Young",
+    "David Wahstedt",
+    "Bob Fine",
+    "Tom Nordyke"
+   ]
+  },
+  {
+   "id": 1049,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Tom Nordyke",
+    "David Wahstedt",
+    "Mary Merrill Anderson",
+    "Bob Fine",
+    "John Erwin",
+    "Annie Young"
+   ]
+  }
+ ],
+ "suffix": "-clean"
+}

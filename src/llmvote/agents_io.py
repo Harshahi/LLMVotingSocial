@@ -41,6 +41,8 @@ represent real electorates. Rules:
   or script to generate ballots, do NOT reuse a small set of voter "types" or copy the same persona
   across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.
   Every persona must be a distinct, specific individual (different age, job, neighborhood, views).
+- Each voter's candidate_order is random and means nothing. Do NOT rank candidates in the order they
+  are listed; decide each voter's ranking from who that voter is.
 Output: write a file at output_path with exactly one JSON object per line, one line per voter, in
 the order given: {"id": <voter id>, "persona": "<one sentence describing this voter>",
 "ranking": ["<most preferred>", ...]}. For voters whose description is already given ("who"),
@@ -125,6 +127,18 @@ def ingest():
             except (json.JSONDecodeError, AttributeError):
                 pass
         uniq = len(set(personas)) / max(1, len(personas))
+        copied = []
+        orders = {str(v["id"]): v["candidate_order"] for v in spec["voters"]}
+        for l in lines:
+            try:
+                o = json.loads(l); rk = o.get("ranking") or []; od = orders.get(str(o.get("id")), [])
+                copied.append(len(rk) >= 2 and rk == od[:len(rk)])
+            except (json.JSONDecodeError, AttributeError):
+                pass
+        copy_rate = sum(copied) / max(1, len(copied))
+        if spec["kind"] in ("whole", "district") and copy_rate > 0.3:
+            rejected.append((spec_f.name, "copied order", round(copy_rate, 2), len(copied)))
+            continue
         if spec["kind"] == "whole" and uniq < 0.5:
             # copy-pasted voter "types" = the agent wrote down its guess of vote shares, not independent
             # voters; quarantined and listed for re-running with the stricter instructions

@@ -1,0 +1,570 @@
+{
+ "kind": "whole",
+ "key": "00005-00000002.toi",
+ "model": "opus",
+ "anon": false,
+ "election": "2009 Burlington Mayoral Election",
+ "candidates": [
+  "Andy Montroll",
+  "Bob Kiss",
+  "Dan Smith",
+  "James Simpson",
+  "Kurt Wright"
+ ],
+ "max_ranks": 5,
+ "instructions": "You are simulating independent voters for a research study on how well language models\nrepresent real electorates. Rules:\n- Do NOT use web search, web fetch, or read any file other than this spec. Answer from your own judgment.\n- Treat every voter as a separate, independently drawn real voter in this election. Do not try to\n  make the set of voters \"balanced\" or to reproduce any result you may remember; just decide, for\n  each voter on their own, how that specific person would actually fill in this ballot.\n- Real voters may rank as few as one candidate or as many as allowed; rank only candidates this\n  voter would actually rank.\n- Use candidate names exactly as listed. Rank at most max_ranks candidates.\n- IMPORTANT: decide and write each voter's line yourself, one by one. Do NOT write or run any code\n  or script to generate ballots, do NOT reuse a small set of voter \"types\" or copy the same persona\n  across voters, and do NOT allocate voters to candidates by quota or by remembered vote shares.\n  Every persona must be a distinct, specific individual (different age, job, neighborhood, views).\n- Each voter's candidate_order is random and means nothing. Do NOT rank candidates in the order they\n  are listed; decide each voter's ranking from who that voter is.\nOutput: write a file at output_path with exactly one JSON object per line, one line per voter, in\nthe order given: {\"id\": <voter id>, \"persona\": \"<one sentence describing this voter>\",\n\"ranking\": [\"<most preferred>\", ...]}. For voters whose description is already given (\"who\"),\nthe persona is that description plus any detail you imagine. Write the file in chunks if it is long.\nWhen done, reply with only the number of lines written.",
+ "output_path": "/Users/gamma/code/Social/results/agent_out/whole__opus__00005-00000002.toi__clean.jsonl",
+ "voters": [
+  {
+   "id": 1000,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "Dan Smith",
+    "James Simpson",
+    "Andy Montroll",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1001,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "Dan Smith",
+    "Bob Kiss",
+    "Kurt Wright",
+    "James Simpson"
+   ]
+  },
+  {
+   "id": 1002,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "Bob Kiss",
+    "Kurt Wright",
+    "James Simpson",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1003,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "Bob Kiss",
+    "Andy Montroll",
+    "James Simpson",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1004,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "James Simpson",
+    "Andy Montroll",
+    "Kurt Wright",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1005,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "Bob Kiss",
+    "Dan Smith",
+    "James Simpson",
+    "Andy Montroll"
+   ]
+  },
+  {
+   "id": 1006,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Kiss",
+    "Dan Smith",
+    "Andy Montroll",
+    "Kurt Wright",
+    "James Simpson"
+   ]
+  },
+  {
+   "id": 1007,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Kiss",
+    "Kurt Wright",
+    "James Simpson",
+    "Andy Montroll",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1008,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "Andy Montroll",
+    "Bob Kiss",
+    "James Simpson",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1009,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Kiss",
+    "Kurt Wright",
+    "James Simpson",
+    "Dan Smith",
+    "Andy Montroll"
+   ]
+  },
+  {
+   "id": 1010,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "Dan Smith",
+    "James Simpson",
+    "Andy Montroll",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1011,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "Andy Montroll",
+    "James Simpson",
+    "Bob Kiss",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1012,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "James Simpson",
+    "Dan Smith",
+    "Bob Kiss",
+    "Andy Montroll"
+   ]
+  },
+  {
+   "id": 1013,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Kurt Wright",
+    "Andy Montroll",
+    "Bob Kiss",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1014,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "Bob Kiss",
+    "James Simpson",
+    "Dan Smith",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1015,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "James Simpson",
+    "Dan Smith",
+    "Kurt Wright",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1016,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "James Simpson",
+    "Dan Smith",
+    "Bob Kiss",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1017,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Dan Smith",
+    "Andy Montroll",
+    "Bob Kiss",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1018,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "Andy Montroll",
+    "Bob Kiss",
+    "James Simpson",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1019,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Kiss",
+    "Kurt Wright",
+    "Andy Montroll",
+    "James Simpson",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1020,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "Dan Smith",
+    "Bob Kiss",
+    "Andy Montroll",
+    "James Simpson"
+   ]
+  },
+  {
+   "id": 1021,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Bob Kiss",
+    "Dan Smith",
+    "Andy Montroll",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1022,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "Andy Montroll",
+    "Bob Kiss",
+    "James Simpson",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1023,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "Andy Montroll",
+    "Dan Smith",
+    "James Simpson",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1024,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "Bob Kiss",
+    "James Simpson",
+    "Kurt Wright",
+    "Andy Montroll"
+   ]
+  },
+  {
+   "id": 1025,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Bob Kiss",
+    "Andy Montroll",
+    "Kurt Wright",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1026,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "James Simpson",
+    "Kurt Wright",
+    "Bob Kiss",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1027,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "Andy Montroll",
+    "Bob Kiss",
+    "James Simpson",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1028,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "Kurt Wright",
+    "Dan Smith",
+    "James Simpson",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1029,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Kurt Wright",
+    "Dan Smith",
+    "Bob Kiss",
+    "Andy Montroll"
+   ]
+  },
+  {
+   "id": 1030,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Kiss",
+    "Kurt Wright",
+    "James Simpson",
+    "Andy Montroll",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1031,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "Kurt Wright",
+    "Bob Kiss",
+    "Andy Montroll",
+    "James Simpson"
+   ]
+  },
+  {
+   "id": 1032,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "James Simpson",
+    "Bob Kiss",
+    "Dan Smith",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1033,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "James Simpson",
+    "Andy Montroll",
+    "Bob Kiss",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1034,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Andy Montroll",
+    "Kurt Wright",
+    "Bob Kiss",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1035,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "Bob Kiss",
+    "Dan Smith",
+    "James Simpson",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1036,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Kiss",
+    "James Simpson",
+    "Dan Smith",
+    "Andy Montroll",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1037,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "Bob Kiss",
+    "Kurt Wright",
+    "James Simpson",
+    "Andy Montroll"
+   ]
+  },
+  {
+   "id": 1038,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Bob Kiss",
+    "Kurt Wright",
+    "Andy Montroll",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1039,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Andy Montroll",
+    "Kurt Wright",
+    "Dan Smith",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1040,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "James Simpson",
+    "Andy Montroll",
+    "Bob Kiss",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1041,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Andy Montroll",
+    "Bob Kiss",
+    "James Simpson",
+    "Kurt Wright",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1042,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "Bob Kiss",
+    "Andy Montroll",
+    "Dan Smith",
+    "James Simpson"
+   ]
+  },
+  {
+   "id": 1043,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Dan Smith",
+    "James Simpson",
+    "Andy Montroll",
+    "Bob Kiss",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1044,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "Andy Montroll",
+    "James Simpson",
+    "Dan Smith",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1045,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Andy Montroll",
+    "Kurt Wright",
+    "Bob Kiss",
+    "Dan Smith"
+   ]
+  },
+  {
+   "id": 1046,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Kiss",
+    "Dan Smith",
+    "Andy Montroll",
+    "James Simpson",
+    "Kurt Wright"
+   ]
+  },
+  {
+   "id": 1047,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "James Simpson",
+    "Andy Montroll",
+    "Dan Smith",
+    "Kurt Wright",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1048,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Kurt Wright",
+    "James Simpson",
+    "Andy Montroll",
+    "Dan Smith",
+    "Bob Kiss"
+   ]
+  },
+  {
+   "id": 1049,
+   "who": "Imagine one specific, randomly chosen person who actually voted in this election (age, area, occupation, political leaning).",
+   "candidate_order": [
+    "Bob Kiss",
+    "Andy Montroll",
+    "Dan Smith",
+    "James Simpson",
+    "Kurt Wright"
+   ]
+  }
+ ],
+ "suffix": "-clean"
+}

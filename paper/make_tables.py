@@ -29,6 +29,8 @@ plt.rcParams.update({"font.size": 9, "font.family": "serif", "axes.spines.top": 
 MODEL = {"llama-3.2-3b": "Llama 3.2 3B", "qwen3-4b": "Qwen3 4B", "gemma-2-2b": "Gemma 2 2B",
          "qwen-2.5-3b": "Qwen 2.5 3B", "inkling-2-mini": "Inkling 2 Mini",
          "claude-opus-5-5": "Claude Opus 5.5", "llama-3.2-3b-anon": "Llama 3.2 3B, made-up names",
+         "claude-opus-5-5-clean": "Claude Opus 5.5", "claude-fable-5-2-clean": "Claude Fable 5.2",
+         "qwen3-4b-anon": "Qwen3 4B, made-up names",
          "llama-3.2-3b-t0.5": "Llama 3.2 3B, $T{=}0.5$", "llama-3.2-3b-t1.5": "Llama 3.2 3B, $T{=}1.5$"}
 MODE = {"think": "reasoning", "nothink": "", "agents": "", "joint": "not blind"}
 
@@ -79,10 +81,11 @@ def q2_table():
 
 def calib():
     df = pd.read_csv(RES / "q1_calibration.csv")
-    df = df[df.n_llm >= 20]
+    df = df[(df.n_llm >= 20) & ~df.file.str.endswith(".cvr")]  # PrefLib tables only; NYC has its own
     # Claude ballots excluded from the paper: the PrefLib self-persona round and all Sonnet/Haiku
     # ballots (many copy the candidate order they were shown; see the quality check in the paper)
-    bad = df.model.str.startswith("claude") & (df.persona == "self") & ~df.file.str.endswith(".cvr")
+    bad = (df.model.str.startswith("claude") & (df.persona == "self") & ~df.file.str.endswith(".cvr")
+           & ~df.model.str.endswith("-clean"))
     bad |= df.model.str.contains("sonnet|haiku")
     df = df[~bad]
     df["label"] = [label(m, mo, p) for m, mo, p in zip(df.model, df["mode"], df.persona)]
@@ -93,7 +96,7 @@ ORDER = ["llama-3.2-3b|nothink|self", "llama-3.2-3b|nothink|none", "llama-3.2-3b
          "llama-3.2-3b-t0.5|nothink|self", "llama-3.2-3b-t1.5|nothink|self",
          "llama-3.2-3b-anon|nothink|self", "qwen3-4b|nothink|self", "qwen3-4b|think|self",
          "qwen3-4b|nothink|detailed", "qwen-2.5-3b|nothink|self", "gemma-2-2b|nothink|self",
-         "claude-opus-5-5|agents|detailed"]
+         "claude-opus-5-5-clean|agents|self", "claude-fable-5-2-clean|agents|self"]
 
 
 def settings(df, min_elections=3):
