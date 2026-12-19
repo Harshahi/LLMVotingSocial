@@ -72,6 +72,16 @@ I use ranked-choice voting because it records real rankings for very large numbe
 also records truncation, which is when a voter ranks only some of the candidates. Truncation is
 common and it affects who wins under IRV \citep{burnett2015ballot,kilgour2020prevalence}.
 
+I use three sources of data. The first is 33 ranked-choice elections from PrefLib, held in eight
+U.S.\ cities and counties between 2006 and 2012. The second is the 2021 and 2025 New York City
+Democratic primaries for Mayor and Comptroller, where every ballot records the voter's Assembly
+District, so ballots can be linked to district demographics. However, ballots never record who cast
+them. Hence, to compare LLM voters with real people group by group, I also use the 2020 American
+National Election Studies (ANES) survey. In this survey, real respondents rated five national
+politicians (Joe Biden, Donald Trump, Kamala Harris, Mike Pence and Barack Obama) from 0 to 100.
+Sorting these ratings gives each person a ranking, and each ranking comes with that person's
+demographics.
+
 My proposal stated three hypotheses. \textbf{(H1)} LLM voters are biased toward the typical member of
 a group and show too little variation, so their rankings are more alike and closer to
 single-peaked than real ones. \textbf{(H2)} As a result, voting rules agree with each other more
