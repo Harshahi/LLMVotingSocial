@@ -618,16 +618,35 @@ known but individual voters' are not. Exit polls or voter files would allow test
 personas reproduce which individual voters truncate. Cambridge, MA, which uses ranked ballots to
 elect several winners at once, would extend the comparison to proportional rules.
 
-\paragraph{Conclusion.} LLM electorates are not a reliable stand-in for real electorates when the
-result depends on how preferences are spread. They rank too many candidates and vary too little, and
-the largest models exaggerate the differences between groups. Their apparent accuracy on
-real elections comes largely from recognizing names. Hence, studies that use LLM voters to evaluate
-voting rules should test them on made-up candidates and check truncation and variation within groups,
-not only average vote shares.
+\section{Conclusion}
+
+In conclusion, LLM electorates are not yet a reliable stand-in for real electorates when the outcome
+depends on how preferences are spread across voters. Each of the three questions points the same
+way. For Q2, distorting real ballots shows that random mistakes do not matter, but stereotyped
+ballots and ballots that rank every candidate change the winner in close races, with IRV the most
+affected rule. For Q1, real LLM voters make exactly these mistakes. They rarely rank just one
+candidate, their rankings vary less than real ones, and the voters they imagine are nearly all the
+same person. Giving them more detailed personas, demographics or a different temperature fixes the
+group averages at best, not the variation within groups. For Q3, LLM electorates make the voting
+rules agree more than they do for real voters, and their apparent accuracy on real elections comes
+mostly from recognizing the candidates' names. With made-up names it falls to about chance.
+
+The New York City primaries make this concrete. Real voters with less education are much more likely
+to rank only one candidate, and this pattern differs from district to district. Most LLM voters do not
+reproduce it at all, and the largest models reproduce it in an exaggerated form. Turning on a
+model's reasoning mode also does not help, since it makes the voters more alike and more sensitive to
+the order of the candidates.
+
+Hence, studies that use LLM voters to test voting rules should not judge them only by whether they
+pick the right winner or match average vote shares. They should also test the models on made-up
+candidates, compare how often simulated voters truncate their ballots, and check how much voters
+within the same group disagree. These are the parts of real electorates that voting rules respond to,
+and they are the parts that LLM electorates currently get wrong.
 
 \section*{Code and data availability}
 All code (ballot collection, distortions, analyses and an interactive Streamlit app) and all LLM
-ballots, with their prompts and raw outputs, are in the project repository.
+ballots, with their prompts and raw outputs, are available at
+\url{https://github.com/Harshahi/LLMVotingSocial}.
 
 \bibliographystyle{plainnat}
 \bibliography{refs}
