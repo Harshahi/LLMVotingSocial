@@ -231,12 +231,28 @@ Llama is also run at 0.5 and 1.5. Each setting has 50 ballots per PrefLib race (
 and 100 to 250 per NYC race.
 
 \paragraph{Quality checks.} Every ballot should come from a different voter who makes their own
-choice. I discard any set of ballots in which fewer than half of the invented voters are distinct.
-I also check how often a ballot simply copies the order in which the candidates were listed.
-Claude Sonnet and Haiku copied this order on about half of their ballots, so I do not use their
-election ballots. Their strategic-voting answers are kept, since with no poll they always voted
-their stated preferences. For Opus and Fable on the NYC races, and for the open models, this happens on 4--8\% of
-ballots.
+choice. I use two checks. First, I discard any set of ballots in which fewer than half of the
+invented voters are distinct. Second, I check how often a ballot simply copies the order in which
+the candidates were listed. Each voter sees the candidates in a new random order, so a voter who
+actually chooses should put the first-listed candidate first only about as often as chance (one in
+the number of candidates), and should almost never reproduce the whole list in the given order.
+
+Claude Sonnet and Haiku failed the second check. On the NYC races, Sonnet ranked the first-listed
+candidate first on 74\% of its ballots and Haiku on 67\%, against a chance rate of about 19\%. More
+than half of their ballots (56\% for Sonnet and 52\% for Haiku) repeated the given order exactly. With district demographics
+the problem was worse for Haiku, which copied the order on 74\% of ballots, and Sonnet did so on
+43\%. Since the order was random, a copied ballot is effectively a random ballot. It says nothing
+about how the model thinks that voter would vote, and it would make these models look less
+accurate and less structured than they are. Hence, I do not use Sonnet's and Haiku's election
+ballots. By comparison, Opus and Fable copied the order on 4--5\% of their NYC ballots, about the same
+as the open models, so their ballots are kept. With made-up candidate names, where the model knows
+nothing about the candidates, Opus copied the order more often (16\% of ballots). This is a natural
+fallback when there is no information to go on, and the open models do the same.
+
+The strategic-voting answers of Sonnet and Haiku are kept. In that task each voter is told its own
+ranking of the candidates, so copying the listed order would show up as an insincere vote. With no
+poll, every Claude model voted exactly its stated ranking (100\%), so there is no sign of copying in
+those answers.
 
 \paragraph{Controls.} I use two controls. First, I ask each model directly who won each election.
 Second, I repeat the ballots with every candidate's name replaced by a made-up name and then map the
