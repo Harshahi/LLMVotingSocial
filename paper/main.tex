@@ -463,6 +463,8 @@ decided by one or two points. However, when asked directly who won, Llama named 
 Llama's accuracy fell to \AnonIRVright\%, close to chance, and the share of first choices going to the
 first-listed candidate rose from \LlamaFirstListed\% to \AnonFirstListed\% (Fig.~\ref{fig:names}).
 Qwen3 shows the same pattern, falling from 48\% with real names to 10\% with made-up names. The
+other problems do not go away with made-up names. Llama and Qwen3 still cast only 0--1\% of
+single-candidate ballots, so their failure to truncate does not come from knowing the candidates. The
 winners of these races later became better known than the losers. Hence, a model that votes for
 familiar names can pick the right winner without simulating voters. Accuracy on real elections
 therefore overstates how well the models simulate voters. This is a less direct form of the
